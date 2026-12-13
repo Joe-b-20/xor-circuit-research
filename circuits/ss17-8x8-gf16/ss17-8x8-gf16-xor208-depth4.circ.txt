@@ -1,0 +1,241 @@
+%NCFF-0.1-2026 (NIST Circuit File Format)
+
+## File source
+  % Timestamp (UTC): 2026-12-13T22:32:50Z
+  % Not a NIST-issued circuit
+  % Found by: XORFlux v9 (search/linear/xorflux9), run waveB, worker ss17-8x8-gf16-c4-00
+  % Started from: a restart from the worker's best; the worker began from the 217@4 circuit of crypto-circuit-records v1.0.0 (github.com/jeckside/crypto-circuit-records) (seed.json in the logs)
+  % Logs: logs/ss17-8x8-gf16-xor208-depth4/
+
+## Index of circuits (circuitName numOutputs numInputs)
+  % ss17-8x8-gf16-xor208-depth4 32 32   % ss17-8x8-gf16; 32x32 bit matrix; 2-input XOR basis
+
+## Circuit
+begin circuit ss17-8x8-gf16-xor208-depth4
+
+  % Description: y = A.x with A in ss17-8x8-gf16.mat.txt (row i = y_i, column j = x_j)
+  % Tally of variables (240): 32 inputs; 32 outputs; 176 intermediates
+  % Tally of gates (208): 208 XOR
+  % Gate depth 4
+  % Gates per gate level: 57 66 53 32
+
+Inputs: x0:x31
+Outputs: y0:y31
+Internal: t1:t176
+GateSyntax: GateName Output Inputs
+
+begin SLP
+%%%%%%%%%%%%%%%%%%%%%%%% Gate level 1
+XOR t1 x3 x5
+XOR t2 x4 x8
+XOR t3 x6 x9
+XOR t4 x3 x10
+XOR t5 x7 x11
+XOR t6 x3 x13
+XOR t7 x5 x13
+XOR t8 x9 x13
+XOR t9 x0 x14
+XOR t10 x0 x16
+XOR t11 x12 x16
+XOR t12 x1 x17
+XOR t13 x6 x17
+XOR t14 x7 x17
+XOR t15 x8 x17
+XOR t16 x2 x18
+XOR t17 x4 x18
+XOR t18 x3 x19
+XOR t19 x12 x19
+XOR t20 x2 x20
+XOR t21 x4 x20
+XOR t22 x5 x20
+XOR t23 x15 x20
+XOR t24 x5 x21
+XOR t25 x6 x21
+XOR t26 x7 x21
+XOR t27 x3 x22
+XOR t28 x10 x22
+XOR t29 x15 x22
+XOR t30 x0 x23
+XOR t31 x9 x23
+XOR t32 x5 x24
+XOR t33 x7 x24
+XOR t34 x11 x24
+XOR t35 x15 x25
+XOR t36 x16 x25
+XOR t37 x17 x25
+XOR t38 x18 x25
+XOR t39 x11 x26
+XOR t40 x14 x26
+XOR t41 x16 x26
+XOR t42 x19 x27
+XOR t43 x24 x27
+XOR t44 x2 x28
+XOR t45 x8 x28
+XOR t46 x10 x28
+XOR t47 x14 x29
+XOR t48 x15 x29
+XOR t49 x18 x29
+XOR t50 x23 x29
+XOR t51 x6 x30
+XOR t52 x8 x30
+XOR t53 x11 x30
+XOR t54 x12 x30
+XOR t55 x1 x31
+XOR t56 x24 x31
+XOR t57 x27 x31
+%%%%%%%%%%%%%%%%%%%%%%%% Gate level 2
+XOR t58 x2 t8
+XOR t59 t8 x14
+XOR t60 t6 t11
+XOR t61 x10 t14
+XOR t62 t6 t13
+XOR t63 t7 t15
+XOR t64 x1 t17
+XOR t65 x2 t17
+XOR t66 t9 t16
+XOR t67 t12 t17
+XOR t68 t4 t20
+XOR t69 t8 t21
+XOR t70 t11 t22
+XOR t71 x12 t26
+XOR t72 x6 t29
+XOR t73 t25 t28
+XOR t74 x7 t30
+XOR t75 t2 t30
+XOR t76 t10 t31
+XOR t77 t11 t31
+XOR t78 t24 t31
+XOR t79 x1 t32
+XOR t80 t3 t33
+XOR t81 t8 t32
+XOR t82 t23 t32
+XOR t83 t25 t34
+XOR t84 t9 t37
+XOR t85 t24 t38
+XOR t86 x22 t37
+XOR t87 t34 t36
+XOR t88 t5 t40
+XOR t89 x1 t41
+XOR t90 t10 t39
+XOR t91 t18 x26
+XOR t92 t35 t40
+XOR t93 t2 t42
+XOR t94 t12 t42
+XOR t95 t25 t42
+XOR t96 t21 t43
+XOR t97 x17 t44
+XOR t98 t17 x28
+XOR t99 t16 t46
+XOR t100 t19 t45
+XOR t101 t29 x28
+XOR t102 t29 t45
+XOR t103 t35 t46
+XOR t104 x26 t44
+XOR t105 t42 t46
+XOR t106 t2 t48
+XOR t107 t27 t47
+XOR t108 t23 t50
+XOR t109 t33 t50
+XOR t110 t39 x29
+XOR t111 t1 t53
+XOR t112 t14 t54
+XOR t113 t18 x30
+XOR t114 t27 t52
+XOR t115 t36 t53
+XOR t116 t6 x31
+XOR t117 t15 t55
+XOR t118 t29 t55
+XOR t119 x5 t56
+XOR t120 t23 t56
+XOR t121 x25 t55
+XOR t122 t49 t57
+XOR t123 t51 t55
+%%%%%%%%%%%%%%%%%%%%%%%% Gate level 3
+XOR t124 t65 t72
+XOR t125 t63 t73
+XOR t126 t71 t76
+XOR t127 t68 t78
+XOR t128 t69 t79
+XOR t129 t80 t86
+XOR t130 t63 t89
+XOR t131 t74 t91
+XOR t132 t78 t88
+XOR t133 t61 t92
+XOR t134 t58 t95
+XOR t135 t61 t95
+XOR t136 t72 t93
+XOR t137 t74 t93
+XOR t138 t59 t97
+XOR t139 t67 t100
+XOR t140 t70 t97
+XOR t141 t9 t101
+XOR t142 t73 t98
+XOR t143 t64 t103
+XOR t144 t20 t103
+XOR t145 t85 t100
+XOR t146 t69 t104
+XOR t147 x0 t105
+XOR t148 t84 t105
+XOR t149 t77 t106
+XOR t150 t62 t108
+XOR t151 t79 t107
+XOR t152 t87 t47
+XOR t153 t16 t110
+XOR t154 t66 t110
+XOR t155 t68 t110
+XOR t156 t94 t110
+XOR t157 t102 t109
+XOR t158 t71 t113
+XOR t159 t78 t112
+XOR t160 t83 t113
+XOR t161 t81 t114
+XOR t162 t74 t115
+XOR t163 t96 t111
+XOR t164 t107 t111
+XOR t165 t70 t117
+XOR t166 t61 t120
+XOR t167 t75 t119
+XOR t168 t11 t121
+XOR t169 t66 t57
+XOR t170 t99 t121
+XOR t171 t110 t116
+XOR t172 t59 t122
+XOR t173 t90 t122
+XOR t174 t60 t123
+XOR t175 t112 t118
+XOR t176 t76 t123
+%%%%%%%%%%%%%%%%%%%%%%%% Gate level 4
+XOR y11 t131 t143
+XOR y24 t134 t139
+XOR y16 t128 t147
+XOR y25 t135 t151
+XOR y17 t134 t152
+XOR y30 t136 t155
+XOR y8 t140 t156
+XOR y26 t124 t162
+XOR y9 t130 t160
+XOR y18 t133 t114
+XOR y31 t126 t163
+XOR y7 t141 t160
+XOR y13 t144 t159
+XOR y0 t145 t163
+XOR y22 t154 t158
+XOR y15 t137 t164
+XOR y28 t125 t168
+XOR y27 t131 t165
+XOR y10 t129 t169
+XOR y19 t149 t173
+XOR y20 t138 t167
+XOR y29 t132 t170
+XOR y3 t153 t166
+XOR y6 t127 t172
+XOR y21 t150 t170
+XOR y4 t157 t168
+XOR y14 t142 t171
+XOR y12 t82 t176
+XOR y23 t136 t174
+XOR y5 t146 t175
+XOR y2 t148 t176
+XOR y1 t161 t173
+end SLP
+end circuit

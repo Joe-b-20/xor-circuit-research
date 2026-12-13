@@ -1,0 +1,39 @@
+{
+ "circuit": "clefia-m1-xor101-depth7.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T09:14:49.810+00:00",
+ "seconds_into_run": 1710.5695177610032,
+ "run": "waveC",
+ "run_id": "c7681c3ff13a48a5a1dcb29e7270282d",
+ "worker": "clefia-m1-c8-00",
+ "depth_cap": 8,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "100@8",
+  "by": "crypto-circuit-records",
+  "source": "clefia-m1-ext-xor100-depth8.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "100@8",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/clefiam1-xor100-d8.slp"
+   }
+  ]
+ },
+ "chain_root": "naive#264098339",
+ "circuit_sha256": "e691d29b173c555ffa11818d98cb882ab69c379bef60e0886be065248726a775",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

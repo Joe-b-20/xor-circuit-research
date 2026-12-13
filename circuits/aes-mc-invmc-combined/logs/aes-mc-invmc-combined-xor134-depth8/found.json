@@ -1,0 +1,39 @@
+{
+ "circuit": "aes-mc-invmc-combined-xor134-depth8.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T07:59:41.307+00:00",
+ "seconds_into_run": 2278.855876654001,
+ "run": "waveB",
+ "run_id": "00fb916c53394c0eae175fe2ed62398b",
+ "worker": "aes-mc-invmc-combined-c8-00",
+ "depth_cap": 8,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "143@8",
+  "by": "crypto-circuit-records",
+  "source": "aes-mc-invmc-combined-ext-xor143-depth8.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "143@8",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/aes-combined-mc-invmc-xor143-d8.slp"
+   }
+  ]
+ },
+ "chain_root": "best",
+ "circuit_sha256": "82de3df4e50edd2f32f5edd1ae66e600240b10d1c781f8b3f63a642f4c15ad45",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

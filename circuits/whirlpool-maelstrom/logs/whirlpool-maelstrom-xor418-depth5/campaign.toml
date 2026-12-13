@@ -1,0 +1,142 @@
+[campaign]
+name = "waveE"
+seed = 20261213
+duration = "90m"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "fox-mu4-c4"
+target = "fox-mu4"
+count = 2
+objective = "gates"
+depth_cap = 4
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/fox-mu4/fox-mu4-ext2-xor134-depth4.json"]
+[workers.set]
+"scheduler.reference" = [[134, 4]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "fox-mu8-c7"
+target = "fox-mu8"
+count = 2
+objective = "gates"
+depth_cap = 7
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/fox-mu8/fox-mu8-ext2-xor518-depth7.json"]
+[workers.set]
+"scheduler.reference" = [[518, 7]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "fox-mu8-c6"
+target = "fox-mu8"
+count = 2
+objective = "gates"
+depth_cap = 6
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/fox-mu8/fox-mu8-ext2-xor558-depth6.json"]
+[workers.set]
+"scheduler.reference" = [[558, 6]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "grostl-c10"
+target = "grostl"
+count = 2
+objective = "gates"
+depth_cap = 10
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/grostl/grostl-ext2-xor355-depth10.json"]
+[workers.set]
+"scheduler.reference" = [[355, 10]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "grostl-c8"
+target = "grostl"
+count = 2
+objective = "gates"
+depth_cap = 8
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/grostl/grostl-ext2-xor377-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[377, 8]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "khazad-c11"
+target = "khazad"
+count = 2
+objective = "gates"
+depth_cap = 11
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/khazad/khazad-ext2-xor345-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[345, 11]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "khazad-c10"
+target = "khazad"
+count = 2
+objective = "gates"
+depth_cap = 10
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/khazad/khazad-ext2-xor353-depth10.json"]
+[workers.set]
+"scheduler.reference" = [[353, 10]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "khazad-c9"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 9
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/khazad/khazad-ext2-xor376-depth9.json"]
+[workers.set]
+"scheduler.reference" = [[376, 9]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlpool-maelstrom-c6"
+target = "whirlpool-maelstrom"
+count = 1
+objective = "gates"
+depth_cap = 6
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/whirlpool-maelstrom/whirlpool-maelstrom-ext2-xor401-depth6.json"]
+[workers.set]
+"scheduler.reference" = [[401, 6]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "khazad-c5"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/khazad/khazad-ext2-xor468-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[468, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlpool-maelstrom-c5"
+target = "whirlpool-maelstrom"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/whirlpool-maelstrom/whirlpool-maelstrom-ext2-xor421-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[421, 5]]
+"construct.mix.bp" = 0.0

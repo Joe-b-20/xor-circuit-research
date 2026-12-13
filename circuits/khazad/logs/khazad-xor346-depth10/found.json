@@ -1,0 +1,46 @@
+{
+ "circuit": "khazad-xor346-depth10.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T15:24:02.876+00:00",
+ "seconds_into_run": 579.8963771079871,
+ "run": "waveG",
+ "run_id": "648241b6e46b41f18e4ecda02c095c35",
+ "worker": "khazad-c9-01",
+ "depth_cap": 9,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "348@10",
+  "by": "us",
+  "source": "g348-d10-0ed8fee16a8445c0.json",
+  "lineage": [
+   {
+    "by": "us",
+    "point": "348@10",
+    "run": "waveF",
+    "worker": "khazad-c9-01",
+    "chain_root": "seed"
+   },
+   {
+    "by": "crypto-circuit-records",
+    "point": "353@10",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "9005373",
+    "release": "v2.0.0",
+    "source_file": "v2_xorflux_collab/pareto_middepth_d4_d18/khazad/khazad-xor353-depth10.circ.txt"
+   }
+  ]
+ },
+ "chain_root": "seed",
+ "circuit_sha256": "3315d0f84df963b86186fdfdc0d90c883d54d7a23da049240a51dba1f7956285",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

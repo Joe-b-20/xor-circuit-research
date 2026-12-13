@@ -1,0 +1,209 @@
+[campaign]
+name = "waveB"
+seed = 20261213
+duration = "85m"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "ss17-8x8-gf16-c4"
+target = "ss17-8x8-gf16"
+count = 1
+objective = "gates"
+depth_cap = 4
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/ss17-8x8-gf16/ss17-8x8-gf16-ext-xor217-depth4.json"]
+[workers.set]
+"scheduler.reference" = [[217, 4]]
+
+[[workers]]
+name = "skop15-8x8-gf256-c5"
+target = "skop15-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/skop15-8x8-gf256/skop15-8x8-gf256-ext-xor466-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[466, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlwind-m0-c5"
+target = "whirlwind-m0"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/whirlwind-m0/whirlwind-m0-ext-xor206-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[206, 5]]
+
+[[workers]]
+name = "klsw17-m-8x8-gf16-0x13-c5"
+target = "klsw17-m-8x8-gf16-0x13"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/klsw17-m-8x8-gf16-0x13/klsw17-m-8x8-gf16-0x13-ext-xor194-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[194, 5]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlwind-m1-c11"
+target = "whirlwind-m1"
+count = 1
+objective = "gates"
+depth_cap = 11
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/whirlwind-m1/whirlwind-m1-ext-xor180-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[180, 11]]
+
+[[workers]]
+name = "fox-mu8-c8"
+target = "fox-mu8"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/fox-mu8/fox-mu8-ext-xor506-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[506, 8]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlwind-m0-c11"
+target = "whirlwind-m0"
+count = 1
+objective = "gates"
+depth_cap = 11
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/whirlwind-m0/whirlwind-m0-ext-xor169-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[169, 11]]
+
+[[workers]]
+name = "whirlwind-m1-c12"
+target = "whirlwind-m1"
+count = 1
+objective = "gates"
+depth_cap = 12
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/whirlwind-m1/whirlwind-m1-ext-xor176-depth12.json"]
+[workers.set]
+"scheduler.reference" = [[176, 12]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "grostl-c12"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 12
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/grostl/grostl-ext-xor354-depth12.json"]
+[workers.set]
+"scheduler.reference" = [[354, 12]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "whirlwind-m0-c12"
+target = "whirlwind-m0"
+count = 1
+objective = "gates"
+depth_cap = 12
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/whirlwind-m0/whirlwind-m0-ext-xor168-depth12.json"]
+[workers.set]
+"scheduler.reference" = [[168, 12]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "grostl-c13"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 13
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/grostl/grostl-ext-xor353-depth13.json"]
+[workers.set]
+"scheduler.reference" = [[353, 13]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "kuznyechik-l-step-c7"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/kuznyechik-l-step/kuznyechik-l-step.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 7
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/kuznyechik-l-step/kuznyechik-l-step-ext-xor196-depth7.json"]
+[workers.set]
+"scheduler.reference" = [[196, 7]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "aes-mc-invmc-combined-c14"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 14
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/aes-mc-invmc-combined/aes-mc-invmc-combined-ext-xor132-depth14.json"]
+[workers.set]
+"scheduler.reference" = [[132, 14]]
+
+[[workers]]
+name = "aes-mc-invmc-combined-c11"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 11
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/aes-mc-invmc-combined/aes-mc-invmc-combined-ext-xor133-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[133, 11]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "aes-mc-invmc-combined-c10"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 10
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/aes-mc-invmc-combined/aes-mc-invmc-combined-ext-xor134-depth10.json"]
+[workers.set]
+"scheduler.reference" = [[134, 10]]
+
+[[workers]]
+name = "aes-mc-invmc-combined-c9"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 9
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/aes-mc-invmc-combined/aes-mc-invmc-combined-ext-xor139-depth9.json"]
+[workers.set]
+"scheduler.reference" = [[139, 9]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "aes-mc-invmc-combined-c8"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/aes-mc-invmc-combined/aes-mc-invmc-combined-ext-xor143-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[143, 8]]
+
+[[workers]]
+name = "aes-mc-invmc-combined-c6"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 6
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/aes-mc-invmc-combined/aes-mc-invmc-combined-ext-xor149-depth6.json"]
+[workers.set]
+"scheduler.reference" = [[149, 6]]
+"scheduler.exhausted_proposals" = 100000

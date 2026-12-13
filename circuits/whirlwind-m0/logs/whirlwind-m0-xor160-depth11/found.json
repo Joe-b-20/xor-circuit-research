@@ -1,0 +1,53 @@
+{
+ "circuit": "whirlwind-m0-xor160-depth11.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T10:58:06.292+00:00",
+ "seconds_into_run": 751.937208014002,
+ "run": "waveD",
+ "run_id": "1825087aa2e64379b4c6472c0a5c4f37",
+ "worker": "whirlwind-m0-c12-00",
+ "depth_cap": 12,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "161@12",
+  "by": "us",
+  "source": "g161-d12-50c5e33007597624.json",
+  "lineage": [
+   {
+    "by": "us",
+    "point": "161@12",
+    "run": "waveC",
+    "worker": "whirlwind-m0-c12-00",
+    "chain_root": "shared:workers/whirlwind-m0-c11-00/records/g162-d12-70d299403eecd659.json"
+   },
+   {
+    "by": "us",
+    "point": "162@13",
+    "run": "waveB",
+    "worker": "whirlwind-m0-c12-00",
+    "chain_root": "best"
+   },
+   {
+    "by": "crypto-circuit-records",
+    "point": "168@12",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/whirlwindm0-xor168-d12.slp"
+   }
+  ]
+ },
+ "chain_root": "shared:workers/whirlwind-m0-c13-00/records/g160-d12-e43057dd8c0d6f85.json",
+ "circuit_sha256": "02d7f56069c0aac9d120b600fb0291ab1a11b7e843e1b88b49acf5041f334ea0",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

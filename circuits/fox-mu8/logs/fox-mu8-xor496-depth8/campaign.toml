@@ -1,0 +1,109 @@
+[campaign]
+name = "g7"
+seed = 20261307
+duration = "4h"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "khazad-c9"
+target = "khazad"
+count = 2
+objective = "gates"
+depth_cap = 9
+seeds = ["seeds/khazad-ext2-xor376-depth9.json", "seeds/khazad-c9-01-g348-d10-0ed8fee16a8445c0.json"]
+[workers.set]
+"scheduler.reference" = [[376, 9]]
+"construct.mix.bp" = 0.0
+"moves.walk.remove1.tries" = 4
+
+[[workers]]
+name = "khazad-c11"
+target = "khazad"
+count = 2
+objective = "gates"
+depth_cap = 11
+seeds = ["seeds/khazad-ext2-xor345-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[345, 11]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "khazad-c12"
+target = "khazad"
+count = 2
+objective = "gates"
+depth_cap = 12
+seeds = ["seeds/khazad-ext-xor342-depth12.json", "seeds/khazad-c12-01-g339-d13-b35efd314c1ddd24.json"]
+[workers.set]
+"scheduler.reference" = [[342, 12]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "fox-mu8-c7"
+target = "fox-mu8"
+count = 2
+objective = "gates"
+depth_cap = 7
+seeds = ["seeds/fox-mu8-ext2-xor518-depth7.json", "seeds/fox-mu8-c8-00-g501-d8-ac6cf8f3158cf412.json"]
+[workers.set]
+"scheduler.reference" = [[518, 7]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"moves.walk.remove1.tries" = 4
+
+[[workers]]
+name = "grostl-c8"
+target = "grostl"
+count = 2
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/grostl-ext2-xor377-depth8.json", "seeds/grostl-c8-00-g370-d9-2a2a79df5df60ab7.json"]
+[workers.set]
+"scheduler.reference" = [[377, 8]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "grostl-c10"
+target = "grostl"
+count = 2
+objective = "gates"
+depth_cap = 10
+seeds = ["seeds/grostl-ext2-xor355-depth10.json", "seeds/grostl-c10-00-g353-d11-945fec9695832187.json"]
+[workers.set]
+"scheduler.reference" = [[355, 10]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "clefia-m1-c8"
+target = "clefia-m1"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/clefia-m1-ext-xor100-depth8.json", "seeds/clefia-m1-c8-00-g101-d7-495bd23a30249a84.json"]
+[workers.set]
+"scheduler.reference" = [[100, 8]]
+"moves.walk.remove1.tries" = 4
+
+[[workers]]
+name = "twofish-c9"
+target = "twofish"
+count = 1
+objective = "gates"
+depth_cap = 9
+seeds = ["seeds/twofish-ext-xor107-depth9.json", "seeds/twofish-c9-00-g108-d8-4c51bb3ad44a096a.json"]
+[workers.set]
+"scheduler.reference" = [[107, 9]]
+"scheduler.exhausted_proposals" = 100000

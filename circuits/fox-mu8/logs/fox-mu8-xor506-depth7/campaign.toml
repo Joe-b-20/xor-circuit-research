@@ -1,0 +1,289 @@
+[campaign]
+name = "j7"
+seed = 20261327
+duration = "4h"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "khazad-c9a"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 9
+seeds = ["seeds/khazad-ext2-xor376-depth9.json"]
+[workers.set]
+"scheduler.reference" = [[376, 9]]
+"construct.mix.bp" = 0.0
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"acceptance.threshold.max_uphill" = 2
+"acceptance.threshold.best_window" = 4
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "khazad-c9b"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 9
+seeds = ["seeds/khazad-ext2-xor376-depth9.json"]
+[workers.set]
+"scheduler.reference" = [[376, 9]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.lns.rebuild.weight" = 6.0
+"moves.lns.rebuild.op_big" = 0.4
+"moves.lns.rebuild.deadline_p" = 0.25
+
+[[workers]]
+name = "khazad-c9c"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 9
+seeds = ["seeds/khazad-ext2-xor376-depth9.json"]
+[workers.set]
+"scheduler.reference" = [[376, 9]]
+"construct.mix.bp" = 0.0
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.walk.remove1.tries" = 4
+"moves.walk.repair.top_k" = 32
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "khazad-c11a"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 11
+seeds = ["seeds/khazad-ext2-xor345-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[345, 11]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"acceptance.threshold.max_uphill" = 2
+"acceptance.threshold.best_window" = 4
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "khazad-c11b"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 11
+seeds = ["seeds/khazad-ext2-xor345-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[345, 11]]
+"construct.mix.bp" = 0.0
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.lns.rebuild.weight" = 6.0
+"moves.lns.rebuild.op_big" = 0.4
+"moves.lns.rebuild.deadline_p" = 0.25
+
+[[workers]]
+name = "khazad-c11c"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 11
+seeds = ["seeds/khazad-ext2-xor345-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[345, 11]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.walk.remove1.tries" = 4
+"moves.walk.repair.top_k" = 32
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "fox-mu8-c7a"
+target = "fox-mu8"
+count = 1
+objective = "gates"
+depth_cap = 7
+seeds = ["seeds/fox-mu8-ext2-xor518-depth7.json"]
+[workers.set]
+"scheduler.reference" = [[518, 7]]
+"construct.mix.bp" = 0.0
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"acceptance.threshold.max_uphill" = 2
+"acceptance.threshold.best_window" = 4
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "fox-mu8-c7b"
+target = "fox-mu8"
+count = 1
+objective = "gates"
+depth_cap = 7
+seeds = ["seeds/fox-mu8-ext2-xor518-depth7.json"]
+[workers.set]
+"scheduler.reference" = [[518, 7]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.lns.rebuild.weight" = 6.0
+"moves.lns.rebuild.op_big" = 0.4
+"moves.lns.rebuild.deadline_p" = 0.25
+
+[[workers]]
+name = "fox-mu8-c7c"
+target = "fox-mu8"
+count = 1
+objective = "gates"
+depth_cap = 7
+seeds = ["seeds/fox-mu8-ext2-xor518-depth7.json"]
+[workers.set]
+"scheduler.reference" = [[518, 7]]
+"construct.mix.bp" = 0.0
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.walk.remove1.tries" = 4
+"moves.walk.repair.top_k" = 32
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "grostl-c8a"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/grostl-ext2-xor377-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[377, 8]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"acceptance.threshold.max_uphill" = 2
+"acceptance.threshold.best_window" = 4
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "grostl-c8b"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/grostl-ext2-xor377-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[377, 8]]
+"construct.mix.bp" = 0.0
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.lns.rebuild.weight" = 6.0
+"moves.lns.rebuild.op_big" = 0.4
+"moves.lns.rebuild.deadline_p" = 0.25
+
+[[workers]]
+name = "grostl-c8c"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/grostl-ext2-xor377-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[377, 8]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.walk.remove1.tries" = 4
+"moves.walk.repair.top_k" = 32
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "grostl-c10a"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 10
+seeds = ["seeds/grostl-ext2-xor355-depth10.json"]
+[workers.set]
+"scheduler.reference" = [[355, 10]]
+"construct.mix.bp" = 0.0
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"acceptance.threshold.max_uphill" = 2
+"acceptance.threshold.best_window" = 4
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "grostl-c10b"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 10
+seeds = ["seeds/grostl-ext2-xor355-depth10.json"]
+[workers.set]
+"scheduler.reference" = [[355, 10]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.lns.rebuild.weight" = 6.0
+"moves.lns.rebuild.op_big" = 0.4
+"moves.lns.rebuild.deadline_p" = 0.25

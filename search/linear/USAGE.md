@@ -20,7 +20,7 @@ python3 -m unittest discover -s search/linear/xorflux/tests -t search/linear # t
 ```
 
 A map is named after its folder in `circuits/` (`aes-mixcolumns`, `aria`, `twofish`, `grostl`,
-`clefia-m1`, ...; `map list` shows all 59); a path to any `.mat.txt` file works too. Every
+`clefia-m1`, ...; `map list` shows all 61); a path to any `.mat.txt` file works too. Every
 command has `--help`.
 
 ## Commands
@@ -166,3 +166,45 @@ jq -r 'select(.ev=="frontier") | "\(.t|floor)s \(.point.gates)@\(.point.depth) \
 ```
 
 All fields are listed in [xorflux/telemetry/schema.md](xorflux/telemetry/schema.md).
+
+## v9 (xorflux9)
+
+v9 is in [xorflux9/](xorflux9/) beside v8 and takes the same commands, campaign files and
+knobs; replace `xorflux` by `xorflux9` in the commands above. It has been tested on Python
+3.12 only. What differs:
+
+```bash
+python3 search/linear/xorflux9/native/build.py                        # build the C++ kernel with g++ (optional)
+python3 search/linear/xorflux9 quick aes-mixcolumns --seconds 60      # uses the C++ kernel when it is built
+python3 search/linear/xorflux9 quick aes-mixcolumns --seconds 60 --set engine.backend=python
+python3 search/linear/xorflux9 quick aes-mixcolumns --seconds 60 --profile v9
+
+python3 -m unittest discover -s search/linear/xorflux9/tests -t search/linear                           # tests on the C++ kernel, about 4 minutes on 4 CPUs
+XORFLUX9_BACKEND=python python3 -m unittest discover -s search/linear/xorflux9/tests -t search/linear   # the same tests on the Python kernel
+```
+
+- **The kernel.** `engine.backend` is `auto` (the default: the C++ kernel when its module
+  loads, the map has at most 256 inputs and the target has no `timing` entry; otherwise the
+  Python kernel), `native` (an error if the module cannot load) or `python`. The environment
+  variable `XORFLUX9_BACKEND` overrides `auto`. The C++ kernel needs g++ and the CPython
+  headers and nothing else. `xorflux9/native/build.py` builds it and exits with status 1 if that
+  fails; when the module is missing or older than its sources, the first run builds it. With
+  the same seed and deterministic settings the two kernels give the same trajectory; the
+  C++ kernel made 3.0–11.8 times as many proposals per CPU-second as v8 in single-worker runs
+  on 12 cases
+  ([bench9/results/v8-vs-v9-standard-2026-12-12.md](bench9/results/v8-vs-v9-standard-2026-12-12.md)).
+- **The `v9` profile** (`--profile v9`, or `profiles = ["default", "v9"]` in a campaign file)
+  counts the restart timers and the scheduler's half-life in proposals instead of seconds,
+  with figures converted from v8's timers at v8's speed
+  ([xorflux9/DESIGN.md](xorflux9/DESIGN.md) section 6.1). Without it v9 keeps v8's
+  timers in seconds, which hold more proposals on the faster kernel.
+- **Options v9 adds** are all off by default; `config explain` documents each, and
+  [xorflux9/DESIGN.md](xorflux9/DESIGN.md) section 6.2 says what was measured for each.
+- **Searches seeded from an already small circuit at its depth cap, on large maps:** consider
+  `objective.soft_depth_slack = 0` (`--set objective.soft_depth_slack=0`, or in a group's
+  `[workers.set]`). On 2026-12-13, Khazad workers at depth cap 9 seeded from a 376-gate
+  circuit spent 99.9% of their proposals at depth 10 with the default slack of 1 and found
+  nothing in 8 h; with slack 0 they reached 359 gates in 15 min.
+
+The developer reference is [xorflux9/DESIGN.md](xorflux9/DESIGN.md), with the known
+limitations in its section 8.

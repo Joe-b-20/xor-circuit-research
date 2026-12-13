@@ -1,0 +1,87 @@
+[campaign]
+name = "waveG"
+seed = 20261301
+duration = "4h"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "khazad-c9"
+target = "khazad"
+count = 3
+objective = "gates"
+depth_cap = 9
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/khazad/khazad-ext2-xor376-depth9.json", "~/xcr-v9-runs/ext-2026-12-13/waveF/workers/khazad-c9-01/records/g348-d10-0ed8fee16a8445c0.json"]
+[workers.set]
+"scheduler.reference" = [[376, 9]]
+"construct.mix.bp" = 0.0
+"moves.walk.remove1.tries" = 4
+
+[[workers]]
+name = "khazad-c11"
+target = "khazad"
+count = 3
+objective = "gates"
+depth_cap = 11
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/khazad/khazad-ext2-xor345-depth11.json"]
+[workers.set]
+"scheduler.reference" = [[345, 11]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "khazad-c12"
+target = "khazad"
+count = 3
+objective = "gates"
+depth_cap = 12
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/khazad/khazad-ext-xor342-depth12.json", "~/xcr-v9-runs/ext-2026-12-13/waveF/workers/khazad-c12-01/records/g339-d13-b35efd314c1ddd24.json"]
+[workers.set]
+"scheduler.reference" = [[342, 12]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "fox-mu8-c7"
+target = "fox-mu8"
+count = 3
+objective = "gates"
+depth_cap = 7
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/fox-mu8/fox-mu8-ext2-xor518-depth7.json", "~/xcr-v9-runs/ext-2026-12-13/waveF/workers/fox-mu8-c8-00/records/g501-d8-ac6cf8f3158cf412.json"]
+[workers.set]
+"scheduler.reference" = [[518, 7]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"moves.walk.remove1.tries" = 4
+
+[[workers]]
+name = "grostl-c8"
+target = "grostl"
+count = 3
+objective = "gates"
+depth_cap = 8
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/grostl/grostl-ext2-xor377-depth8.json", "~/xcr-v9-runs/ext-2026-12-13/waveF/workers/grostl-c8-00/records/g370-d9-2a2a79df5df60ab7.json"]
+[workers.set]
+"scheduler.reference" = [[377, 8]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "grostl-c10"
+target = "grostl"
+count = 3
+objective = "gates"
+depth_cap = 10
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/seeds/grostl/grostl-ext2-xor355-depth10.json", "~/xcr-v9-runs/ext-2026-12-13/waveF/workers/grostl-c10-00/records/g353-d11-945fec9695832187.json"]
+[workers.set]
+"scheduler.reference" = [[355, 10]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000

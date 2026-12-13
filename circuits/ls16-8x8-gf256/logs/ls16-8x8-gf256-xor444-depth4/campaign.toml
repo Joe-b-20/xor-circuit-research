@@ -1,0 +1,176 @@
+[campaign]
+name = "i7"
+seed = 20261213
+duration = "8h"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "fox-mu8-c5"
+target = "fox-mu8"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/fox-mu8-xor612-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[612, 5]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "grostl-c5"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/grostl-xor460-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[460, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "jpst17-8x8-gf256-inv-c5"
+target = "jpst17-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/jpst17-8x8-gf256-inv-xor573-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[573, 5]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "jpst17-8x8-gf256-inv-c6"
+target = "jpst17-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 6
+seeds = ["seeds/jpst17-8x8-gf256-inv-xor520-depth6.json"]
+[workers.set]
+"scheduler.reference" = [[520, 6]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "klsw17-m-8x8-gf256-inv-c5"
+target = "klsw17-m-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/klsw17-m-8x8-gf256-inv-xor402-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[402, 5]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "klsw17-m-8x8-gf256-inv-c6"
+target = "klsw17-m-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 6
+seeds = ["seeds/klsw17-m-8x8-gf256-inv-xor368-depth6.json"]
+[workers.set]
+"scheduler.reference" = [[368, 6]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "klsw17-m-8x8-gf256-c5"
+target = "klsw17-m-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/klsw17-m-8x8-gf256-xor358-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[358, 5]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "skop15-8x8-gf256-c5"
+target = "skop15-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/skop15-8x8-gf256-xor427-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[427, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "skop15-8x8-gf256-inv-c5"
+target = "skop15-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/skop15-8x8-gf256-inv-xor378-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[378, 5]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "bkl16-8x8-gf256-c4"
+target = "bkl16-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 4
+seeds = ["seeds/bkl16-8x8-gf256-xor510-depth4.json"]
+[workers.set]
+"scheduler.reference" = [[510, 4]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "ss17-8x8-gf256-c4"
+target = "ss17-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 4
+seeds = ["seeds/ss17-8x8-gf256-xor437-depth4.json"]
+[workers.set]
+"scheduler.reference" = [[437, 4]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "ls16-8x8-gf256-c4"
+target = "ls16-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 4
+seeds = ["seeds/ls16-8x8-gf256-xor447-depth4.json"]
+[workers.set]
+"scheduler.reference" = [[447, 4]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "khazad-c6"
+target = "khazad"
+count = 1
+objective = "gates"
+depth_cap = 6
+seeds = ["seeds/khazad-xor434-depth6.json"]
+[workers.set]
+"scheduler.reference" = [[434, 6]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "skop15-8x8-gf16-inv-c5"
+target = "skop15-8x8-gf16-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/skop15-8x8-gf16-inv-xor200-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[200, 5]]
+"scheduler.exhausted_proposals" = 100000

@@ -19,7 +19,8 @@ This repository uses data from the circuit repository of the National Institute 
 and Technology (NIST): https://github.com/usnistgov/Circuits, at commits
 8366158a4324ef902ce740f29ddc9f7ebb1018b2 (seeds of the first linear maps, 2026-10),
 0876577bc2c9ce214a4c7f84b7f9b9eb02e5092f (the 53 linear maps added 2026-10-30) and
-3d807741f937d29d3bef4f32f142ccda0cda9070 (the AES S-box circuits, pinned 2026-11-14), and
+12030e3187853d670158608d986568416b425307 (the AES S-box circuits, pinned 2026-12-13;
+3d807741f937d29d3bef4f32f142ccda0cda9070 before, 2026-11-14), and
 NIST's list of circuits, https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits.
 NIST is the source of that data. NIST's terms for its data are at
 https://www.nist.gov/open/license.
@@ -35,9 +36,9 @@ Files derived from it, and how they were changed (2026-10-30 unless noted):
 - The NIST columns of circuits/README.md: gate counts and depths (for the S-box, NIST's four
   metrics) read from NIST's files and its list of circuits.
 - search/nonlinear/seeds/{aes-sbox,aes-invsbox,aes-sbox-sel,sbox,old-2020}/: byte-for-byte
-  copies of the 207 files of data/slp/aes/ in those folders at commit
-  3d807741f937d29d3bef4f32f142ccda0cda9070 (2026-11-14; first imported at 0876577 on
-  2026-10-29): 204 circuit files of the AES S-box, its inverse and a forward/inverse selector,
+  copies of the 261 files of data/slp/aes/ in those folders at commit
+  12030e3187853d670158608d986568416b425307 (2026-12-13; first imported at 0876577 on
+  2026-10-29): 258 circuit files of the AES S-box, its inverse and a forward/inverse selector,
   and 3 NIST README.md files kept as NIST-README.md. search/nonlinear/seeds/MANIFEST.json lists
   every file with its NIST path, URL and SHA-256. Several of those files are external
   contributions NIST credits in their headers (28-AND and 35-AND circuits by Milad Nasr,
@@ -70,6 +71,42 @@ contributed by Milad Nasr, and circuits from github.com/umizame/S-box_29-AND,
 github.com/xiangzejun/Optimizing_Implementations_of_Linear_Layers and
 github.com/rub-hgi/shorter_linear_slps_for_mds_matrices, the last under the MIT license).
 They keep their authors' rights and terms; this repository's licenses do not cover them.
+
+
+Circuits from crypto-circuit-records (Eugene Volokitin)
+-------------------------------------------------------
+This repository uses circuits from https://github.com/jeckside/crypto-circuit-records at
+commits 7ae14af (release v1.0.0, imported 2026-12-12) and 9005373 (release v2.0.0, imported
+2026-12-13). That repository is under the MIT license, Copyright (c) 2026 Eugene Volokitin
+(SUAI); the license text is in search/linear/external/crypto-circuit-records/LICENSE.
+
+Files derived from it, and how they were changed:
+- search/linear/external/crypto-circuit-records/<map>/ccr-g<G>-d<D>.json: 48 of its XOR
+  circuits, converted from its .slp and .circ.txt files into this repository's JSON format with
+  no relabelling; each file names its source file, commit and URL. They keep their author's
+  rights and terms.
+- circuits/<map>/ for 24 linear maps: the 56 circuits found by XORFlux v9 on 2026-12-13.
+  Every one of them was found by a search that started from one of the circuits
+  above, or from a circuit of ours that descends from one; each circuit's header and found.json
+  name the circuit it started from and the lineage back to crypto-circuit-records, and seed.json
+  in its logs is the start circuit itself.
+- circuits/aes-mc-invmc-combined/ and circuits/kuznyechik-l-step/: maps this repository did not
+  have before. The matrices were derived from that repository's files and checked against
+  their definitions (circuits/crosscheck.py).
+Several of that repository's v2.0.0 circuits were themselves found with this repository's
+XORFlux v8, as its README states.
+
+
+Code that follows CPython
+-------------------------
+search/linear/xorflux9/native/ reproduces parts of CPython 3.12 so that the C++ kernel makes
+the same random choices and visits containers in the same order as the Python kernel:
+pyrandom.hpp follows Modules/_randommodule.c (the MT19937 generator of Makoto Matsumoto and
+Takuji Nishimura, Copyright (C) 1997-2002, distributed under a 3-clause BSD license) and
+Lib/random.py; moves_common.hpp and rebuild.hpp follow CPython's hashes of int, tuple and
+frozenset and its float summation. CPython is Copyright (c) 2001 Python Software Foundation,
+under the PSF License Agreement. init_genrand and init_by_array in
+pyrandom.hpp are transcriptions of the functions of those names.
 
 
 Circuits from published work

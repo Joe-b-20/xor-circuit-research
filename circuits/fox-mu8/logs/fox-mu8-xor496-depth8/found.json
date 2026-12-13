@@ -1,0 +1,46 @@
+{
+ "circuit": "fox-mu8-xor496-depth8.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T15:29:27.829+00:00",
+ "seconds_into_run": 739.8027338450775,
+ "run": "g7",
+ "run_id": "f687c91cfac4421fb40760291e9ce69a",
+ "worker": "fox-mu8-c7-01",
+ "depth_cap": 7,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "501@8",
+  "by": "us",
+  "source": "fox-mu8-c8-00-g501-d8-ac6cf8f3158cf412.json",
+  "lineage": [
+   {
+    "by": "us",
+    "point": "501@8",
+    "run": "waveF",
+    "worker": "fox-mu8-c8-00",
+    "chain_root": "best"
+   },
+   {
+    "by": "crypto-circuit-records",
+    "point": "506@8",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/foxmu8-xor506-d8.slp"
+   }
+  ]
+ },
+ "chain_root": "seed",
+ "circuit_sha256": "ce1c50d1bb3e1ea50890d3e606b6542bd315f00821ed71ba8516f4ce57f73c61",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

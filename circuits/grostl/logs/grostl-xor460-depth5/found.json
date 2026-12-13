@@ -1,0 +1,46 @@
+{
+ "circuit": "grostl-xor460-depth5.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T10:41:15.293+00:00",
+ "seconds_into_run": 7010.900808855004,
+ "run": "waveC",
+ "run_id": "c7681c3ff13a48a5a1dcb29e7270282d",
+ "worker": "grostl-c5-00",
+ "depth_cap": 5,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "461@5",
+  "by": "us",
+  "source": "g461-d5-019239ed70b242f2.json",
+  "lineage": [
+   {
+    "by": "us",
+    "point": "461@5",
+    "run": "waveA",
+    "worker": "grostl-c5-00",
+    "chain_root": "best"
+   },
+   {
+    "by": "crypto-circuit-records",
+    "point": "493@5",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/grostl-xor493-d5.slp"
+   }
+  ]
+ },
+ "chain_root": "best",
+ "circuit_sha256": "7951abf790758f6ee3c9b6fe281987a738f8b12cb8f44c8363126588b26347e4",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

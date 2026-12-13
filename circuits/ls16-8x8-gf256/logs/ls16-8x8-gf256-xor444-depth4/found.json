@@ -1,0 +1,46 @@
+{
+ "circuit": "ls16-8x8-gf256-xor444-depth4.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T14:06:12.291+00:00",
+ "seconds_into_run": 2072.2374945000047,
+ "run": "i7",
+ "run_id": "df78e2be2a374264953cf198232eff7b",
+ "worker": "ls16-8x8-gf256-c4-00",
+ "depth_cap": 4,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "447@4",
+  "by": "us",
+  "source": "ls16-8x8-gf256-xor447-depth4.json",
+  "lineage": [
+   {
+    "by": "us",
+    "point": "447@4",
+    "run": "waveA",
+    "worker": "ls16-8x8-gf256-c4-00",
+    "chain_root": "seed"
+   },
+   {
+    "by": "crypto-circuit-records",
+    "point": "460@4",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/ls16-8x8-gf256-xor460-d4.slp"
+   }
+  ]
+ },
+ "chain_root": "best",
+ "circuit_sha256": "c77d7e8692743747a716ba991b7a78a3dcbeac0f6d9eac111b585ec180517b76",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

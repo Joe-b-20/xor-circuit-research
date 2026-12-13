@@ -1,0 +1,91 @@
+[campaign]
+name = "j5"
+seed = 20261325
+duration = "4h"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "clefia-m1-c8a"
+target = "clefia-m1"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/clefia-m1-ext-xor100-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[100, 8]]
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"acceptance.threshold.max_uphill" = 2
+"acceptance.threshold.best_window" = 4
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "clefia-m1-c8b"
+target = "clefia-m1"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/clefia-m1-ext-xor100-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[100, 8]]
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.lns.rebuild.weight" = 6.0
+"moves.lns.rebuild.op_big" = 0.4
+"moves.lns.rebuild.deadline_p" = 0.25
+
+[[workers]]
+name = "clefia-m1-c8c"
+target = "clefia-m1"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/clefia-m1-ext-xor100-depth8.json"]
+[workers.set]
+"scheduler.reference" = [[100, 8]]
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.walk.remove1.tries" = 4
+"moves.walk.repair.top_k" = 32
+"acceptance.threshold.uphill_p" = 0.3
+
+[[workers]]
+name = "grostl-c10c"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 10
+seeds = ["seeds/grostl-ext2-xor355-depth10.json"]
+[workers.set]
+"scheduler.reference" = [[355, 10]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+"objective.soft_depth_slack" = 0
+"restart.w_fresh" = 0.0
+"restart.w_best" = 0.6
+"restart.w_elite" = 0.2
+"restart.w_shared" = 0.2
+"moves.walk.remove1.tries" = 4
+"moves.walk.repair.top_k" = 32
+"acceptance.threshold.uphill_p" = 0.3

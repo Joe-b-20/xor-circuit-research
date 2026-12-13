@@ -1,0 +1,39 @@
+{
+ "circuit": "whirlpool-maelstrom-xor391-depth6.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T13:23:26.496+00:00",
+ "seconds_into_run": 1066.0660018680064,
+ "run": "waveE",
+ "run_id": "d3ae1b50622a482ea7363030359bb365",
+ "worker": "whirlpool-maelstrom-c6-00",
+ "depth_cap": 6,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "401@6",
+  "by": "crypto-circuit-records",
+  "source": "whirlpool-maelstrom-ext2-xor401-depth6.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "401@6",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "9005373",
+    "release": "v2.0.0",
+    "source_file": "v2_xorflux_collab/pareto_middepth_d4_d18/whirlpool-maelstrom/whirlpool-maelstrom-xor401-depth6.circ.txt"
+   }
+  ]
+ },
+ "chain_root": "seed",
+ "circuit_sha256": "3a28385bcb82e6649e9af72c3a91a9c93251d34e17ff02a6c79b514534c561ca",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

@@ -1,5 +1,6 @@
-# Independent circuit checker, the XORFlux and BoolFlux test suites and the hardware benchmark's
-# unit tests, on every push and pull request.
+# Independent circuit checker and its second check, the XORFlux (v8, and v9 on its C++ and
+# Python kernels) and BoolFlux test suites and the hardware benchmark's unit tests, on every
+# push and pull request.  Not run here: v9's ASan/UBSan fuzzer and the Lean certificates.
 name: checks
 
 on:
@@ -22,6 +23,10 @@ jobs:
           python-version: "3.12"
       - name: Check every circuit, linear and Boolean, and NIST's seeds (standard library only, no search code)
         run: python3 circuits/check.py
+      - name: Second check of every circuit and map file (independent verifier, maps against NIST's circuits)
+        run: python3 circuits/crosscheck.py
+      - name: Second check's tests (circuits/tests)
+        run: python3 -m unittest discover -s circuits/tests -t circuits
       - name: Checker library tests (circuits/boolcirc)
         run: python3 -m unittest discover -s circuits/boolcirc/tests -t circuits
 
@@ -40,6 +45,37 @@ jobs:
           python-version: ${{ matrix.python }}
       - name: Unit tests (includes the second verifier over every XOR-only circuit)
         run: python3 -m unittest discover -s search/linear/xorflux/tests -t search/linear
+
+  xorflux9:
+    name: XORFlux v9 tests (C++ kernel and Python kernel, Python 3.12)
+    runs-on: ubuntu-latest   # 4 vCPUs; the suite passes pinned to 4 CPUs (taskset -c 0-3)
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      # Python 3.12 only: the C++ kernel reproduces CPython 3.12 internals (the random.Random
+      # stream, hashes), and v9 has not been tested on other versions.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the C++ kernel with g++ (exits non-zero if a module fails to build)
+        run: |
+          g++ --version
+          python3 search/linear/xorflux9/native/build.py
+      - name: The C++ kernel loads for every mask width (64, 128, 256 bits)
+        run: |
+          python3 - <<'EOF'
+          import sys
+          sys.path.insert(0, "search/linear")
+          from xorflux9.core import native_state
+          for n in (32, 128, 256):
+              module, reason = native_state.load(n, build=False)
+              assert module is not None, (n, reason)
+              print(n, module.__name__, reason)
+          EOF
+      - name: Unit tests on the C++ kernel
+        run: python3 -m unittest discover -s search/linear/xorflux9/tests -t search/linear
+      - name: Unit tests on the Python kernel
+        run: XORFLUX9_BACKEND=python python3 -m unittest discover -s search/linear/xorflux9/tests -t search/linear
 
   boolflux:
     name: BoolFlux tests (Python ${{ matrix.python }})

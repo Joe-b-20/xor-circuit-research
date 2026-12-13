@@ -1,0 +1,38 @@
+[campaign]
+name = "g5"
+seed = 20261305
+duration = "4h"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "clefia-m1-c8"
+target = "clefia-m1"
+count = 2
+objective = "gates"
+depth_cap = 8
+seeds = ["seeds/clefia-m1-ext-xor100-depth8.json", "seeds/clefia-m1-c8-00-g101-d7-495bd23a30249a84.json"]
+[workers.set]
+"scheduler.reference" = [[100, 8]]
+"moves.walk.remove1.tries" = 4
+
+[[workers]]
+name = "twofish-c9"
+target = "twofish"
+count = 2
+objective = "gates"
+depth_cap = 9
+seeds = ["seeds/twofish-ext-xor107-depth9.json", "seeds/twofish-c9-00-g108-d8-4c51bb3ad44a096a.json"]
+[workers.set]
+"scheduler.reference" = [[107, 9]]
+"scheduler.exhausted_proposals" = 100000

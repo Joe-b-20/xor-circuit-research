@@ -1,0 +1,39 @@
+{
+ "circuit": "whirlpool-maelstrom-xor383-depth9.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T15:08:33.454+00:00",
+ "seconds_into_run": 2239.324413770999,
+ "run": "waveF",
+ "run_id": "9896a7d1ca7f409b91049a37216e5cc4",
+ "worker": "whirlpool-maelstrom-c9-00",
+ "depth_cap": 9,
+ "move": "depth.repair",
+ "seed": {
+  "kind": "file",
+  "point": "390@9",
+  "by": "crypto-circuit-records",
+  "source": "whirlpool-maelstrom-ext-xor390-depth9.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "390@9",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/whirlpool-xor390-d9.slp"
+   }
+  ]
+ },
+ "chain_root": "best",
+ "circuit_sha256": "390e6d2f4275890af84df44bd8a2c783fc4ccfefa0af45601c9be7b520575724",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

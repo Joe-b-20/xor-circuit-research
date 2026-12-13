@@ -1,0 +1,58 @@
+[campaign]
+name = "i5"
+seed = 20261213
+duration = "8h"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "skop15-8x8-gf16-c4"
+target = "skop15-8x8-gf16"
+count = 1
+objective = "gates"
+depth_cap = 4
+seeds = ["seeds/skop15-8x8-gf16-xor193-depth4.json"]
+[workers.set]
+"scheduler.reference" = [[193, 4]]
+
+[[workers]]
+name = "whirlwind-m0-c12"
+target = "whirlwind-m0"
+count = 1
+objective = "gates"
+depth_cap = 12
+seeds = ["seeds/whirlwind-m0-xor160-depth12.json"]
+[workers.set]
+"scheduler.reference" = [[160, 12]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlwind-m1-c14"
+target = "whirlwind-m1"
+count = 1
+objective = "gates"
+depth_cap = 14
+seeds = ["seeds/whirlwind-m1-xor168-depth14.json"]
+[workers.set]
+"scheduler.reference" = [[168, 14]]
+
+[[workers]]
+name = "klsw17-m-8x8-gf16-0x13-inv-c5"
+target = "klsw17-m-8x8-gf16-0x13-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["seeds/klsw17-m-8x8-gf16-0x13-inv-xor197-depth5.json"]
+[workers.set]
+"scheduler.reference" = [[197, 5]]
+"scheduler.exhausted_proposals" = 100000

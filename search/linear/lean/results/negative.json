@@ -1,0 +1,392 @@
+[
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "original",
+  "change": "unchanged",
+  "lean_rc": 0,
+  "failing_theorems": [],
+  "as_expected": true,
+  "first_error": ""
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "operand",
+  "change": "gate 29: (42,43) -> (42,0)",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__operand.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "drop-gate",
+  "change": "gate 19 removed (claim G-1)",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__drop_gate.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "output",
+  "change": "output 9: 32 -> 57",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__output.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "forward-ref",
+  "change": "gate 6 reads signal 23",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__forward_ref.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "depth-1",
+  "change": "claim depth 8",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__depth_1.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "gates-1",
+  "change": "claim 41 gates",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__gates_1.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "depth+1",
+  "change": "claim depth 10",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__depthp1.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "matrix-bit",
+  "change": "row 5 bit 15 flipped",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__matrix_bit.lean:37:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "xnor",
+  "change": "gate 41 made XNOR",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__xnor.lean:38:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "src-matrix",
+  "change": "matrix file byte 8 flipped",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_source"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__src_matrix.lean:107:2: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "joltik-xor42-depth9.circ.txt",
+  "mutation": "src-circuit",
+  "change": "circuit file: x10 -> x0 in 'XOR t19 x10 t12'",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "joltik_xor42_depth9_source"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/joltik_xor42_depth9__src_circuit.lean:107:2: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "original",
+  "change": "unchanged",
+  "lean_rc": 0,
+  "failing_theorems": [],
+  "as_expected": true,
+  "first_error": ""
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "operand",
+  "change": "gate 24: (30,38) -> (30,0)",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__operand.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "drop-gate",
+  "change": "gate 17 removed (claim G-1)",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__drop_gate.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "output",
+  "change": "output 0: 38 -> 45",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__output.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "forward-ref",
+  "change": "gate 2 reads signal 21",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__forward_ref.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "depth-1",
+  "change": "claim depth 4",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__depth_1.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "gates-1",
+  "change": "claim 27 gates",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__gates_1.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "depth+1",
+  "change": "claim depth 6",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__depthp1.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "matrix-bit",
+  "change": "row 2 bit 11 flipped",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__matrix_bit.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "xnor",
+  "change": "gate 26 made XNOR",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__xnor.lean:36:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "src-matrix",
+  "change": "matrix file byte 7 flipped",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_source"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__src_matrix.lean:93:2: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "aes-sbox-bottom-xor28-depth5.circ.txt",
+  "mutation": "src-circuit",
+  "change": "circuit file: x6 -> x0 in 'XOR t15 x6 t7'",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "aes_sbox_bottom_xor28_depth5_source"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/aes_sbox_bottom_xor28_depth5__src_circuit.lean:93:2: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "original",
+  "change": "unchanged",
+  "lean_rc": 0,
+  "failing_theorems": [],
+  "as_expected": true,
+  "first_error": ""
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "operand",
+  "change": "gate 444: (398,323) -> (398,0)",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__operand.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "drop-gate",
+  "change": "gate 237 removed (claim G-1)",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__drop_gate.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "output",
+  "change": "output 29: 550 -> 571",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__output.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "forward-ref",
+  "change": "gate 379 reads signal 444",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__forward_ref.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "depth-1",
+  "change": "claim depth 3",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__depth_1.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "gates-1",
+  "change": "claim 507 gates",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__gates_1.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "depth+1",
+  "change": "claim depth 5",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__depthp1.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "matrix-bit",
+  "change": "row 63 bit 48 flipped",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__matrix_bit.lean:107:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "xnor",
+  "change": "gate 507 made XNOR",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_correct"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__xnor.lean:108:26: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "src-matrix",
+  "change": "matrix file byte 8 flipped",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_source"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__src_matrix.lean:556:2: error: Tactic `decide` proved that the proposition"
+ },
+ {
+  "circuit": "bkl16-8x8-gf256-xor508-depth4.circ.txt",
+  "mutation": "src-circuit",
+  "change": "circuit file: t43 -> x0 in 'XOR t255 t43 t127'",
+  "lean_rc": 1,
+  "failing_theorems": [
+   "bkl16_8x8_gf256_xor508_depth4_source"
+  ],
+  "as_expected": true,
+  "first_error": "<checkout>/search/linear/lean/XorCert/certs/negative/bkl16_8x8_gf256_xor508_depth4__src_circuit.lean:556:2: error: Tactic `decide` proved that the proposition"
+ }
+]

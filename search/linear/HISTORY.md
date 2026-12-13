@@ -14,7 +14,7 @@ Claims marked † come from development notes that are not part of this reposito
 - [Version numbers](#version-numbers)
 - [Timeline](#timeline)
 - [Before v1 (June to October 2026)](#before-v1-june-to-october-2026)
-- [Versions](#versions) (v1–v8, the ones kept in this repository)
+- [Versions](#versions) (v1–v9, the ones kept in this repository)
 - [Failed experiments and dead ends](#failed-experiments-and-dead-ends)
 - [Decisions that shaped v8](#decisions-that-shaped-v8)
 - [Constructors and the generality rule](#constructors-and-the-generality-rule)
@@ -47,6 +47,7 @@ nothing, not kept).
 | Oct 22–23 | aes_search v3.0.0 | MixColumns | nothing (475 CPU-h) | — |
 | Oct 24–28 | multi-engine search framework | S-box bottom, FOX MU4/MU8, Joltik, InvMixColumns | FOX MU4 128@7, FOX MU8 538@9 | **v2–v4** |
 | Oct 28–30 | one chain per worker (xorsearch, renamed XORFlux) | 6 maps, then all 59 | see [circuits/](../../circuits/README.md) | **v5–v8** |
+| Dec 12–13 | v8's search on a C++ kernel, started from circuits of an external repository | 24 maps | see [circuits/](../../circuits/README.md) | **v9** |
 
 ## Before v1 (June to October 2026)
 
@@ -123,14 +124,15 @@ circuit later shrunk by v8's polish stays credited to the version that found it.
 | Version | What | Ran | Code | Circuits |
 |---|---|---|---|---:|
 | v1 | MixColumns-only pipeline (aes_search 2.0.0) | 2026-10-21/22 | [versions/v1-mixcolumns-pipeline](versions/v1-mixcolumns-pipeline/) | 0 (kept: its 89@4 came first) |
-| v2 | multi-engine search framework | 2026-10-24/27 | [versions/v2-search-framework](versions/v2-search-framework/) | 1 |
-| v3 | the same framework, depth-focused campaign | 2026-10-27/28 | [versions/v3-search-framework](versions/v3-search-framework/) | 2 |
+| v2 | multi-engine search framework | 2026-10-24/27 | [versions/v2-search-framework](versions/v2-search-framework/) | 0 (its circuits have since been replaced) |
+| v3 | the same framework, depth-focused campaign | 2026-10-27/28 | [versions/v3-search-framework](versions/v3-search-framework/) | 0 (its circuits have since been replaced) |
 | v4 | the same framework, InvMixColumns campaign | 2026-10-28 | [versions/v4-search-framework](versions/v4-search-framework/) | 0 (kept: its 168@5 was our first depth-5 InvMixColumns) |
-| v5 | first `xorsearch`: one chain per worker | 2026-10-28 | [versions/v5-xorsearch](versions/v5-xorsearch/) | 1 |
-| v6 | `xorsearch` as run on 2026-10-29 | 2026-10-29 | [versions/v6-xorsearch](versions/v6-xorsearch/) | 16 |
-| v7 | v6 plus depth slack 1, repair exit, seed repair, remove-one dead skip | 2026-10-29/30 | [versions/v7-xorsearch](versions/v7-xorsearch/) | 10 |
-| v8 | current: v7 plus the own-depth polish of new points below the search cap; renamed XORFlux | 2026-10-30 | [xorflux/](xorflux/) | 171 |
+| v5 | first `xorsearch`: one chain per worker | 2026-10-28 | [versions/v5-xorsearch](versions/v5-xorsearch/) | 0 (its circuits have since been replaced) |
+| v6 | `xorsearch` as run on 2026-10-29 | 2026-10-29 | [versions/v6-xorsearch](versions/v6-xorsearch/) | 14 |
+| v7 | v6 plus depth slack 1, repair exit, seed repair, remove-one dead skip | 2026-10-29/30 | [versions/v7-xorsearch](versions/v7-xorsearch/) | 6 |
+| v8 | current: v7 plus the own-depth polish of new points below the search cap; renamed XORFlux | 2026-10-30 | [xorflux/](xorflux/) | 128 |
 | v9 prototype | v8 plus adopt-on-improve, archive sampling past the record cap, a log-only watcher | 2026-10-31/11-02 | [diff against v8](../../circuits/aes-invmixcolumns/logs/aes-invmixcolumns-xor118-depth5/v9-prototype.diff) | 1 |
+| v9 | v8's search with the value-set kernel, the walk, LNS-rebuild and depth-repair move bodies and the depth-3 scan also in C++; new search options, all off by default | 2026-12-12/13 | [xorflux9/](xorflux9/) | 56 |
 
 **v1 (Oct 20–22): a better MixColumns pipeline.** aes_search 2.0.0 kept the July engine and
 added deadline-aware reconstruction, coordinated translations, joint triple/quartet cores and
@@ -189,6 +191,27 @@ depth 5, from our 168@5, the adopt side reached 120@5 in 4.1 h and 118@5 at 42.3
 NIST's 119@5; the control side reached 121@5. On MixColumns at depth 4 the control side kept
 the July 91@4 line and found 89@4 in 15 minutes, while the adopt side moved all its workers
 to NIST's 90@4 in the first seconds and stayed there. It is not part of `xorflux/`.
+
+**v9 (Dec 12–13): the same search on a C++ kernel.** v9 began on 2026-12-12 as a copy of v8
+with the package renamed ([xorflux9/](xorflux9/)); v8 stays in `xorflux/` unchanged as the
+reference. The value-set kernel, the proposal bodies of the walk, LNS-rebuild and depth-repair
+moves and the depth-3 scan were also written in C++ (one CPython extension built with g++;
+without it the Python kernel runs). The unit tests require the C++ to follow the Python code
+step for step: with the same seed and deterministic settings both kernels must give the same
+trajectory, and v9 on its Python kernel with every new option off must give v8's
+([xorflux9/V9-ARCHITECTURE.md](xorflux9/V9-ARCHITECTURE.md)). In single-worker runs on 12
+cases v9 made 3.0–11.8 times as many proposals per CPU-second as v8
+([bench9/results/v8-vs-v9-standard-2026-12-12.md](bench9/results/v8-vs-v9-standard-2026-12-12.md));
+a campaign-mode comparison was not run. It is not built from the v9 prototype's diff: the
+prototype's three options (adopt-on-improve, archive sampling past the record cap, the group
+watcher) are in v9 as options that are off by default, beside foundation restarts, search
+timers counted in proposals and the options listed in
+[xorflux9/DESIGN.md](xorflux9/DESIGN.md) section 6.2, none of which has been benchmarked on its
+own. Its campaigns of Dec 12–13 all started from circuits of the external repository
+[crypto-circuit-records](https://github.com/jeckside/crypto-circuit-records) (releases v1.0.0
+and v2.0.0; credit in [NOTICE](../../NOTICE) and [circuits/](../../circuits/README.md)), and
+the v9 circuits in circuits/ are the ones those campaigns found for 24 maps. v9 has been
+tested on Python 3.12 only.
 
 ## Failed experiments and dead ends
 
@@ -267,9 +290,12 @@ is in [circuits/SEARCH-TIME.md](../../circuits/SEARCH-TIME.md). For the whole pr
 | Oct 21–23 | laptop | 548–796 worker-h (v1), 475 CPU-h (aes_search v3) |
 | Oct 24–28 | laptop | 1,871 worker-h (v2–v4) |
 | Oct 28–30 | laptop | ≈630 worker-h (v5–v8), half of it in runs that kept no circuit |
+| Dec 13 | laptop and two home servers | ≈415 worker-h (v9, 19 campaign runs from external circuits), ≈84 of it in runs that kept no circuit |
 
-The laptop is an Intel Core i7-13700H (14 cores, 20 hardware threads, 64 GB) under WSL2. Its
-GPU (RTX 4060 Laptop) was used only for the learned-policy pilot.
+The laptop is an Intel Core i7-13700H (14 cores, 20 hardware threads, 64 GB) under WSL2. Its GPU
+(RTX 4060 Laptop) was used only for the learned-policy pilot. The home servers of v9's runs are an
+Intel Core i7-10875H (8 cores, 16 hardware threads) and an Intel Core i5-1035G1 (4 cores, 8
+hardware threads).
 
 
 ## About `versions/`

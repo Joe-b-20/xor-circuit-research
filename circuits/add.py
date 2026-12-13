@@ -165,8 +165,13 @@ def write(rec, provenance, logs, found, force=False, prefer=None):
     return path
 
 
-def from_run(record_path, code="search/linear/xorflux", version="latest", force=False):
-    """Provenance and logs of a record written by xorflux inside a campaign run directory."""
+def from_run(record_path, code="search/linear/xorflux", version="latest", force=False, origin=None):
+    """Provenance and logs of a record written by xorflux inside a campaign run directory.
+
+    origin (optional): {"by": name, "start": text, "lineage": [...]} for a start circuit that is
+    neither NIST's nor found from scratch by us, e.g. another repository's circuit or one of our
+    circuits that descends from one; "start" replaces the description of the start circuit and
+    "lineage" is stored in found.json."""
     record_path = pathlib.Path(record_path).resolve()
     rec = json.loads(record_path.read_text())
     meta = rec.get("metadata") or {}
@@ -189,16 +194,22 @@ def from_run(record_path, code="search/linear/xorflux", version="latest", force=
         seed = {"kind": "file", "point": f"{info.get('gates')}@{info.get('depth')}",
                 "by": "NIST" if nist else "us", "source": pathlib.Path(full).name}
         seed_file = run / info["snapshot"] if info.get("snapshot") else None
+        if origin:
+            seed["by"] = origin["by"]
+            if origin.get("lineage"):
+                seed["lineage"] = origin["lineage"]
     found = {"version": version, "code": code, "found_utc": meta.get("saved_utc"),
              "seconds_into_run": meta.get("t"), "run": plan.get("name"), "run_id": meta.get("run_id"),
              "worker": meta.get("worker"), "depth_cap": meta.get("depth_cap"), "move": meta.get("move"),
              "seed": seed}
     start = (f"{'NIST' if seed['by'] == 'NIST' else 'our'} {seed['point']} circuit (seed.json in the logs)"
              if seed.get("kind") == "file" else "fresh roots")
+    if origin and seed.get("kind") == "file":
+        start = origin["start"]
     root = str(meta.get("root"))
     found["chain_root"] = root
     if "#" in root:
-        started = f"a fresh root ({root})"
+        started = f"a fresh root ({root})" + (f"; the worker began from {start}" if origin else "")
     elif root == "seed":
         started = start
     else:
@@ -220,8 +231,11 @@ def main():
     ap.add_argument("--version", default="latest", help="version label written into the file")
     ap.add_argument("--code", default="search/linear/xorflux", help="where the code that found it lives")
     ap.add_argument("--force", action="store_true", help="replace an existing file at that point")
+    ap.add_argument("--origin", help="JSON file {by, start, lineage} describing a start circuit that "
+                                     "came from another repository (see from_run)")
     a = ap.parse_args()
-    path = from_run(a.record, a.code, a.version, a.force)
+    origin = json.loads(pathlib.Path(a.origin).read_text()) if a.origin else None
+    path = from_run(a.record, a.code, a.version, a.force, origin)
     print(f"wrote {path.relative_to(ROOT.parent)} and its logs/{path.name[:-len('.circ.txt')]}/")
 
 

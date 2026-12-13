@@ -1,0 +1,214 @@
+[campaign]
+name = "waveD"
+seed = 20261213
+duration = "33m"
+profiles = ["default", "v9"]
+sharing = "pull"
+
+[set]
+"engine.backend" = "native"
+"engine.skip_futile" = true
+"engine.seed_repair_rounds" = 4
+"engine.charge_bookkeeping" = false
+"engine.fresh_repair_clears_expiry" = true
+"worker.record_writes" = "background"
+"restart.repair_loop" = 50
+"campaign.collect_on_change" = true
+
+[[workers]]
+name = "skop15-8x8-gf16-inv-c5"
+target = "skop15-8x8-gf16-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/skop15-8x8-gf16-inv-c5-00/records/g201-d5-b90a99c6bd10187b.json"]
+[workers.set]
+"scheduler.reference" = [[201, 5]]
+
+[[workers]]
+name = "fox-mu8-c5"
+target = "fox-mu8"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/fox-mu8-c5-00/records/g612-d5-8c7ef315ac1f11f3.json"]
+[workers.set]
+"scheduler.reference" = [[612, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "bkl16-8x8-gf256-c4"
+target = "bkl16-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 4
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/bkl16-8x8-gf256-c4-00/records/g510-d4-1fbaa4bc766485b4.json"]
+[workers.set]
+"scheduler.reference" = [[510, 4]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "skop15-8x8-gf16-c4"
+target = "skop15-8x8-gf16"
+count = 1
+objective = "gates"
+depth_cap = 4
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/skop15-8x8-gf16-c4-00/records/g193-d4-67242e052ce6f10a.json"]
+[workers.set]
+"scheduler.reference" = [[193, 4]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlwind-m0-c13"
+target = "whirlwind-m0"
+count = 1
+objective = "gates"
+depth_cap = 13
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/whirlwind-m0-c13-00/records/g160-d13-a058dd0163054e44.json"]
+[workers.set]
+"scheduler.reference" = [[160, 13]]
+
+[[workers]]
+name = "grostl-c5"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/grostl-c5-00/records/g460-d5-8e518deef4cfdb74.json"]
+[workers.set]
+"scheduler.reference" = [[460, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "klsw17-m-8x8-gf256-c5"
+target = "klsw17-m-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/klsw17-m-8x8-gf256-c5-00/records/g358-d5-c7996c52c77a4b45.json"]
+[workers.set]
+"scheduler.reference" = [[358, 5]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "aes-mc-invmc-combined-c9"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 9
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveB/workers/aes-mc-invmc-combined-c9-00/records/g133-d9-c8a10a28c30c73c0.json"]
+[workers.set]
+"scheduler.reference" = [[133, 9]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlwind-m0-c12"
+target = "whirlwind-m0"
+count = 1
+objective = "gates"
+depth_cap = 12
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveC/workers/whirlwind-m0-c12-00/records/g161-d12-50c5e33007597624.json"]
+[workers.set]
+"scheduler.reference" = [[161, 12]]
+
+[[workers]]
+name = "jpst17-8x8-gf256-inv-c5"
+target = "jpst17-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveA/workers/jpst17-8x8-gf256-inv-c5-00/records/g574-d5-f47a88212336cc82.json"]
+[workers.set]
+"scheduler.reference" = [[574, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "aes-mc-invmc-combined-c8"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 8
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveB/workers/aes-mc-invmc-combined-c8-00/records/g134-d8-c661e301fdc1fd4c.json"]
+[workers.set]
+"scheduler.reference" = [[134, 8]]
+
+[[workers]]
+name = "jpst17-8x8-gf256-inv-c6"
+target = "jpst17-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 6
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveA/workers/jpst17-8x8-gf256-inv-c6-00/records/g520-d6-5e6abdb95369f8d4.json"]
+[workers.set]
+"scheduler.reference" = [[520, 6]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "whirlwind-m1-c5"
+target = "whirlwind-m1"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveA/workers/whirlwind-m1-c5-00/records/g214-d5-ba55f89503147136.json"]
+[workers.set]
+"scheduler.reference" = [[214, 5]]
+
+[[workers]]
+name = "grostl-c13"
+target = "grostl"
+count = 1
+objective = "gates"
+depth_cap = 13
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveB/workers/grostl-c13-00/records/g350-d13-56feb9e967a17e31.json"]
+[workers.set]
+"scheduler.reference" = [[350, 13]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "skop15-8x8-gf256-c5"
+target = "skop15-8x8-gf256"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveB/workers/skop15-8x8-gf256-c5-00/records/g427-d5-fd2fe10251b6733b.json"]
+[workers.set]
+"scheduler.reference" = [[427, 5]]
+"construct.mix.bp" = 0.0
+
+[[workers]]
+name = "klsw17-m-8x8-gf16-0x13-inv-c5"
+target = "klsw17-m-8x8-gf16-0x13-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveA/workers/klsw17-m-8x8-gf16-0x13-inv-c5-00/records/g198-d5-75dabd8911e7ca0a.json"]
+[workers.set]
+"scheduler.reference" = [[198, 5]]
+"scheduler.exhausted_proposals" = 100000
+
+[[workers]]
+name = "aes-mc-invmc-combined-c6"
+target = "~/xcr-v9-runs/ext-2026-12-13/newtargets/aes-mc-invmc-combined/aes-mc-invmc-combined.mat.txt"
+count = 1
+objective = "gates"
+depth_cap = 6
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveB/workers/aes-mc-invmc-combined-c6-00/records/g139-d6-529694c49e4d2824.json"]
+[workers.set]
+"scheduler.reference" = [[139, 6]]
+
+[[workers]]
+name = "klsw17-m-8x8-gf256-inv-c5"
+target = "klsw17-m-8x8-gf256-inv"
+count = 1
+objective = "gates"
+depth_cap = 5
+seeds = ["~/xcr-v9-runs/ext-2026-12-13/waveA/workers/klsw17-m-8x8-gf256-inv-c5-00/records/g407-d5-294da45826ca4508.json"]
+[workers.set]
+"scheduler.reference" = [[407, 5]]
+"construct.mix.bp" = 0.0
+"scheduler.exhausted_proposals" = 100000

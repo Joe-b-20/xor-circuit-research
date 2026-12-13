@@ -1,0 +1,39 @@
+{
+ "circuit": "twofish-xor107-depth8.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T15:49:20.179+00:00",
+ "seconds_into_run": 1923.0743914690102,
+ "run": "g5",
+ "run_id": "60bfcc4766164f628c493ccec407ced8",
+ "worker": "twofish-c9-00",
+ "depth_cap": 9,
+ "move": "lns.rebuild",
+ "seed": {
+  "kind": "file",
+  "point": "107@9",
+  "by": "crypto-circuit-records",
+  "source": "twofish-ext-xor107-depth9.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "107@9",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/twofish-xor107-d9.slp"
+   }
+  ]
+ },
+ "chain_root": "naive#1327888555",
+ "circuit_sha256": "a10ca1e2908b7a3714f3a83c47b491cf7818f5d3d6c6d1bc10ec39784654dc12",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

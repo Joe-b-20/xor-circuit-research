@@ -1,0 +1,39 @@
+{
+ "circuit": "kuznyechik-l-step-xor178-depth7.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T07:27:42.605+00:00",
+ "seconds_into_run": 360.15343697200296,
+ "run": "waveB",
+ "run_id": "00fb916c53394c0eae175fe2ed62398b",
+ "worker": "kuznyechik-l-step-c7-00",
+ "depth_cap": 7,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "196@7",
+  "by": "crypto-circuit-records",
+  "source": "kuznyechik-l-step-ext-xor196-depth7.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "196@7",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/kuznyechik-l-step-xor196-d7.slp"
+   }
+  ]
+ },
+ "chain_root": "seed",
+ "circuit_sha256": "af1182d220b4ecd422256e652e0efd77e9a69fda9093bd6c3ad79dfc96d5f8ef",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "circuit": "grostl-xor347-depth10.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T22:11:06.068+00:00",
+ "seconds_into_run": 3220.9355812530266,
+ "run": "j5",
+ "run_id": "234381c9102c486f9e59bd74953147ee",
+ "worker": "grostl-c10c-00",
+ "depth_cap": 10,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "355@10",
+  "by": "crypto-circuit-records",
+  "source": "grostl-ext2-xor355-depth10.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "355@10",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "9005373",
+    "release": "v2.0.0",
+    "source_file": "v2_xorflux_collab/pareto_middepth_d4_d18/grostl/grostl-xor355-depth10.circ.txt"
+   }
+  ]
+ },
+ "chain_root": "best",
+ "circuit_sha256": "ca5f931ca836d5d68bed3337aa916d9c526f7386023be4ef4f8f203b986a4b72",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}

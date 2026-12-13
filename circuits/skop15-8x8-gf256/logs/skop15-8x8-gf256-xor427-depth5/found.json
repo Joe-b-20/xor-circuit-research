@@ -1,0 +1,39 @@
+{
+ "circuit": "skop15-8x8-gf256-xor427-depth5.circ.txt",
+ "version": "v9",
+ "code": "search/linear/xorflux9",
+ "found_utc": "2026-12-13T07:54:14.869+00:00",
+ "seconds_into_run": 1952.417300674002,
+ "run": "waveB",
+ "run_id": "00fb916c53394c0eae175fe2ed62398b",
+ "worker": "skop15-8x8-gf256-c5-00",
+ "depth_cap": 5,
+ "move": "walk.remove1",
+ "seed": {
+  "kind": "file",
+  "point": "466@5",
+  "by": "crypto-circuit-records",
+  "source": "skop15-8x8-gf256-ext-xor466-depth5.json",
+  "lineage": [
+   {
+    "by": "crypto-circuit-records",
+    "point": "466@5",
+    "repository": "https://github.com/jeckside/crypto-circuit-records",
+    "commit": "7ae14af",
+    "release": "v1.0.0",
+    "source_file": "circuits/skop15-8x8-gf256-xor466-d5.slp"
+   }
+  ]
+ },
+ "chain_root": "seed",
+ "circuit_sha256": "00285fa734d66bd60874498ae83fc01dbe90e4c97bc85e6da72eb23346d4f1b3",
+ "logs": [
+  "campaign.toml",
+  "dossier.json",
+  "events.jsonl.gz",
+  "plan.json.gz",
+  "record.json",
+  "seed.json",
+  "verification.json"
+ ]
+}
