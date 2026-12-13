@@ -19,6 +19,14 @@ directly (summary [below](#research-searching-for-physically-better-circuits)).
 
 ## Results
 
+NIST's circuits here are those of its repository at commit `3d807741` (2026-11-14), the pin when
+the benchmarks ran. NIST has since published 31 more S-box and 23 more inverse S-box circuits and
+new MixColumns and InvMixColumns circuits (pin `12030e31`, in
+[search/nonlinear/seeds/](../search/nonlinear/seeds/)); they are not benchmarked, and the results
+below are not updated for them. With them, 20 of the 59 pairs below, the first pair among them,
+are with a NIST circuit that a newer NIST circuit matches or beats, and NIST's front has 8 new
+circuits that one of ours matches or beats and that have no pair here.
+
 **The first pair**, the inverse S-box: BoolFlux 40/4/134/12 against NIST 45/4/141/12
 (#AND / AND depth / #gates / gate depth). NIST's numbers, then ours (bold where ours is smaller),
 and the change:

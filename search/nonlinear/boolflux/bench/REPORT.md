@@ -84,10 +84,11 @@ circuit to about 683 gates in 5–10 s, more than 300 s of local search achieves
 on top make it worse, because each changes AND functions and the XOR cones around them must be
 rebuilt. On good AES circuits 120 s gives 1–3 gates, all from the gate kernel; the skeleton
 stage returned its input in 11 of 12 cases. The 124-gate circuit is 38/4/124/14: no NIST circuit
-dominates it, neither at the pin of the time (e6ac0d0) nor at the current one (3d80774, best at
+dominated it at the pin of the time (e6ac0d0) or at the next one (3d80774, best at
 GD ≤ 14: 33/4/125/14). Our later
 [37/4/121/14](../../../../circuits/aes-sbox/aes-sbox-a37-ad4-g121-gd14-xx84-36.circ.txt), found
-from it, does. The 103-gate circuit is dominated by NIST's 32/7/103/32.
+from it, does, and so does NIST's 33/4/119/14 of the current pin (12030e3), which also dominates
+that circuit of ours. The 103-gate circuit is dominated by NIST's 32/7/103/32.
 
 ### Berkeley ABC
 

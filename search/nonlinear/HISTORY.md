@@ -21,7 +21,7 @@ NIST's counting unless stated.
 - [Timeline](#timeline)
 - [Groundwork (October 31)](#groundwork-october-31)
 - [Stages](#stages)
-- [Three NIST pins](#three-nist-pins)
+- [Four NIST pins](#four-nist-pins)
 - [Failed experiments and dead ends](#failed-experiments-and-dead-ends)
 - [Exact results inside stated cases](#exact-results-inside-stated-cases)
 - [Decisions that shaped BoolFlux](#decisions-that-shaped-boolflux)
@@ -223,16 +223,17 @@ fed. At the end of the day [circuits/](../../circuits/README.md) held 73 forward
 inverse points and 8 of its 9 direction-select points; no run lowered the smallest A or AD of
 either direction.
 
-## Three NIST pins
+## Four NIST pins
 
 Every comparison is against one pinned commit of NIST's repository, with metrics recomputed from
-the files. The pin moved twice:
+the files. The pin moved three times:
 
 | Pin | Date | Forward AES S-box circuits | What changed for us |
 |---|---|---:|---|
 | 0876577 | Oct 29 | 70 (46 in `aes-sbox/`) | the first claims: 18 points new, fewest gates at GD ≤ 11 to 14, 18, 19 |
 | e6ac0d0 | Nov 13 | 102 | NIST had published 32 more forward circuits, among them 159@10, 148@11, 141@12, 133@13, 127@14: 13 of the 18 points and the GD 11 and 12 claims withdrawn; 12 tuples new |
 | 3d80774 | Nov 14 | 104 | two more forward circuits; one of our tuples, 34/4/139/13, now equals NIST's |
+| 12030e3 | Dec 13 | 135 | NIST had published 31 more forward and 23 more inverse circuits (Nov 18 to 25), at gate depths 11 to 16 and 20: 10 of our 77 forward circuits are no longer new (2 equalled, 8 dominated) and 7 of our 48 inverse ones (all dominated); they are kept for the hardware benchmarks and marked. We dominate 18 of NIST's 41 forward Pareto points (before: 23 of 33) and 15 of its 37 inverse ones (before: 22 of 33); direction select is unchanged (8 of 9) |
 
 That correction is why every result is checked against a pinned set by `aes_check.py` before it
 is reported, and why [seeds/](seeds/) records the pin.

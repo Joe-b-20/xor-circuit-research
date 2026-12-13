@@ -54,7 +54,7 @@ Boolean function MC ≤ 3 (Boyar–Matthews–Peralta 2013).
 ## AES S-box
 
 The NIST library and its counts are those of NIST's circuit repository, pinned at commit
-`3d807741f937d29d3bef4f32f142ccda0cda9070`: 104 forward S-box circuits (folders `aes-sbox/`,
+`12030e3187853d670158608d986568416b425307`: 135 forward S-box circuits (folders `aes-sbox/`,
 `sbox/`, `old-2020/`), mirrored in [search/nonlinear/seeds/](../../seeds/). The comparison of
 our circuits with all of them is in [circuits/README.md](../../../../circuits/README.md). The
 earlier circuits in that library from the literature:

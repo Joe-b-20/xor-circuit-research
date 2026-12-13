@@ -128,8 +128,8 @@ python3 circuits/check.py                                                       
 `(A, AD, G, GD)` with every circuit of the same function in the pinned NIST set in
 [seeds/](seeds/): it lists those with all four metrics ≤ (equality counts as dominated, so a
 circuit equal to NIST's is not new) and the published best G at the circuit's caps.
-`--function` is `aes-sbox` (the default, 91 NIST circuits: `seeds/aes-sbox/`, `old-2020/*-fwd-*`,
-`sbox/*-fwd-*`), `aes-invsbox` (91: `seeds/aes-invsbox/`, `old-2020/*-rev-*`, `sbox/*-inv-*`) or
+`--function` is `aes-sbox` (the default, 135 NIST circuits: `seeds/aes-sbox/`, `old-2020/*-fwd-*`,
+`sbox/*-fwd-*`), `aes-invsbox` (114: `seeds/aes-invsbox/`, `old-2020/*-rev-*`, `sbox/*-inv-*`) or
 `auto` (the function each file computes). The same choice is `$BOOLFLUX_FUNCTION` for the hub and
 the method scripts ([boolflux/aesfn.py](boolflux/aesfn.py)).
 

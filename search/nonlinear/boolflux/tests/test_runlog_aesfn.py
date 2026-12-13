@@ -181,10 +181,10 @@ class TestInverse(unittest.TestCase):
         """every pinned NIST inverse S-box circuit passes both verifiers as aes-invsbox, fails as aes-sbox, is
         detected as the inverse, and is placed against the inverse set (dominated by itself)"""
         files = aesfn.published_files('aes-invsbox')
-        self.assertEqual(len(files), 91)
+        self.assertEqual(len(files), 114)
         self.assertTrue(set(files).isdisjoint(aesfn.published_files('aes-sbox')))
         pub = AC.published('aes-invsbox')
-        self.assertEqual(len(pub), 91)
+        self.assertEqual(len(pub), 114)
         for f in files:
             r = AC.check(f, 'aes-invsbox')
             self.assertTrue(r['ok'] and r['core_ok'] and r['independent_ok'] and r['metrics_agree'], (f, r.get('errors')))
@@ -209,7 +209,7 @@ class TestInverse(unittest.TestCase):
         self.assertFalse(HC.verify(c)[0])                                         # default: forward
         with function('aes-invsbox'):
             ok, info = HC.verify(c); self.assertTrue(ok, info)
-            self.assertEqual(len(HC.published()), 91)
+            self.assertEqual(len(HC.published()), 114)
             self.assertEqual(OC.AES, list(aesfn.table('aes-invsbox')))
             self.assertEqual(OC.target(INV117.name)['ref'], str(INV117.resolve()))
             self.assertEqual(OC.limits(INV117.name), {'A': 32, 'AD': 4, 'G': 117, 'GD': 21})
