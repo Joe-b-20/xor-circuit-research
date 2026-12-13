@@ -1,0 +1,386 @@
+
+A = v8h1 (xorflux [] {'PYTHONHASHSEED': '1'})
+B = v8h2 (xorflux [] {'PYTHONHASHSEED': '2'})
+
+case                       variant      seed  steps  result
+mc-cap3-root               default         1    500  identical (500 steps, 7 rec)
+mc-cap3-root               default         2    500  identical (500 steps, 1 rec)
+mc-cap3-root               restarts        1    500  identical (500 steps, 6 rec)
+mc-cap3-root               restarts        2    500  identical (500 steps, 1 rec)
+mc-cap3-root               resume          1    500  identical (500 steps, 7 rec)
+mc-cap3-root               resume          2    500  identical (500 steps, 1 rec)
+mc-cap3-root               ckpt            1    500  identical (500 steps, 7 rec)
+mc-cap3-root               ckpt            2    500  identical (500 steps, 1 rec)
+mc-cap3-root               noreplay        1    500  identical (500 steps, 7 rec)
+mc-cap3-root               noreplay        2    500  identical (500 steps, 1 rec)
+mc-cap3-root               epochs          1    500  identical (500 steps, 7 rec)
+mc-cap3-root               epochs          2    500  identical (500 steps, 1 rec)
+mc-cap4-july91             default         1   3000  identical (3000 steps, 21 rec)
+mc-cap4-july91             default         2   3000  identical (3000 steps, 16 rec)
+mc-cap4-july91             default         3   3000  identical (3000 steps, 8 rec)
+mc-cap4-july91             restarts        1   3000  identical (3000 steps, 5 rec)
+mc-cap4-july91             restarts        2   3000  identical (3000 steps, 3 rec)
+mc-cap4-july91             restarts        3   3000  identical (3000 steps, 2 rec)
+mc-cap4-july91             restarts_work    1   3000  identical (3000 steps, 4 rec)
+mc-cap4-july91             restarts_work    2   3000  identical (3000 steps, 3 rec)
+mc-cap4-july91             restarts_work    3   3000  identical (3000 steps, 5 rec)
+mc-cap4-july91             resume          1   3000  identical (3000 steps, 21 rec)
+mc-cap4-july91             resume          2   3000  identical (3000 steps, 16 rec)
+mc-cap4-july91             resume          3   3000  identical (3000 steps, 8 rec)
+mc-cap4-july91             ckpt            1   3000  identical (3000 steps, 21 rec)
+mc-cap4-july91             ckpt            2   3000  identical (3000 steps, 16 rec)
+mc-cap4-july91             ckpt            3   3000  identical (3000 steps, 8 rec)
+mc-cap4-july91             noreplay        1   3000  identical (3000 steps, 20 rec)
+mc-cap4-july91             noreplay        2   3000  identical (3000 steps, 1 rec)
+mc-cap4-july91             noreplay        3   3000  identical (3000 steps, 19 rec)
+mc-cap4-july91             structural      1   3000  DIVERGED@420 [K,P,work]  (expect nondeterministic (wall-clock kernels))
+mc-cap4-july91             structural      2   3000  DIVERGED@405 [P,R] hash-only, observable@406 [move,work]  (expect nondeterministic (wall-clock kernels))
+mc-cap4-july91             structural      3   3000  DIVERGED@408 [P,R] hash-only, observable@410 [move,work]  (expect nondeterministic (wall-clock kernels))
+mc-cap4-nist90             default         1   3000  identical (3000 steps, 13 rec)
+mc-cap4-nist90             default         2   3000  identical (3000 steps, 7 rec)
+mc-cap4-nist90             restarts        1   3000  identical (3000 steps, 2 rec)
+mc-cap4-nist90             restarts        2   3000  identical (3000 steps, 1 rec)
+mc-cap4-nist90             resume          1   3000  identical (3000 steps, 13 rec)
+mc-cap4-nist90             resume          2   3000  identical (3000 steps, 7 rec)
+mc-cap4-nist90             ckpt            1   3000  identical (3000 steps, 13 rec)
+mc-cap4-nist90             ckpt            2   3000  identical (3000 steps, 7 rec)
+mc-cap5-root               default         1   3000  identical (3000 steps, 37 rec)
+mc-cap5-root               default         2   3000  identical (3000 steps, 12 rec)
+mc-cap5-root               default         3   3000  identical (3000 steps, 36 rec)
+mc-cap5-root               restarts        1   3000  identical (3000 steps, 31 rec)
+mc-cap5-root               restarts        2   3000  identical (3000 steps, 1 rec)
+mc-cap5-root               restarts        3   3000  identical (3000 steps, 36 rec)
+mc-cap5-root               resume_restarts    1   3000  identical (3000 steps, 31 rec)
+mc-cap5-root               resume_restarts    2   3000  identical (3000 steps, 1 rec)
+mc-cap5-root               resume_restarts    3   3000  identical (3000 steps, 36 rec)
+mc-cap5-root               noreplay        1   3000  identical (3000 steps, 37 rec)
+mc-cap5-root               noreplay        2   3000  identical (3000 steps, 8 rec)
+mc-cap5-root               noreplay        3   3000  identical (3000 steps, 37 rec)
+imc-cap5-nist96d8          default         1   1500  identical (1500 steps, 52 rec)
+imc-cap5-nist96d8          default         2   1500  identical (1500 steps, 59 rec)
+imc-cap5-nist96d8          restarts        1   1500  identical (1500 steps, 52 rec)
+imc-cap5-nist96d8          restarts        2   1500  identical (1500 steps, 59 rec)
+imc-cap5-nist96d8          resume          1   1500  identical (1500 steps, 52 rec)
+imc-cap5-nist96d8          resume          2   1500  identical (1500 steps, 59 rec)
+imc-cap5-nist96d8          ckpt            1   1500  identical (1500 steps, 52 rec)
+imc-cap5-nist96d8          ckpt            2   1500  identical (1500 steps, 59 rec)
+imc-cap5-nist96d8          fresh           1   1500  identical (1500 steps, 42 rec)
+imc-cap5-nist96d8          fresh           2   1500  identical (1500 steps, 14 rec)
+imc-cap6-nist95d9          default         1   1500  identical (1500 steps, 33 rec)
+imc-cap6-nist95d9          default         2   1500  identical (1500 steps, 43 rec)
+imc-cap6-nist95d9          restarts        1   1500  identical (1500 steps, 33 rec)
+imc-cap6-nist95d9          restarts        2   1500  identical (1500 steps, 38 rec)
+imc-cap6-nist95d9          resume          1   1500  identical (1500 steps, 33 rec)
+imc-cap6-nist95d9          resume          2   1500  identical (1500 steps, 43 rec)
+imc-cap6-nist95d9          ckpt            1   1500  identical (1500 steps, 33 rec)
+imc-cap6-nist95d9          ckpt            2   1500  identical (1500 steps, 43 rec)
+imc-cap6-nist95d9          fresh           1   1500  identical (1500 steps, 53 rec)
+imc-cap6-nist95d9          fresh           2   1500  identical (1500 steps, 25 rec)
+joltik-cap3                default         1    600  identical (600 steps, 8 rec)
+joltik-cap3                default         2    600  identical (600 steps, 6 rec)
+joltik-cap3                restarts        1    600  identical (600 steps, 9 rec)
+joltik-cap3                restarts        2    600  identical (600 steps, 7 rec)
+joltik-cap3                resume          1    600  identical (600 steps, 8 rec)
+joltik-cap3                resume          2    600  identical (600 steps, 6 rec)
+joltik-cap3                ckpt            1    600  identical (600 steps, 8 rec)
+joltik-cap3                ckpt            2    600  identical (600 steps, 6 rec)
+joltik-cap3                fresh           1    600  identical (600 steps, 10 rec)
+joltik-cap3                fresh           2    600  identical (600 steps, 1 rec)
+joltik-cap3                structural      1    600  DIVERGED@462 [K,P,R,S,gates_after,neutral]  (expect nondeterministic (wall-clock kernels))
+joltik-cap3                structural      2    600  DIVERGED@409 [K,P,R,S,accepted,neutral]  (expect nondeterministic (wall-clock kernels))
+joltik-cap5                default         1   3000  identical (3000 steps, 9 rec)
+joltik-cap5                default         2   3000  identical (3000 steps, 21 rec)
+joltik-cap5                default         3   3000  identical (3000 steps, 17 rec)
+joltik-cap5                restarts        1   3000  identical (3000 steps, 12 rec)
+joltik-cap5                restarts        2   3000  identical (3000 steps, 14 rec)
+joltik-cap5                restarts        3   3000  identical (3000 steps, 11 rec)
+joltik-cap5                restarts_work    1   3000  identical (3000 steps, 9 rec)
+joltik-cap5                restarts_work    2   3000  identical (3000 steps, 12 rec)
+joltik-cap5                restarts_work    3   3000  identical (3000 steps, 12 rec)
+joltik-cap5                resume          1   3000  identical (3000 steps, 9 rec)
+joltik-cap5                resume          2   3000  identical (3000 steps, 21 rec)
+joltik-cap5                resume          3   3000  identical (3000 steps, 17 rec)
+joltik-cap5                ckpt            1   3000  identical (3000 steps, 9 rec)
+joltik-cap5                ckpt            2   3000  identical (3000 steps, 21 rec)
+joltik-cap5                ckpt            3   3000  identical (3000 steps, 17 rec)
+joltik-cap5                fresh           1   3000  identical (3000 steps, 35 rec)
+joltik-cap5                fresh           2   3000  identical (3000 steps, 1 rec)
+joltik-cap5                fresh           3   3000  identical (3000 steps, 28 rec)
+joltik-cap5                noreplay        1   3000  identical (3000 steps, 7 rec)
+joltik-cap5                noreplay        2   3000  identical (3000 steps, 5 rec)
+joltik-cap5                noreplay        3   3000  identical (3000 steps, 14 rec)
+joltik-cap5                epochs          1   3000  identical (3000 steps, 9 rec)
+joltik-cap5                epochs          2   3000  identical (3000 steps, 21 rec)
+joltik-cap5                epochs          3   3000  identical (3000 steps, 17 rec)
+fox4-cap7                  default         1   1500  identical (1500 steps, 28 rec)
+fox4-cap7                  default         2   1500  identical (1500 steps, 16 rec)
+fox4-cap7                  restarts        1   1500  identical (1500 steps, 26 rec)
+fox4-cap7                  restarts        2   1500  identical (1500 steps, 12 rec)
+fox4-cap7                  resume          1   1500  identical (1500 steps, 28 rec)
+fox4-cap7                  resume          2   1500  identical (1500 steps, 16 rec)
+fox4-cap7                  ckpt            1   1500  identical (1500 steps, 28 rec)
+fox4-cap7                  ckpt            2   1500  identical (1500 steps, 16 rec)
+fox4-cap7                  fresh           1   1500  identical (1500 steps, 48 rec)
+fox4-cap7                  fresh           2   1500  identical (1500 steps, 9 rec)
+sbox-bottom-cap4           default         1   3000  identical (3000 steps, 17 rec)
+sbox-bottom-cap4           default         2   3000  identical (3000 steps, 28 rec)
+sbox-bottom-cap4           default         3   3000  identical (3000 steps, 12 rec)
+sbox-bottom-cap4           restarts        1   3000  identical (3000 steps, 3 rec)
+sbox-bottom-cap4           restarts        2   3000  identical (3000 steps, 10 rec)
+sbox-bottom-cap4           restarts        3   3000  identical (3000 steps, 4 rec)
+sbox-bottom-cap4           resume          1   3000  identical (3000 steps, 17 rec)
+sbox-bottom-cap4           resume          2   3000  identical (3000 steps, 28 rec)
+sbox-bottom-cap4           resume          3   3000  identical (3000 steps, 12 rec)
+sbox-bottom-cap4           ckpt            1   3000  identical (3000 steps, 17 rec)
+sbox-bottom-cap4           ckpt            2   3000  identical (3000 steps, 28 rec)
+sbox-bottom-cap4           ckpt            3   3000  identical (3000 steps, 12 rec)
+sbox-bottom-cap4           fresh           1   3000  identical (3000 steps, 44 rec)
+sbox-bottom-cap4           fresh           2   3000  identical (3000 steps, 16 rec)
+sbox-bottom-cap4           fresh           3   3000  identical (3000 steps, 31 rec)
+twofish-cap7               default         1   1500  identical (1500 steps, 3 rec)
+twofish-cap7               default         2   1500  identical (1500 steps, 4 rec)
+twofish-cap7               restarts        1   1500  identical (1500 steps, 3 rec)
+twofish-cap7               restarts        2   1500  identical (1500 steps, 3 rec)
+twofish-cap7               resume          1   1500  identical (1500 steps, 3 rec)
+twofish-cap7               resume          2   1500  identical (1500 steps, 4 rec)
+twofish-cap7               ckpt            1   1500  identical (1500 steps, 3 rec)
+twofish-cap7               ckpt            2   1500  identical (1500 steps, 4 rec)
+twofish-cap7               fresh           1   1500  identical (1500 steps, 47 rec)
+twofish-cap7               fresh           2   1500  identical (1500 steps, 6 rec)
+clefia-m1-cap6             default         1   1500  identical (1500 steps, 14 rec)
+clefia-m1-cap6             default         2   1500  identical (1500 steps, 6 rec)
+clefia-m1-cap6             restarts        1   1500  identical (1500 steps, 28 rec)
+clefia-m1-cap6             restarts        2   1500  identical (1500 steps, 26 rec)
+clefia-m1-cap6             resume          1   1500  identical (1500 steps, 13 rec)
+clefia-m1-cap6             resume          2   1500  identical (1500 steps, 5 rec)
+clefia-m1-cap6             ckpt            1   1500  identical (1500 steps, 13 rec)
+clefia-m1-cap6             ckpt            2   1500  identical (1500 steps, 5 rec)
+clefia-m1-cap6             fresh           1   1500  identical (1500 steps, 32 rec)
+clefia-m1-cap6             fresh           2   1500  identical (1500 steps, 12 rec)
+fox8-cap10                 default         1   1000  identical (1000 steps, 5 rec)
+fox8-cap10                 default         2   1000  identical (1000 steps, 5 rec)
+fox8-cap10                 restarts        1   1000  identical (1000 steps, 6 rec)
+fox8-cap10                 restarts        2   1000  identical (1000 steps, 5 rec)
+fox8-cap10                 resume          1   1000  identical (1000 steps, 5 rec)
+fox8-cap10                 resume          2   1000  identical (1000 steps, 4 rec)
+fox8-cap10                 ckpt            1   1000  identical (1000 steps, 5 rec)
+fox8-cap10                 ckpt            2   1000  identical (1000 steps, 4 rec)
+whirlpool-cap10            default         1   1000  identical (1000 steps, 6 rec)
+whirlpool-cap10            default         2   1000  identical (1000 steps, 4 rec)
+whirlpool-cap10            resume          1   1000  identical (1000 steps, 6 rec)
+whirlpool-cap10            resume          2   1000  identical (1000 steps, 4 rec)
+whirlpool-cap10            ckpt            1   1000  identical (1000 steps, 6 rec)
+whirlpool-cap10            ckpt            2   1000  identical (1000 steps, 4 rec)
+aria-cap8                  default         1    600  identical (600 steps, 2 rec)
+aria-cap8                  default         2    600  identical (600 steps, 1 rec)
+aria-cap8                  resume          1    600  identical (600 steps, 1 rec)
+aria-cap8                  resume          2    600  identical (600 steps, 1 rec)
+aria-cap8                  ckpt            1    600  identical (600 steps, 1 rec)
+aria-cap8                  ckpt            2    600  identical (600 steps, 1 rec)
+
+169/174 identical
+
+Within each configuration: variant vs its reference run (same seed):
+config     case                       variant          vs         seed  result
+v8h1       mc-cap3-root               resume           default       1  DIVERGED@201 [K] hash-only, observable: none
+v8h2       mc-cap3-root               resume           default       1  DIVERGED@201 [K] hash-only, observable: none
+v8h1       mc-cap3-root               resume           ckpt          1  identical (500 steps, 7 rec)
+v8h2       mc-cap3-root               resume           ckpt          1  identical (500 steps, 7 rec)
+v8h1       mc-cap3-root               resume           default       2  DIVERGED@201 [K] hash-only, observable: none
+v8h2       mc-cap3-root               resume           default       2  DIVERGED@201 [K] hash-only, observable: none
+v8h1       mc-cap3-root               resume           ckpt          2  identical (500 steps, 1 rec)
+v8h2       mc-cap3-root               resume           ckpt          2  identical (500 steps, 1 rec)
+v8h1       mc-cap3-root               ckpt             default       1  DIVERGED@201 [K] hash-only, observable: none
+v8h2       mc-cap3-root               ckpt             default       1  DIVERGED@201 [K] hash-only, observable: none
+v8h1       mc-cap3-root               ckpt             default       2  DIVERGED@201 [K] hash-only, observable: none
+v8h2       mc-cap3-root               ckpt             default       2  DIVERGED@201 [K] hash-only, observable: none
+v8h1       mc-cap3-root               epochs           default       1  identical (500 steps, 7 rec)
+v8h2       mc-cap3-root               epochs           default       1  identical (500 steps, 7 rec)
+v8h1       mc-cap3-root               epochs           default       2  identical (500 steps, 1 rec)
+v8h2       mc-cap3-root               epochs           default       2  identical (500 steps, 1 rec)
+v8h1       mc-cap4-july91             resume           default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-july91             resume           default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-july91             resume           ckpt          1  identical (3000 steps, 21 rec)
+v8h2       mc-cap4-july91             resume           ckpt          1  identical (3000 steps, 21 rec)
+v8h1       mc-cap4-july91             resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-july91             resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-july91             resume           ckpt          2  identical (3000 steps, 16 rec)
+v8h2       mc-cap4-july91             resume           ckpt          2  identical (3000 steps, 16 rec)
+v8h1       mc-cap4-july91             resume           default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-july91             resume           default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-july91             resume           ckpt          3  identical (3000 steps, 8 rec)
+v8h2       mc-cap4-july91             resume           ckpt          3  identical (3000 steps, 8 rec)
+v8h1       mc-cap4-july91             ckpt             default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-july91             ckpt             default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-july91             ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-july91             ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-july91             ckpt             default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-july91             ckpt             default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-nist90             resume           default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-nist90             resume           default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-nist90             resume           ckpt          1  identical (3000 steps, 13 rec)
+v8h2       mc-cap4-nist90             resume           ckpt          1  identical (3000 steps, 13 rec)
+v8h1       mc-cap4-nist90             resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-nist90             resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-nist90             resume           ckpt          2  identical (3000 steps, 7 rec)
+v8h2       mc-cap4-nist90             resume           ckpt          2  identical (3000 steps, 7 rec)
+v8h1       mc-cap4-nist90             ckpt             default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-nist90             ckpt             default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap4-nist90             ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       mc-cap4-nist90             ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       mc-cap5-root               resume_restarts  restarts      1  DIVERGED@1651 [K] hash-only, observable: none
+v8h2       mc-cap5-root               resume_restarts  restarts      1  DIVERGED@1651 [K] hash-only, observable: none
+v8h1       mc-cap5-root               resume_restarts  restarts      2  DIVERGED@1651 [K] hash-only, observable: none
+v8h2       mc-cap5-root               resume_restarts  restarts      2  DIVERGED@1651 [K] hash-only, observable: none
+v8h1       mc-cap5-root               resume_restarts  restarts      3  DIVERGED@1651 [K] hash-only, observable: none
+v8h2       mc-cap5-root               resume_restarts  restarts      3  DIVERGED@1651 [K] hash-only, observable: none
+v8h1       imc-cap5-nist96d8          resume           default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h2       imc-cap5-nist96d8          resume           default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h1       imc-cap5-nist96d8          resume           ckpt          1  identical (1500 steps, 52 rec)
+v8h2       imc-cap5-nist96d8          resume           ckpt          1  identical (1500 steps, 52 rec)
+v8h1       imc-cap5-nist96d8          resume           default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h2       imc-cap5-nist96d8          resume           default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h1       imc-cap5-nist96d8          resume           ckpt          2  identical (1500 steps, 59 rec)
+v8h2       imc-cap5-nist96d8          resume           ckpt          2  identical (1500 steps, 59 rec)
+v8h1       imc-cap5-nist96d8          ckpt             default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h2       imc-cap5-nist96d8          ckpt             default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h1       imc-cap5-nist96d8          ckpt             default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h2       imc-cap5-nist96d8          ckpt             default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h1       imc-cap6-nist95d9          resume           default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h2       imc-cap6-nist95d9          resume           default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h1       imc-cap6-nist95d9          resume           ckpt          1  identical (1500 steps, 33 rec)
+v8h2       imc-cap6-nist95d9          resume           ckpt          1  identical (1500 steps, 33 rec)
+v8h1       imc-cap6-nist95d9          resume           default       2  DIVERGED@601 [K] hash-only, observable@639 [move,work]
+v8h2       imc-cap6-nist95d9          resume           default       2  DIVERGED@601 [K] hash-only, observable@639 [move,work]
+v8h1       imc-cap6-nist95d9          resume           ckpt          2  identical (1500 steps, 43 rec)
+v8h2       imc-cap6-nist95d9          resume           ckpt          2  identical (1500 steps, 43 rec)
+v8h1       imc-cap6-nist95d9          ckpt             default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h2       imc-cap6-nist95d9          ckpt             default       1  DIVERGED@601 [K] hash-only, observable@604 [move,work]
+v8h1       imc-cap6-nist95d9          ckpt             default       2  DIVERGED@601 [K] hash-only, observable@639 [move,work]
+v8h2       imc-cap6-nist95d9          ckpt             default       2  DIVERGED@601 [K] hash-only, observable@639 [move,work]
+v8h1       joltik-cap3                resume           default       1  DIVERGED@241 [K] hash-only, observable@247 [move,work]
+v8h2       joltik-cap3                resume           default       1  DIVERGED@241 [K] hash-only, observable@247 [move,work]
+v8h1       joltik-cap3                resume           ckpt          1  identical (600 steps, 8 rec)
+v8h2       joltik-cap3                resume           ckpt          1  identical (600 steps, 8 rec)
+v8h1       joltik-cap3                resume           default       2  DIVERGED@241 [K] hash-only, observable@242 [work]
+v8h2       joltik-cap3                resume           default       2  DIVERGED@241 [K] hash-only, observable@242 [work]
+v8h1       joltik-cap3                resume           ckpt          2  DIVERGED@242 [K,P,work]
+v8h2       joltik-cap3                resume           ckpt          2  DIVERGED@242 [K,P,work]
+v8h1       joltik-cap3                ckpt             default       1  DIVERGED@241 [K] hash-only, observable@247 [move,work]
+v8h2       joltik-cap3                ckpt             default       1  DIVERGED@241 [K] hash-only, observable@247 [move,work]
+v8h1       joltik-cap3                ckpt             default       2  DIVERGED@241 [K] hash-only, observable: none
+v8h2       joltik-cap3                ckpt             default       2  DIVERGED@241 [K] hash-only, observable: none
+v8h1       joltik-cap5                resume           default       1  DIVERGED@1201 [K] hash-only, observable@1202 [move,work]
+v8h2       joltik-cap5                resume           default       1  DIVERGED@1201 [K] hash-only, observable@1202 [move,work]
+v8h1       joltik-cap5                resume           ckpt          1  final differs: checkpoint_sha
+v8h2       joltik-cap5                resume           ckpt          1  final differs: checkpoint_sha
+v8h1       joltik-cap5                resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       joltik-cap5                resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       joltik-cap5                resume           ckpt          2  identical (3000 steps, 21 rec)
+v8h2       joltik-cap5                resume           ckpt          2  identical (3000 steps, 21 rec)
+v8h1       joltik-cap5                resume           default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       joltik-cap5                resume           default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       joltik-cap5                resume           ckpt          3  identical (3000 steps, 17 rec)
+v8h2       joltik-cap5                resume           ckpt          3  identical (3000 steps, 17 rec)
+v8h1       joltik-cap5                ckpt             default       1  DIVERGED@1201 [K] hash-only, observable@1202 [move,work]
+v8h2       joltik-cap5                ckpt             default       1  DIVERGED@1201 [K] hash-only, observable@1202 [move,work]
+v8h1       joltik-cap5                ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       joltik-cap5                ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       joltik-cap5                ckpt             default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       joltik-cap5                ckpt             default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       joltik-cap5                epochs           default       1  identical (3000 steps, 9 rec)
+v8h2       joltik-cap5                epochs           default       1  identical (3000 steps, 9 rec)
+v8h1       joltik-cap5                epochs           default       2  identical (3000 steps, 21 rec)
+v8h2       joltik-cap5                epochs           default       2  identical (3000 steps, 21 rec)
+v8h1       joltik-cap5                epochs           default       3  identical (3000 steps, 17 rec)
+v8h2       joltik-cap5                epochs           default       3  identical (3000 steps, 17 rec)
+v8h1       fox4-cap7                  resume           default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h2       fox4-cap7                  resume           default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h1       fox4-cap7                  resume           ckpt          1  identical (1500 steps, 28 rec)
+v8h2       fox4-cap7                  resume           ckpt          1  identical (1500 steps, 28 rec)
+v8h1       fox4-cap7                  resume           default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h2       fox4-cap7                  resume           default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h1       fox4-cap7                  resume           ckpt          2  identical (1500 steps, 16 rec)
+v8h2       fox4-cap7                  resume           ckpt          2  identical (1500 steps, 16 rec)
+v8h1       fox4-cap7                  ckpt             default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h2       fox4-cap7                  ckpt             default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h1       fox4-cap7                  ckpt             default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h2       fox4-cap7                  ckpt             default       2  DIVERGED@601 [K] hash-only, observable: none
+v8h1       sbox-bottom-cap4           resume           default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       sbox-bottom-cap4           resume           default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       sbox-bottom-cap4           resume           ckpt          1  identical (3000 steps, 17 rec)
+v8h2       sbox-bottom-cap4           resume           ckpt          1  identical (3000 steps, 17 rec)
+v8h1       sbox-bottom-cap4           resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       sbox-bottom-cap4           resume           default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       sbox-bottom-cap4           resume           ckpt          2  identical (3000 steps, 28 rec)
+v8h2       sbox-bottom-cap4           resume           ckpt          2  identical (3000 steps, 28 rec)
+v8h1       sbox-bottom-cap4           resume           default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       sbox-bottom-cap4           resume           default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       sbox-bottom-cap4           resume           ckpt          3  identical (3000 steps, 12 rec)
+v8h2       sbox-bottom-cap4           resume           ckpt          3  identical (3000 steps, 12 rec)
+v8h1       sbox-bottom-cap4           ckpt             default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       sbox-bottom-cap4           ckpt             default       1  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       sbox-bottom-cap4           ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       sbox-bottom-cap4           ckpt             default       2  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       sbox-bottom-cap4           ckpt             default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h2       sbox-bottom-cap4           ckpt             default       3  DIVERGED@1201 [K] hash-only, observable: none
+v8h1       twofish-cap7               resume           default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h2       twofish-cap7               resume           default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h1       twofish-cap7               resume           ckpt          1  identical (1500 steps, 3 rec)
+v8h2       twofish-cap7               resume           ckpt          1  identical (1500 steps, 3 rec)
+v8h1       twofish-cap7               resume           default       2  DIVERGED@601 [K] hash-only, observable@632 [move,work]
+v8h2       twofish-cap7               resume           default       2  DIVERGED@601 [K] hash-only, observable@632 [move,work]
+v8h1       twofish-cap7               resume           ckpt          2  identical (1500 steps, 4 rec)
+v8h2       twofish-cap7               resume           ckpt          2  identical (1500 steps, 4 rec)
+v8h1       twofish-cap7               ckpt             default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h2       twofish-cap7               ckpt             default       1  DIVERGED@601 [K] hash-only, observable: none
+v8h1       twofish-cap7               ckpt             default       2  DIVERGED@601 [K] hash-only, observable@632 [move,work]
+v8h2       twofish-cap7               ckpt             default       2  DIVERGED@601 [K] hash-only, observable@632 [move,work]
+v8h1       clefia-m1-cap6             resume           default       1  DIVERGED@601 [K,P,move,work]
+v8h2       clefia-m1-cap6             resume           default       1  DIVERGED@601 [K,P,move,work]
+v8h1       clefia-m1-cap6             resume           ckpt          1  identical (1500 steps, 13 rec)
+v8h2       clefia-m1-cap6             resume           ckpt          1  identical (1500 steps, 13 rec)
+v8h1       clefia-m1-cap6             resume           default       2  DIVERGED@601 [K] hash-only, observable@628 [accepted,move,neutral,work]
+v8h2       clefia-m1-cap6             resume           default       2  DIVERGED@601 [K] hash-only, observable@628 [accepted,move,neutral,work]
+v8h1       clefia-m1-cap6             resume           ckpt          2  identical (1500 steps, 5 rec)
+v8h2       clefia-m1-cap6             resume           ckpt          2  identical (1500 steps, 5 rec)
+v8h1       clefia-m1-cap6             ckpt             default       1  DIVERGED@601 [K,P,move,work]
+v8h2       clefia-m1-cap6             ckpt             default       1  DIVERGED@601 [K,P,move,work]
+v8h1       clefia-m1-cap6             ckpt             default       2  DIVERGED@601 [K] hash-only, observable@628 [accepted,move,neutral,work]
+v8h2       clefia-m1-cap6             ckpt             default       2  DIVERGED@601 [K] hash-only, observable@628 [accepted,move,neutral,work]
+v8h1       fox8-cap10                 resume           default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h2       fox8-cap10                 resume           default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h1       fox8-cap10                 resume           ckpt          1  identical (1000 steps, 5 rec)
+v8h2       fox8-cap10                 resume           ckpt          1  identical (1000 steps, 5 rec)
+v8h1       fox8-cap10                 resume           default       2  DIVERGED@401 [K] hash-only, observable@426 [accepted,move,neutral,work]
+v8h2       fox8-cap10                 resume           default       2  DIVERGED@401 [K] hash-only, observable@426 [accepted,move,neutral,work]
+v8h1       fox8-cap10                 resume           ckpt          2  identical (1000 steps, 4 rec)
+v8h2       fox8-cap10                 resume           ckpt          2  identical (1000 steps, 4 rec)
+v8h1       fox8-cap10                 ckpt             default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h2       fox8-cap10                 ckpt             default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h1       fox8-cap10                 ckpt             default       2  DIVERGED@401 [K] hash-only, observable@426 [accepted,move,neutral,work]
+v8h2       fox8-cap10                 ckpt             default       2  DIVERGED@401 [K] hash-only, observable@426 [accepted,move,neutral,work]
+v8h1       whirlpool-cap10            resume           default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h2       whirlpool-cap10            resume           default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h1       whirlpool-cap10            resume           ckpt          1  identical (1000 steps, 6 rec)
+v8h2       whirlpool-cap10            resume           ckpt          1  identical (1000 steps, 6 rec)
+v8h1       whirlpool-cap10            resume           default       2  DIVERGED@401 [K] hash-only, observable: none
+v8h2       whirlpool-cap10            resume           default       2  DIVERGED@401 [K] hash-only, observable: none
+v8h1       whirlpool-cap10            resume           ckpt          2  identical (1000 steps, 4 rec)
+v8h2       whirlpool-cap10            resume           ckpt          2  identical (1000 steps, 4 rec)
+v8h1       whirlpool-cap10            ckpt             default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h2       whirlpool-cap10            ckpt             default       1  DIVERGED@401 [K] hash-only, observable: none
+v8h1       whirlpool-cap10            ckpt             default       2  DIVERGED@401 [K] hash-only, observable: none
+v8h2       whirlpool-cap10            ckpt             default       2  DIVERGED@401 [K] hash-only, observable: none
+v8h1       aria-cap8                  resume           default       1  DIVERGED@241 [K] hash-only, observable@247 [accepted,move,neutral,work]
+v8h2       aria-cap8                  resume           default       1  DIVERGED@241 [K] hash-only, observable@247 [accepted,move,neutral,work]
+v8h1       aria-cap8                  resume           ckpt          1  identical (600 steps, 1 rec)
+v8h2       aria-cap8                  resume           ckpt          1  identical (600 steps, 1 rec)
+v8h1       aria-cap8                  resume           default       2  DIVERGED@241 [K] hash-only, observable: none
+v8h2       aria-cap8                  resume           default       2  DIVERGED@241 [K] hash-only, observable: none
+v8h1       aria-cap8                  resume           ckpt          2  identical (600 steps, 1 rec)
+v8h2       aria-cap8                  resume           ckpt          2  identical (600 steps, 1 rec)
+v8h1       aria-cap8                  ckpt             default       1  DIVERGED@241 [K] hash-only, observable@247 [accepted,move,neutral,work]
+v8h2       aria-cap8                  ckpt             default       1  DIVERGED@241 [K] hash-only, observable@247 [accepted,move,neutral,work]
+v8h1       aria-cap8                  ckpt             default       2  DIVERGED@241 [K] hash-only, observable: none
+v8h2       aria-cap8                  ckpt             default       2  DIVERGED@241 [K] hash-only, observable: none

@@ -1,0 +1,41 @@
+# Smoke benchmark: 2 maps, 30 s per run, R = 2 repetitions, 2 engines -> 8 runs, about
+# 2 minutes on 6 CPUs.  It checks that the harness works end to end; with R = 2 no
+# difference can ever be significant (the smallest exact rank-sum p-value is 0.33).
+#
+#   python3 search/linear/bench9/bench.py run search/linear/bench9/specs/smoke.toml --out /tmp/bench9/smoke
+#   python3 search/linear/bench9/bench.py report /tmp/bench9/smoke
+#
+# Self-check of the harness (the same code as both engines):
+#   python3 search/linear/bench9/bench.py run search/linear/bench9/specs/smoke.toml --out /tmp/bench9/smoke-v8v8 \
+#       --engine label=v8a,pkg=xorflux --engine label=v8b,pkg=xorflux
+
+[bench]
+name = "smoke"
+reps = 2
+seed_base = 1000
+cpus = "12-17"
+
+[[engine]]
+label = "v8"
+pkg = "xorflux"
+
+[[engine]]
+label = "v9"
+pkg = "xorflux9"
+set = ["engine.backend=auto"]        # ignored by an engine without the knob
+
+[[case]]
+name = "mc-cap4-july91"
+map = "aes-mixcolumns"
+cap = 4
+start = "circuits/aes-mixcolumns/logs/aes-mixcolumns-xor89-depth4/seed.json"
+seconds = 30
+nist = 90                            # NIST's 90@4 (search/linear/versions/v1-mixcolumns-pipeline/seeds/)
+set = ["scheduler.reference=[[97, 3], [89, 4], [88, 5]]"]
+
+[[case]]
+name = "joltik-cap5-nist"
+map = "joltik"
+cap = 5
+start = "target"                     # NIST 44@7, repaired to depth 5 by the engine
+seconds = 30

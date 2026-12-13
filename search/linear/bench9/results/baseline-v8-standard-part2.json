@@ -1,0 +1,1527 @@
+{
+ "spec": {
+  "bench": {
+   "name": "standard",
+   "reps": 5,
+   "seed_base": 2000,
+   "cpus": "12-17"
+  },
+  "engines": [
+   {
+    "label": "v8",
+    "pkg": "xorflux",
+    "set": [],
+    "env": {},
+    "root": null
+   }
+  ],
+  "cases": [
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "circuits/aes-mixcolumns/logs/aes-mixcolumns-xor89-depth4/seed.json",
+    "reps": 6,
+    "set": [
+     "scheduler.reference=[[97, 3], [89, 4], [88, 5]]"
+    ],
+    "name": "mc-cap4-july91",
+    "map": "aes-mixcolumns",
+    "cap": 4,
+    "seconds": 600,
+    "nist": 90
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "root",
+    "reps": 6,
+    "set": [
+     "scheduler.reference=[[97, 3], [89, 4], [88, 5]]"
+    ],
+    "name": "mc-cap5-root",
+    "map": "aes-mixcolumns",
+    "cap": 5,
+    "seconds": 600
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "root",
+    "reps": 5,
+    "set": [
+     "scheduler.reference=[[97, 3], [89, 4], [88, 5]]"
+    ],
+    "name": "mc-cap3-root",
+    "map": "aes-mixcolumns",
+    "cap": 3,
+    "seconds": 180
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "target",
+    "reps": 6,
+    "set": [],
+    "name": "sbox-bottom-cap4",
+    "map": "aes-sbox-bottom",
+    "cap": 4,
+    "seconds": 120
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "target",
+    "reps": 6,
+    "set": [],
+    "name": "joltik-cap5-nist",
+    "map": "joltik",
+    "cap": 5,
+    "seconds": 300
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "search/linear/seeds/aes-invmixcolumns/nist-g95-d9.json",
+    "reps": 5,
+    "set": [
+     "construct.mix.naive=0.0"
+    ],
+    "name": "imc-cap6-nist95d9",
+    "map": "aes-invmixcolumns",
+    "cap": 6,
+    "seconds": 600
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "search/linear/seeds/aes-invmixcolumns/nist-g96-d8.json",
+    "reps": 5,
+    "set": [
+     "construct.mix.naive=0.0"
+    ],
+    "name": "imc-cap5-nist96d8",
+    "map": "aes-invmixcolumns",
+    "cap": 5,
+    "seconds": 600
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "target",
+    "reps": 5,
+    "set": [],
+    "name": "fox4-cap7-nist",
+    "map": "fox-mu4",
+    "cap": 7,
+    "seconds": 600
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "target",
+    "reps": 5,
+    "set": [],
+    "name": "twofish-cap7-nist",
+    "map": "twofish",
+    "cap": 7,
+    "seconds": 300
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "target",
+    "reps": 5,
+    "set": [],
+    "name": "clefia-m1-cap6-nist",
+    "map": "clefia-m1",
+    "cap": 6,
+    "seconds": 300
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "target",
+    "reps": 5,
+    "set": [],
+    "name": "fox8-cap10-nist",
+    "map": "fox-mu8",
+    "cap": 10,
+    "seconds": 600
+   },
+   {
+    "mode": "quick",
+    "objective": "gates",
+    "start": "target",
+    "reps": 5,
+    "set": [],
+    "name": "aria-cap8-nist",
+    "map": "aria",
+    "cap": 8,
+    "seconds": 600
+   },
+   {
+    "mode": "campaign",
+    "objective": "gates",
+    "start": "target",
+    "reps": 2,
+    "set": [
+     "scheduler.reference=[[97, 3], [89, 4], [88, 5]]"
+    ],
+    "name": "mc-campaign6",
+    "map": "aes-mixcolumns",
+    "seconds": 600,
+    "workers": [
+     {
+      "name": "cap4",
+      "count": 3,
+      "depth_cap": 4,
+      "seeds": [
+       "circuits/aes-mixcolumns/logs/aes-mixcolumns-xor89-depth4/seed.json"
+      ]
+     },
+     {
+      "name": "cap5",
+      "count": 3,
+      "depth_cap": 5,
+      "seeds": [
+       "root"
+      ]
+     }
+    ]
+   }
+  ],
+  "path": "search/linear/bench9/specs/standard.toml",
+  "cpus": [
+   12,
+   13,
+   14
+  ],
+  "argv": [
+   "search/linear/bench9/bench.py",
+   "run",
+   "search/linear/bench9/specs/standard.toml",
+   "--engine",
+   "label=v8,pkg=xorflux",
+   "--cpus",
+   "12-14",
+   "--only",
+   "mc-cap3-root",
+   "--only",
+   "imc-cap6-nist95d9",
+   "--only",
+   "imc-cap5-nist96d8",
+   "--only",
+   "fox4-cap7-nist",
+   "--only",
+   "twofish-cap7-nist",
+   "--only",
+   "fox8-cap10-nist",
+   "--only",
+   "aria-cap8-nist",
+   "--out",
+   "<tmp>/bench9/std-v8-baseline-b"
+  ]
+ },
+ "units": [
+  {
+   "unit": "mc-cap3-root",
+   "map": "aes-mixcolumns",
+   "cap": 3,
+   "start": "root",
+   "budget_s": 180,
+   "mode": "quick",
+   "engines": {
+    "v8": {
+     "runs": 5,
+     "ok": 5,
+     "no_feasible": 0,
+     "errors": [],
+     "rc_nonzero": 0,
+     "finals": [
+      "99@3",
+      "99@3",
+      "97@3",
+      "98@3",
+      "98@3"
+     ],
+     "final_gates": [
+      99,
+      99,
+      97,
+      98,
+      98
+     ],
+     "median_gates": 98.0,
+     "min": [
+      97,
+      3
+     ],
+     "max": [
+      99,
+      3
+     ],
+     "cpu_s_median": 182.696877618,
+     "improvements_per_cpu_h": 78.45523647016167,
+     "gates_removed_per_cpu_h": 176.52428205786373,
+     "proposals_per_cpu_s": 4225.9376198832015,
+     "restarts_median": 0,
+     "records_median": 39,
+     "record_check_failures": 0,
+     "sets_ignored": [],
+     "profile": {
+      "moves": {
+       "depth.repair": {
+        "prop_share": 0.29881640815002974,
+        "cpu_share": 0.01862860228562054,
+        "valid": 1.0,
+        "accept": 0.0,
+        "neutral": 0.0,
+        "uphill": 0.0,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 0.012901063120373946
+       },
+       "depth3.anneal": {
+        "prop_share": 0.00019689739438268989,
+        "cpu_share": 0.1370408350768906,
+        "valid": 1.0,
+        "accept": 0.05412371134020619,
+        "neutral": 0.0,
+        "uphill": 0.0,
+        "improved_chain": 15,
+        "improved_worker": 15,
+        "ms_per_prop": 144.03223433633758
+       },
+       "lns.rebuild": {
+        "prop_share": 0.007987284894036977,
+        "cpu_share": 0.09460938230774199,
+        "valid": 1.0,
+        "accept": 0.25340703326026875,
+        "neutral": 0.24908669271577877,
+        "uphill": 0.0037485307665427745,
+        "improved_chain": 2,
+        "improved_worker": 2,
+        "ms_per_prop": 2.451233606366779
+       },
+       "structural.cores": {
+        "prop_share": 0.00017812109646475296,
+        "cpu_share": 0.03463921987021581,
+        "valid": 1.0,
+        "accept": 0.3903133903133903,
+        "neutral": 0.32051282051282054,
+        "uphill": 0.0698005698005698,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 40.24411793577857
+       },
+       "structural.translate": {
+        "prop_share": 0.00017735989519780958,
+        "cpu_share": 0.035238241796997194,
+        "valid": 1.0,
+        "accept": 0.28898426323319026,
+        "neutral": 0.24320457796852646,
+        "uphill": 0.045779685264663805,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 41.1157747582179
+       },
+       "walk.expand": {
+        "prop_share": 0.002746667904887394,
+        "cpu_share": 0.024470630537194955,
+        "valid": 1.0,
+        "accept": 0.06669745958429561,
+        "neutral": 0.035011547344110855,
+        "uphill": 0.031593533487297924,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 1.8436933009628225
+       },
+       "walk.remove1": {
+        "prop_share": 0.6898972606650007,
+        "cpu_share": 0.6553730881253389,
+        "valid": 1.0,
+        "accept": 0.0817721786213291,
+        "neutral": 0.08159049290892434,
+        "uphill": 0.0,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 0.19658657381967903
+       }
+      },
+      "proposals": 3941139.0,
+      "cpu_s": 912.818357425,
+      "restarts_per_cpu_h": 0.0,
+      "restart_reason": {}
+     },
+     "_finals": [
+      [
+       99,
+       3
+      ],
+      [
+       99,
+       3
+      ],
+      [
+       97,
+       3
+      ],
+      [
+       98,
+       3
+      ],
+      [
+       98,
+       3
+      ]
+     ]
+    }
+   },
+   "reach": {
+    "v8": {
+     "97": 1,
+     "98": 3,
+     "99": 5
+    }
+   },
+   "thresholds": {
+    "weaker median": {
+     "gates": 98,
+     "v8": {
+      "reached": 3,
+      "of": 5,
+      "median_cpu_s": 25.917,
+      "times": [
+       null,
+       null,
+       8.5,
+       3.4,
+       25.9
+      ]
+     }
+    },
+    "best known": {
+     "gates": 97,
+     "v8": {
+      "reached": 1,
+      "of": 5,
+      "median_cpu_s": null,
+      "times": [
+       null,
+       null,
+       161.1,
+       null,
+       null
+      ]
+     }
+    }
+   },
+   "pairs": []
+  },
+  {
+   "unit": "imc-cap6-nist95d9",
+   "map": "aes-invmixcolumns",
+   "cap": 6,
+   "start": "search/linear/seeds/aes-invmixcolumns/nist-g95-d9.json",
+   "budget_s": 600,
+   "mode": "quick",
+   "engines": {
+    "v8": {
+     "runs": 5,
+     "ok": 5,
+     "no_feasible": 0,
+     "errors": [],
+     "rc_nonzero": 0,
+     "finals": [
+      "105@6",
+      "105@6",
+      "107@6",
+      "106@6",
+      "105@6"
+     ],
+     "final_gates": [
+      105,
+      105,
+      107,
+      106,
+      105
+     ],
+     "median_gates": 105.0,
+     "min": [
+      105,
+      6
+     ],
+     "max": [
+      107,
+      6
+     ],
+     "cpu_s_median": 606.5103537929999,
+     "improvements_per_cpu_h": 208.47721772825778,
+     "gates_removed_per_cpu_h": 468.91202799987946,
+     "proposals_per_cpu_s": 1353.2528755704366,
+     "restarts_median": 0,
+     "records_median": 244,
+     "record_check_failures": 0,
+     "sets_ignored": [],
+     "profile": {
+      "moves": {
+       "depth.repair": {
+        "prop_share": 0.007952193285074434,
+        "cpu_share": 0.025469124579873617,
+        "valid": 1.0,
+        "accept": 0.0,
+        "neutral": 0.0,
+        "uphill": 0.0,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 2.3461955421343332
+       },
+       "lns.rebuild": {
+        "prop_share": 0.04140784328281182,
+        "cpu_share": 0.21170406923917431,
+        "valid": 1.0,
+        "accept": 0.39127445081594814,
+        "neutral": 0.38472967497145105,
+        "uphill": 0.005138815555200825,
+        "improved_chain": 51,
+        "improved_worker": 51,
+        "ms_per_prop": 3.745274984353886
+       },
+       "structural.cores": {
+        "prop_share": 0.0005125198741275595,
+        "cpu_share": 0.0283111350340913,
+        "valid": 1.0,
+        "accept": 0.7271825396825397,
+        "neutral": 0.6949404761904762,
+        "uphill": 0.032242063492063495,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 40.465385802131024
+       },
+       "structural.translate": {
+        "prop_share": 0.0004929444622685207,
+        "cpu_share": 0.028219418396318918,
+        "valid": 1.0,
+        "accept": 0.05724600309437854,
+        "neutral": 0.0479628674574523,
+        "uphill": 0.008767405879319236,
+        "improved_chain": 1,
+        "improved_worker": 1,
+        "ms_per_prop": 41.93601718152408
+       },
+       "walk.expand": {
+        "prop_share": 0.006898425984350857,
+        "cpu_share": 0.0528374927360062,
+        "valid": 1.0,
+        "accept": 0.10702045328911,
+        "neutral": 0.053989312695780355,
+        "uphill": 0.051741293532338306,
+        "improved_chain": 25,
+        "improved_worker": 25,
+        "ms_per_prop": 5.610858380682346
+       },
+       "walk.remove1": {
+        "prop_share": 0.9427360731113668,
+        "cpu_share": 0.6534587600145356,
+        "valid": 1.0,
+        "accept": 0.13098252602704558,
+        "neutral": 0.1303857498588286,
+        "uphill": 0.0,
+        "improved_chain": 90,
+        "improved_worker": 90,
+        "ms_per_prop": 0.5077678201431467
+       }
+      },
+      "proposals": 3933506.0,
+      "cpu_s": 3030.9846949240005,
+      "restarts_per_cpu_h": 0.0,
+      "restart_reason": {}
+     },
+     "_finals": [
+      [
+       105,
+       6
+      ],
+      [
+       105,
+       6
+      ],
+      [
+       107,
+       6
+      ],
+      [
+       106,
+       6
+      ],
+      [
+       105,
+       6
+      ]
+     ]
+    }
+   },
+   "reach": {
+    "v8": {
+     "105": 3,
+     "106": 4,
+     "107": 5
+    }
+   },
+   "thresholds": {
+    "weaker median": {
+     "gates": 105,
+     "v8": {
+      "reached": 3,
+      "of": 5,
+      "median_cpu_s": 270.596,
+      "times": [
+       182.2,
+       132.4,
+       null,
+       null,
+       270.6
+      ]
+     }
+    },
+    "best known": {
+     "gates": 104,
+     "v8": {
+      "reached": 0,
+      "of": 5,
+      "median_cpu_s": null,
+      "times": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    }
+   },
+   "pairs": []
+  },
+  {
+   "unit": "imc-cap5-nist96d8",
+   "map": "aes-invmixcolumns",
+   "cap": 5,
+   "start": "search/linear/seeds/aes-invmixcolumns/nist-g96-d8.json",
+   "budget_s": 600,
+   "mode": "quick",
+   "engines": {
+    "v8": {
+     "runs": 5,
+     "ok": 5,
+     "no_feasible": 0,
+     "errors": [],
+     "rc_nonzero": 0,
+     "finals": [
+      "135@5",
+      "162@5",
+      "134@5",
+      "153@5",
+      "140@5"
+     ],
+     "final_gates": [
+      135,
+      162,
+      134,
+      153,
+      140
+     ],
+     "median_gates": 140.0,
+     "min": [
+      134,
+      5
+     ],
+     "max": [
+      162,
+      5
+     ],
+     "cpu_s_median": 601.66857009,
+     "improvements_per_cpu_h": 322.29602264503916,
+     "gates_removed_per_cpu_h": 391.27492085193757,
+     "proposals_per_cpu_s": 3183.1478245797625,
+     "restarts_median": 0,
+     "records_median": 518,
+     "record_check_failures": 0,
+     "sets_ignored": [],
+     "profile": {
+      "moves": {
+       "depth.repair": {
+        "prop_share": 0.5128340156937109,
+        "cpu_share": 0.021586429423355615,
+        "valid": 1.0,
+        "accept": 0.0,
+        "neutral": 0.0,
+        "uphill": 0.0,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 0.012668777601215736
+       },
+       "lns.rebuild": {
+        "prop_share": 0.015364700243881724,
+        "cpu_share": 0.17746405248919656,
+        "valid": 1.0,
+        "accept": 0.31543359162923845,
+        "neutral": 0.31179535631438304,
+        "uphill": 0.0027357273297750075,
+        "improved_chain": 34,
+        "improved_worker": 34,
+        "ms_per_prop": 3.4762982230560264
+       },
+       "structural.cores": {
+        "prop_share": 0.00020475144691022484,
+        "cpu_share": 0.027653049256727617,
+        "valid": 1.0,
+        "accept": 0.6058201058201058,
+        "neutral": 0.5597883597883598,
+        "uphill": 0.0455026455026455,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 40.64871034860271
+       },
+       "structural.translate": {
+        "prop_share": 0.00023855168576524606,
+        "cpu_share": 0.033592609186239866,
+        "valid": 1.0,
+        "accept": 0.07947320617620345,
+        "neutral": 0.05994550408719346,
+        "uphill": 0.01407811080835604,
+        "improved_chain": 12,
+        "improved_worker": 12,
+        "ms_per_prop": 42.38302702913901
+       },
+       "walk.expand": {
+        "prop_share": 0.0029701959893849916,
+        "cpu_share": 0.043904753577167034,
+        "valid": 1.0,
+        "accept": 0.05306926359557938,
+        "neutral": 0.030090819564503775,
+        "uphill": 0.0225042856621804,
+        "improved_chain": 12,
+        "improved_worker": 12,
+        "ms_per_prop": 4.4489462643100985
+       },
+       "walk.remove1": {
+        "prop_share": 0.4683877849403469,
+        "cpu_share": 0.6957991060673133,
+        "valid": 1.0,
+        "accept": 0.09849107758464169,
+        "neutral": 0.09821005844966715,
+        "uphill": 0.0,
+        "improved_chain": 199,
+        "improved_worker": 199,
+        "ms_per_prop": 0.44710448817204385
+       }
+      },
+      "proposals": 9230704.0,
+      "cpu_s": 3005.310004989,
+      "restarts_per_cpu_h": 0.0,
+      "restart_reason": {}
+     },
+     "_finals": [
+      [
+       135,
+       5
+      ],
+      [
+       162,
+       5
+      ],
+      [
+       134,
+       5
+      ],
+      [
+       153,
+       5
+      ],
+      [
+       140,
+       5
+      ]
+     ]
+    }
+   },
+   "reach": {
+    "v8": {
+     "134": 1,
+     "135": 2,
+     "140": 3,
+     "153": 4,
+     "162": 5
+    }
+   },
+   "thresholds": {
+    "weaker median": {
+     "gates": 140,
+     "v8": {
+      "reached": 3,
+      "of": 5,
+      "median_cpu_s": 412.577,
+      "times": [
+       66.7,
+       null,
+       90.3,
+       null,
+       412.6
+      ]
+     }
+    },
+    "best known": {
+     "gates": 118,
+     "v8": {
+      "reached": 0,
+      "of": 5,
+      "median_cpu_s": null,
+      "times": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    }
+   },
+   "pairs": []
+  },
+  {
+   "unit": "fox4-cap7-nist",
+   "map": "fox-mu4",
+   "cap": 7,
+   "start": "target",
+   "budget_s": 600,
+   "mode": "quick",
+   "engines": {
+    "v8": {
+     "runs": 5,
+     "ok": 5,
+     "no_feasible": 0,
+     "errors": [],
+     "rc_nonzero": 0,
+     "finals": [
+      "124@6",
+      "122@7",
+      "123@7",
+      "121@7",
+      "124@7"
+     ],
+     "final_gates": [
+      124,
+      122,
+      123,
+      121,
+      124
+     ],
+     "median_gates": 123.0,
+     "min": [
+      121,
+      7
+     ],
+     "max": [
+      124,
+      7
+     ],
+     "cpu_s_median": 606.679386391,
+     "improvements_per_cpu_h": 76.8339115824066,
+     "gates_removed_per_cpu_h": 71.1234239927702,
+     "proposals_per_cpu_s": 1431.635917558983,
+     "restarts_median": 2,
+     "records_median": 151,
+     "record_check_failures": 0,
+     "sets_ignored": [],
+     "profile": {
+      "moves": {
+       "depth.repair": {
+        "prop_share": 0.04934949545953304,
+        "cpu_share": 0.09989652433740454,
+        "valid": 1.0,
+        "accept": 0.0014041991816291393,
+        "neutral": 0.0,
+        "uphill": 0.00048297296692976767,
+        "improved_chain": 30,
+        "improved_worker": 30,
+        "ms_per_prop": 1.2774999847861916
+       },
+       "lns.rebuild": {
+        "prop_share": 0.020753646012183827,
+        "cpu_share": 0.1178115194641317,
+        "valid": 1.0,
+        "accept": 0.7044130157379839,
+        "neutral": 0.6755210548702679,
+        "uphill": 0.007486176095278605,
+        "improved_chain": 33,
+        "improved_worker": 10,
+        "ms_per_prop": 3.582503263763448
+       },
+       "structural.cores": {
+        "prop_share": 0.0004427032528758056,
+        "cpu_share": 0.02845124853235597,
+        "valid": 1.0,
+        "accept": 0.47756729810568294,
+        "neutral": 0.41924227318045865,
+        "uphill": 0.05333998005982054,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 40.55849754734002
+       },
+       "structural.translate": {
+        "prop_share": 0.00042879981073663527,
+        "cpu_share": 0.028477289825555065,
+        "valid": 1.0,
+        "accept": 0.3721049922799794,
+        "neutral": 0.3355635615028307,
+        "uphill": 0.03088008234688626,
+        "improved_chain": 1,
+        "improved_worker": 0,
+        "ms_per_prop": 41.91189645901867
+       },
+       "walk.expand": {
+        "prop_share": 0.010047995565022647,
+        "cpu_share": 0.02907236569135474,
+        "valid": 1.0,
+        "accept": 0.1564243356028992,
+        "neutral": 0.05451350757742148,
+        "uphill": 0.10039534372940918,
+        "improved_chain": 7,
+        "improved_worker": 2,
+        "ms_per_prop": 1.8259722806834602
+       },
+       "walk.remove1": {
+        "prop_share": 0.918977359899648,
+        "cpu_share": 0.696291052149198,
+        "valid": 1.0,
+        "accept": 0.4116922238995149,
+        "neutral": 0.4092191911948701,
+        "uphill": 0.0,
+        "improved_chain": 109,
+        "improved_worker": 27,
+        "ms_per_prop": 0.4781666077187464
+       }
+      },
+      "proposals": 4531252.0,
+      "cpu_s": 3033.5981193,
+      "restarts_per_cpu_h": 14.240515157613679,
+      "restart_reason": {
+       "repair_expired": 12
+      }
+     },
+     "_finals": [
+      [
+       124,
+       6
+      ],
+      [
+       122,
+       7
+      ],
+      [
+       123,
+       7
+      ],
+      [
+       121,
+       7
+      ],
+      [
+       124,
+       7
+      ]
+     ]
+    }
+   },
+   "reach": {
+    "v8": {
+     "121": 1,
+     "122": 2,
+     "123": 3,
+     "124": 5
+    }
+   },
+   "thresholds": {
+    "weaker median": {
+     "gates": 123,
+     "v8": {
+      "reached": 3,
+      "of": 5,
+      "median_cpu_s": 412.284,
+      "times": [
+       null,
+       250.7,
+       412.3,
+       113.6,
+       null
+      ]
+     }
+    },
+    "best known": {
+     "gates": 121,
+     "v8": {
+      "reached": 1,
+      "of": 5,
+      "median_cpu_s": null,
+      "times": [
+       null,
+       null,
+       null,
+       402.4,
+       null
+      ]
+     }
+    }
+   },
+   "pairs": []
+  },
+  {
+   "unit": "twofish-cap7-nist",
+   "map": "twofish",
+   "cap": 7,
+   "start": "target",
+   "budget_s": 300,
+   "mode": "quick",
+   "engines": {
+    "v8": {
+     "runs": 5,
+     "ok": 5,
+     "no_feasible": 0,
+     "errors": [],
+     "rc_nonzero": 0,
+     "finals": [
+      "109@7",
+      "110@7",
+      "109@7",
+      "109@7",
+      "109@7"
+     ],
+     "final_gates": [
+      109,
+      110,
+      109,
+      109,
+      109
+     ],
+     "median_gates": 109.0,
+     "min": [
+      109,
+      7
+     ],
+     "max": [
+      110,
+      7
+     ],
+     "cpu_s_median": 304.60913055000003,
+     "improvements_per_cpu_h": 59.202052641670896,
+     "gates_removed_per_cpu_h": 59.05841045657242,
+     "proposals_per_cpu_s": 1466.4744093174288,
+     "restarts_median": 1,
+     "records_median": 42,
+     "record_check_failures": 0,
+     "sets_ignored": [],
+     "profile": {
+      "moves": {
+       "depth.repair": {
+        "prop_share": 0.07599668334769587,
+        "cpu_share": 0.08356734388977612,
+        "valid": 1.0,
+        "accept": 0.000612606210601763,
+        "neutral": 0.0,
+        "uphill": 0.00010414305580229972,
+        "improved_chain": 11,
+        "improved_worker": 11,
+        "ms_per_prop": 0.7378249574598329
+       },
+       "lns.rebuild": {
+        "prop_share": 0.027011348965920515,
+        "cpu_share": 0.13983260961177366,
+        "valid": 1.0,
+        "accept": 0.6719522914907186,
+        "neutral": 0.6484599872455575,
+        "uphill": 0.007738844171736845,
+        "improved_chain": 14,
+        "improved_worker": 7,
+        "ms_per_prop": 3.4735501295927915
+       },
+       "structural.cores": {
+        "prop_share": 0.0005363255831493205,
+        "cpu_share": 0.03236957765574664,
+        "valid": 1.0,
+        "accept": 0.3697916666666667,
+        "neutral": 0.2899305555555556,
+        "uphill": 0.07725694444444445,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 40.496724841217556
+       },
+       "structural.translate": {
+        "prop_share": 0.0005200309690779436,
+        "cpu_share": 0.032309888467121524,
+        "valid": 1.0,
+        "accept": 0.20053715308863027,
+        "neutral": 0.17994628469113697,
+        "uphill": 0.018800358102059087,
+        "improved_chain": 1,
+        "improved_worker": 1,
+        "ms_per_prop": 41.68863094087153
+       },
+       "walk.expand": {
+        "prop_share": 0.007439189664186626,
+        "cpu_share": 0.029035646182661103,
+        "valid": 1.0,
+        "accept": 0.15776957256399024,
+        "neutral": 0.048438575630515054,
+        "uphill": 0.10832968270855498,
+        "improved_chain": 3,
+        "improved_worker": 1,
+        "ms_per_prop": 2.6188899329108106
+       },
+       "walk.remove1": {
+        "prop_share": 0.8884964214699698,
+        "cpu_share": 0.682884934192921,
+        "valid": 1.0,
+        "accept": 0.3504376599797217,
+        "neutral": 0.3488342603533243,
+        "uphill": 0.0,
+        "improved_chain": 32,
+        "improved_worker": 4,
+        "ms_per_prop": 0.5157072422076648
+       }
+      },
+      "proposals": 2147949.0,
+      "cpu_s": 1522.9811244500002,
+      "restarts_per_cpu_h": 28.365420494361658,
+      "restart_reason": {
+       "repair_expired": 12
+      }
+     },
+     "_finals": [
+      [
+       109,
+       7
+      ],
+      [
+       110,
+       7
+      ],
+      [
+       109,
+       7
+      ],
+      [
+       109,
+       7
+      ],
+      [
+       109,
+       7
+      ]
+     ]
+    }
+   },
+   "reach": {
+    "v8": {
+     "109": 4,
+     "110": 5
+    }
+   },
+   "thresholds": {
+    "weaker median": {
+     "gates": 109,
+     "v8": {
+      "reached": 4,
+      "of": 5,
+      "median_cpu_s": 78.384,
+      "times": [
+       78.4,
+       null,
+       43.5,
+       9.3,
+       90.9
+      ]
+     }
+    },
+    "best known": {
+     "gates": 109,
+     "v8": {
+      "reached": 4,
+      "of": 5,
+      "median_cpu_s": 78.384,
+      "times": [
+       78.4,
+       null,
+       43.5,
+       9.3,
+       90.9
+      ]
+     }
+    }
+   },
+   "pairs": []
+  },
+  {
+   "unit": "fox8-cap10-nist",
+   "map": "fox-mu8",
+   "cap": 10,
+   "start": "target",
+   "budget_s": 600,
+   "mode": "quick",
+   "engines": {
+    "v8": {
+     "runs": 5,
+     "ok": 5,
+     "no_feasible": 0,
+     "errors": [],
+     "rc_nonzero": 0,
+     "finals": [
+      "873@10",
+      "547@10",
+      "535@10",
+      "523@10",
+      "521@10"
+     ],
+     "final_gates": [
+      873,
+      547,
+      535,
+      523,
+      521
+     ],
+     "median_gates": 535.0,
+     "min": [
+      521,
+      10
+     ],
+     "max": [
+      873,
+      10
+     ],
+     "cpu_s_median": 603.555027377,
+     "improvements_per_cpu_h": 137.1871598184542,
+     "gates_removed_per_cpu_h": 143.1518189409957,
+     "proposals_per_cpu_s": 484.17141823214166,
+     "restarts_median": 13,
+     "records_median": 212,
+     "record_check_failures": 0,
+     "sets_ignored": [],
+     "profile": {
+      "moves": {
+       "depth.repair": {
+        "prop_share": 0.47478059366503944,
+        "cpu_share": 0.39903712283920906,
+        "valid": 1.0,
+        "accept": 0.00041675944704898203,
+        "neutral": 0.0,
+        "uphill": 4.5136402207470975e-06,
+        "improved_chain": 87,
+        "improved_worker": 87,
+        "ms_per_prop": 1.7246809222415713
+       },
+       "lns.rebuild": {
+        "prop_share": 0.03412209607161583,
+        "cpu_share": 0.13078971150666327,
+        "valid": 1.0,
+        "accept": 0.5649598057276838,
+        "neutral": 0.5535714285714286,
+        "uphill": 0.0007536426059286551,
+        "improved_chain": 108,
+        "improved_worker": 57,
+        "ms_per_prop": 7.865499332305093
+       },
+       "structural.cores": {
+        "prop_share": 0.0010422068784225317,
+        "cpu_share": 0.03121793656094295,
+        "valid": 1.0,
+        "accept": 0.4023303632625086,
+        "neutral": 0.3701165181631254,
+        "uphill": 0.030843043180260453,
+        "improved_chain": 1,
+        "improved_worker": 0,
+        "ms_per_prop": 61.46652721868929
+       },
+       "structural.translate": {
+        "prop_share": 0.0011822154789508498,
+        "cpu_share": 0.03079674495033924,
+        "valid": 1.0,
+        "accept": 0.2990936555891239,
+        "neutral": 0.286404833836858,
+        "uphill": 0.006646525679758308,
+        "improved_chain": 5,
+        "improved_worker": 0,
+        "ms_per_prop": 53.456016594523916
+       },
+       "walk.expand": {
+        "prop_share": 0.020260530289717797,
+        "cpu_share": 0.05580413983772413,
+        "valid": 1.0,
+        "accept": 0.10622994746677009,
+        "neutral": 0.04407150160420266,
+        "uphill": 0.057469238091880266,
+        "improved_chain": 55,
+        "improved_worker": 42,
+        "ms_per_prop": 5.652024402584344
+       },
+       "walk.remove1": {
+        "prop_share": 0.4686123576162536,
+        "cpu_share": 0.3523543443051213,
+        "valid": 1.0,
+        "accept": 0.552929268601271,
+        "neutral": 0.5501930590213363,
+        "uphill": 0.0,
+        "improved_chain": 307,
+        "improved_worker": 110,
+        "ms_per_prop": 1.5429587353352974
+       }
+      },
+      "proposals": 1399914.0,
+      "cpu_s": 3009.099313643,
+      "restarts_per_cpu_h": 64.60404916468092,
+      "restart_reason": {
+       "repair_expired": 54
+      }
+     },
+     "_finals": [
+      [
+       873,
+       10
+      ],
+      [
+       547,
+       10
+      ],
+      [
+       535,
+       10
+      ],
+      [
+       523,
+       10
+      ],
+      [
+       521,
+       10
+      ]
+     ]
+    }
+   },
+   "reach": {
+    "v8": {
+     "521": 1,
+     "523": 2,
+     "535": 3,
+     "547": 4,
+     "873": 5
+    }
+   },
+   "thresholds": {
+    "weaker median": {
+     "gates": 535,
+     "v8": {
+      "reached": 3,
+      "of": 5,
+      "median_cpu_s": 606.188,
+      "times": [
+       null,
+       null,
+       606.2,
+       175.1,
+       190.2
+      ]
+     }
+    },
+    "best known": {
+     "gates": 502,
+     "v8": {
+      "reached": 0,
+      "of": 5,
+      "median_cpu_s": null,
+      "times": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    }
+   },
+   "pairs": []
+  },
+  {
+   "unit": "aria-cap8-nist",
+   "map": "aria",
+   "cap": 8,
+   "start": "target",
+   "budget_s": 600,
+   "mode": "quick",
+   "engines": {
+    "v8": {
+     "runs": 5,
+     "ok": 5,
+     "no_feasible": 0,
+     "errors": [],
+     "rc_nonzero": 0,
+     "finals": [
+      "384@5",
+      "384@5",
+      "384@5",
+      "384@5",
+      "384@5"
+     ],
+     "final_gates": [
+      384,
+      384,
+      384,
+      384,
+      384
+     ],
+     "median_gates": 384.0,
+     "min": [
+      384,
+      5
+     ],
+     "max": [
+      384,
+      5
+     ],
+     "cpu_s_median": 608.6395013380001,
+     "improvements_per_cpu_h": 17.744494033426793,
+     "gates_removed_per_cpu_h": 17.744494033426793,
+     "proposals_per_cpu_s": 721.9215956803147,
+     "restarts_median": 0,
+     "records_median": 39,
+     "record_check_failures": 0,
+     "sets_ignored": [],
+     "profile": {
+      "moves": {
+       "depth.repair": {
+        "prop_share": 0.005658768437546662,
+        "cpu_share": 0.020065955560453857,
+        "valid": 1.0,
+        "accept": 0.014465108885709744,
+        "neutral": 0.0,
+        "uphill": 0.0007947862025115244,
+        "improved_chain": 0,
+        "improved_worker": 0,
+        "ms_per_prop": 4.647146825625812
+       },
+       "lns.rebuild": {
+        "prop_share": 0.025816163335210293,
+        "cpu_share": 0.1288019796252726,
+        "valid": 1.0,
+        "accept": 0.688402641068971,
+        "neutral": 0.6594832842633404,
+        "uphill": 0.002526088395672549,
+        "improved_chain": 2,
+        "improved_worker": 2,
+        "ms_per_prop": 6.538517770881566
+       },
+       "walk.expand": {
+        "prop_share": 0.028109893984668885,
+        "cpu_share": 0.05251173637733,
+        "valid": 1.0,
+        "accept": 0.4406809491048143,
+        "neutral": 0.36933809059055056,
+        "uphill": 0.06511895809667045,
+        "improved_chain": 1,
+        "improved_worker": 1,
+        "ms_per_prop": 2.4481929445229826
+       },
+       "walk.remove1": {
+        "prop_share": 0.9404151742425741,
+        "cpu_share": 0.7986203284369435,
+        "valid": 1.0,
+        "accept": 0.45254829342199404,
+        "neutral": 0.44915321516159024,
+        "uphill": 0.0,
+        "improved_chain": 10,
+        "improved_worker": 10,
+        "ms_per_prop": 1.1129334692776736
+       }
+      },
+      "proposals": 2223452.0,
+      "cpu_s": 3044.3076504150004,
+      "restarts_per_cpu_h": 0.0,
+      "restart_reason": {}
+     },
+     "_finals": [
+      [
+       384,
+       5
+      ],
+      [
+       384,
+       5
+      ],
+      [
+       384,
+       5
+      ],
+      [
+       384,
+       5
+      ],
+      [
+       384,
+       5
+      ]
+     ]
+    }
+   },
+   "reach": {
+    "v8": {
+     "384": 5
+    }
+   },
+   "thresholds": {
+    "weaker median": {
+     "gates": 384,
+     "v8": {
+      "reached": 5,
+      "of": 5,
+      "median_cpu_s": 4.776,
+      "times": [
+       2.8,
+       4.0,
+       5.0,
+       4.8,
+       10.1
+      ]
+     }
+    },
+    "NIST": {
+     "gates": 387,
+     "v8": {
+      "reached": 5,
+      "of": 5,
+      "median_cpu_s": 0.009,
+      "times": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "best known": {
+     "gates": 383,
+     "v8": {
+      "reached": 0,
+      "of": 5,
+      "median_cpu_s": null,
+      "times": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    }
+   },
+   "pairs": []
+  }
+ ]
+}

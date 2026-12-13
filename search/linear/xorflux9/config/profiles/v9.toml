@@ -1,0 +1,52 @@
+# v9 profile -- search timers counted in proposals, calibrated on v8, so a faster engine keeps v8's search per proposal.
+#
+# Use:  profiles = ["default", "v9"]  (or quick --profile v9).  Derivation: DESIGN.md section 6.1.
+#
+# Why.  restart.stall_seconds = 900, restart.root_seconds = 3600 and scheduler.half_life = 900
+# (seconds of chain time under scheduler.cost = seconds) were calibrated at v8's speed.  v9's
+# native kernel makes 3.0-11.8 times as many proposals per CPU-second with the same
+# per-proposal behaviour (12 single-worker cases, 2026-12-12,
+# search/linear/bench9/results/v8-vs-v9-standard-2026-12-12.md), so in seconds it would sit
+# that many times more proposals in exhausted plateaus before restarting and its bandit would
+# remember that many times more.  (Read from the v8 worker logs named below, analysis not
+# kept: the improvement hazard after a new best decays within ~20k proposals and is
+# negligible after ~1.7M; plateaus are exhausted in 0.1-0.6M proposals; 0 of 292 plateaus
+# lasting >= 600 s at v8 speed ended in an improvement.)
+#
+# Source of the figures: v8 proposals per second per map from epoch events (its / dt) of
+#   * 205 production worker logs, 56 maps, 24-601 gates (circuits/*/logs/*/events.jsonl.gz,
+#     NIST batches 2026-10-29 .. 11-07, 20 workers on 20 logical CPUs), and
+#   * the 2026-12 bench9 baseline (12 scenarios, 29-538 gates, pinned CPUs, 5-6 runs each;
+#     search/linear/bench9/results/baseline-v8-standard-part{1,2}.md).
+# v8's effective stall in proposals is 900 s x rate x max(1, gates/100) (its size scaling).
+# Per map it shows no size trend: least squares of ln(stall) on ln(max(1, gates/100)) gives an
+# exponent of 0.005 (production, 56 maps; 0.11 without the two degenerate 4x4 maps at 11-25M)
+# and 0.018 (bench).  The seconds timers' size scaling (exponent 1) only compensated for slower
+# proposals on bigger circuits (rate ~ gates^-0.73 production, gates^-0.80 bench).  So the
+# counted timers here are flat in size (proposals_size_exponent = 0): a single figure, the
+# production median of v8's effective stall over maps (1.48M; geometric mean 1.46M without the
+# two outliers; inter-quartile range 1.20-2.14M), rounded to 1.5M.  Per size band, this
+# profile's stall / v8's: 0-50 gates 0.74, 50-100 1.16, 100-200 1.41, 200-700 0.80 (medians).
+# The script that computed these statistics from the logs is not kept.
+# The bench machine runs v8 ~1.6x faster than production (uncontended CPUs): there v8's 900 s
+# held 1.1-6.0M proposals (median 2.4M), so relative to a bench run this profile restarts
+# ~0.6x as late; the evidence on hazards and plateaus comes from campaign conditions, hence
+# the production calibration.
+#
+# Not converted: structural moves keep wall-clock budgets (moves.structural.*.max_seconds,
+# constructor_seconds; they run through the bridge at Python speed in v9, so their per-call
+# budgets mean what they meant in v8); sharing.adopt_seconds is off by default
+# (adopt_proposals is its counted form); operational intervals (checkpoints, epochs, status,
+# collection) stay in seconds.
+
+[restart]
+stall_seconds = 0.0                 # off: replaced by stall_proposals
+root_seconds = 0.0                  # off: replaced by root_proposals
+stall_proposals = 1500000           # v8's 900 s at v8's measured rates (see above), x2 incumbent
+root_proposals = 6000000            # v8's 3600 s / 900 s = 4 x stall_proposals
+proposals_size_exponent = 0.0       # flat: v8's effective stall in proposals has no size trend
+
+[scheduler]
+half_life_proposals = 1000000       # v8's 900 s x v8's rate (not size-scaled in v8): over the
+                                    # 54 production maps geometric mean 0.97M, median 1.13M,
+                                    # range 0.20M (fox-mu8) to 3.1M (bkl16-4x4-gf16)

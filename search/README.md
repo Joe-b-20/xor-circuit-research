@@ -3,8 +3,10 @@
 Two searches found the circuits in [circuits/](../circuits/README.md). **XORFlux** looks for
 XOR circuits with few gates, then low depth, for GF(2) linear maps of any size. **BoolFlux**
 looks for circuits of complete Boolean functions, such as S-boxes, with AND gates and a gate
-library of your choice: few gates, few ANDs or low depth, under hard caps. XORFlux needs Python
-3.11 or newer and nothing else; BoolFlux also needs gcc.
+library of your choice: few gates, few ANDs or low depth, under hard caps. XORFlux v8 needs
+Python 3.11 or newer and nothing else; XORFlux v9 ([linear/xorflux9/](linear/xorflux9/)) can
+also build a C++ kernel with g++, runs without it, and has been tested on Python 3.12 only;
+BoolFlux also needs gcc.
 
 | Folder | Search | For | Docs |
 |---|---|---|---|

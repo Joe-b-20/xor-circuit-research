@@ -1,0 +1,194 @@
+# Equivalence matrix for traj.py (contract E0 / E3 of search/linear/xorflux9/V9-ARCHITECTURE.md).
+#
+#   python3 search/linear/bench9/traj.py matrix search/linear/bench9/specs/equivalence.toml \
+#       --a "pkg=xorflux,label=v8" --b "pkg=xorflux9,set=engine.backend=python,label=v9py"
+#
+# While others edit xorflux9, test a frozen copy instead (otherwise the B recordings of one
+# matrix come from many source versions; each header's "source" digest shows which):
+#   python3 search/linear/bench9/bench.py snapshot xorflux9 /tmp/bench9/snap/v9-X
+#   ... --b "pkg=xorflux9,root=/tmp/bench9/snap/v9-X/search/linear,set=engine.backend=python,label=v9py"
+# Add --reuse and copy an earlier run's v8/ directory into --out to record only the B side.
+#
+# Every job records the same (map, cap, start, seed, steps, settings) with both engine
+# configurations and diffs them step by step.  traj.py itself forces scheduler.cost=work,
+# budget.mode=work and zeroes the wall-clock restart timers (restart.stall_seconds,
+# restart.root_seconds).
+#
+# The structural moves (structural.translate, structural.cores) run the vendored v2 kernels
+# under wall-clock budgets (max_seconds 0.04 s, constructor_seconds 0.03 s; the code marks
+# every such proposal deterministic=False), so they are switched off in every variant except
+# "structural", whose divergence is expected and only measures how soon it happens.
+#
+# Paths are relative to the repository root.  start: "target" = the map's NIST seeds
+# (search/linear/seeds/<map>/, the first by file name), "root" = a fresh randomized root,
+# or a circuit JSON.  resume_at / checkpoint_at given as a float are fractions of the steps.
+
+[defaults]
+seeds = [1, 2]
+stride = 1
+deep_stride = 100
+set = ["moves.structural.translate.weight=0", "moves.structural.cores.weight=0"]
+
+[variant.default]
+
+[variant.restarts]          # stalls restart after 150 proposals (replayable trigger)
+set = ["restart.stall_proposals=150"]
+
+[variant.restarts_work]     # work-based stall trigger plus every restart source weighted
+set = ["restart.stall_work=4000", "restart.w_fresh=0.4", "restart.w_elite=0.3", "restart.w_best=0.3"]
+
+[variant.resume]            # checkpoint -> JSON -> new WorkerProcess -> Engine.resume
+resume_at = 0.4
+compare_to = ["default", "ckpt"]     # within one configuration: vs uninterrupted / vs in-process checkpoint
+
+[variant.resume_restarts]   # resume in the middle of a restart-heavy run
+resume_at = 0.55
+set = ["restart.stall_proposals=150"]
+compare_to = "restarts"
+
+[variant.ckpt]              # in-process checkpoint only (its own side effects)
+checkpoint_at = 0.4
+compare_to = "default"
+
+[variant.noreplay]          # engine RNG passed straight to the moves
+set = ["engine.replay_seeds=false"]
+
+[variant.fresh]             # fresh randomized root instead of the case's start
+start = "root"
+
+[variant.epochs]            # an epoch at every periodic check (epoch_fields side effects)
+set = ["telemetry.epoch_seconds=0.001"]
+compare_to = "default"
+
+[variant.structural]        # structural moves on: wall-clock bounded, expected to diverge
+set = ["moves.structural.translate.weight=0.2", "moves.structural.cores.weight=0.2"]
+expect = "nondeterministic (wall-clock kernels)"
+
+# ---- small maps (16-32 inputs) -------------------------------------------------------------
+[[case]]
+name = "mc-cap3-root"           # depth-3 annealer move (depth3.anneal) and anneal3 roots
+map = "aes-mixcolumns"
+cap = 3
+start = "root"
+steps = 500
+seeds = [1, 2]
+variants = ["default", "restarts", "resume", "ckpt", "noreplay", "epochs"]
+
+[[case]]
+name = "mc-cap4-july91"         # the July 91@4 that v8 took to 89@4
+map = "aes-mixcolumns"
+cap = 4
+start = "circuits/aes-mixcolumns/logs/aes-mixcolumns-xor89-depth4/seed.json"
+steps = 3000
+seeds = [1, 2, 3]
+variants = ["default", "restarts", "restarts_work", "resume", "ckpt", "noreplay", "structural"]
+
+[[case]]
+name = "mc-cap4-nist90"
+map = "aes-mixcolumns"
+cap = 4
+start = "search/linear/versions/v1-mixcolumns-pipeline/seeds/mixcolumns_90gates_depth4_nist.json"
+steps = 3000
+variants = ["default", "restarts", "resume", "ckpt"]
+
+[[case]]
+name = "mc-cap5-root"           # soft slack / repair phases at cap 5
+map = "aes-mixcolumns"
+cap = 5
+start = "root"
+steps = 3000
+seeds = [1, 2, 3]
+variants = ["default", "restarts", "resume_restarts", "noreplay"]
+
+[[case]]
+name = "imc-cap5-nist96d8"      # seed deeper than the cap: seed repair 8 -> 5
+map = "aes-invmixcolumns"
+cap = 5
+start = "search/linear/seeds/aes-invmixcolumns/nist-g96-d8.json"
+steps = 1500
+variants = ["default", "restarts", "resume", "ckpt", "fresh"]
+
+[[case]]
+name = "imc-cap6-nist95d9"      # seed repair 9 -> 6
+map = "aes-invmixcolumns"
+cap = 6
+start = "search/linear/seeds/aes-invmixcolumns/nist-g95-d9.json"
+steps = 1500
+variants = ["default", "restarts", "resume", "ckpt", "fresh"]
+
+[[case]]
+name = "joltik-cap3"            # NIST 44@7 seed under cap 3; depth3 annealer
+map = "joltik"
+cap = 3
+start = "target"
+steps = 600
+seeds = [1, 2]
+variants = ["default", "restarts", "resume", "ckpt", "fresh", "structural"]
+
+[[case]]
+name = "joltik-cap5"
+map = "joltik"
+cap = 5
+start = "target"
+steps = 3000
+seeds = [1, 2, 3]
+variants = ["default", "restarts", "restarts_work", "resume", "ckpt", "fresh", "noreplay", "epochs"]
+
+[[case]]
+name = "fox4-cap7"
+map = "fox-mu4"
+cap = 7
+start = "target"
+steps = 1500
+variants = ["default", "restarts", "resume", "ckpt", "fresh"]
+
+[[case]]
+name = "sbox-bottom-cap4"       # affine map (output constants), 18 inputs, 8 outputs
+map = "aes-sbox-bottom"
+cap = 4
+start = "target"
+steps = 3000
+seeds = [1, 2, 3]
+variants = ["default", "restarts", "resume", "ckpt", "fresh"]
+
+[[case]]
+name = "twofish-cap7"
+map = "twofish"
+cap = 7
+start = "target"
+steps = 1500
+variants = ["default", "restarts", "resume", "ckpt", "fresh"]
+
+[[case]]
+name = "clefia-m1-cap6"
+map = "clefia-m1"
+cap = 6
+start = "target"
+steps = 1500
+variants = ["default", "restarts", "resume", "ckpt", "fresh"]
+
+# ---- large maps (64 and 128 inputs): fewer steps -------------------------------------------
+[[case]]
+name = "fox8-cap10"
+map = "fox-mu8"
+cap = 10
+start = "target"
+steps = 1000
+stride = 1
+variants = ["default", "restarts", "resume", "ckpt"]
+
+[[case]]
+name = "whirlpool-cap10"
+map = "whirlpool-maelstrom"
+cap = 10
+start = "target"
+steps = 1000
+variants = ["default", "resume", "ckpt"]
+
+[[case]]
+name = "aria-cap8"              # 128 inputs (structural moves inapplicable: n > 64)
+map = "aria"
+cap = 8
+start = "target"
+steps = 600
+variants = ["default", "resume", "ckpt"]
