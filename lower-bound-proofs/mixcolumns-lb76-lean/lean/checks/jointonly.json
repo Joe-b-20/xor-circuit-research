@@ -1,0 +1,131 @@
+{
+  "selection_bit_order": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "old_span": {
+    "gates": 131,
+    "counts": {
+      "source_tests": 1808,
+      "internal_tests": 3184,
+      "displacement_tests": 308432
+    },
+    "first": {}
+  },
+  "old_projection_flags": {
+    "per_block": 0,
+    "common": 0,
+    "identity": 0
+  },
+  "one_side_cases": 910,
+  "one_side_sizes": {
+    "131": 774,
+    "136": 21,
+    "133": 68,
+    "134": 21,
+    "137": 13,
+    "135": 13
+  },
+  "one_side_spills": [
+    {
+      "m": 5,
+      "r": 1,
+      "E": 0,
+      "A": 4,
+      "K": 4,
+      "b": 11,
+      "cases": 34
+    },
+    {
+      "m": 6,
+      "r": 2,
+      "E": 0,
+      "A": 2,
+      "K": 2,
+      "b": 11,
+      "cases": 68
+    },
+    {
+      "m": 11,
+      "r": 3,
+      "E": 0,
+      "A": 6,
+      "K": 6,
+      "b": 11,
+      "cases": 34
+    }
+  ],
+  "all_ordered_pairs": {
+    "gates": 131,
+    "cases": 2504,
+    "positive_joint_rank": 756,
+    "maximum_joint_rank": 4,
+    "rank_shortening": 108,
+    "payment_shortening": 108,
+    "strict_rejections": 108,
+    "rank_shortening_without_single_replay_gain": 108,
+    "shorter": 108,
+    "rebuilt_sizes": {
+      "129": 108,
+      "131": 1748,
+      "132": 54,
+      "133": 270,
+      "134": 54,
+      "135": 54,
+      "136": 108,
+      "137": 108
+    },
+    "sha256": "d04ad66778c3c6569070cc563bab08b1d77b908a0de3d49cb25a838dd663b101"
+  },
+  "block_0_example": {
+    "left_stripes": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "right_stripes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "left_only": {
+      "D": 0,
+      "V": 2,
+      "S": 6,
+      "R": 2,
+      "A": 2,
+      "spill": true,
+      "rebuilt": 133
+    },
+    "right_only": {
+      "D": 0,
+      "V": 2,
+      "S": 6,
+      "R": 2,
+      "A": 2,
+      "spill": true,
+      "rebuilt": 133
+    },
+    "joint": {
+      "D": 4,
+      "V": 2,
+      "S": 6,
+      "R": 3,
+      "A": 2,
+      "spill": true,
+      "rebuilt": 129
+    }
+  }
+}

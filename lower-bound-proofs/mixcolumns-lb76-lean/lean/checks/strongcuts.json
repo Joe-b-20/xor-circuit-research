@@ -1,0 +1,100 @@
+{
+  "selection_bit_order": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "old_span": {
+    "gates": 110,
+    "counts": {
+      "source_tests": 1648,
+      "internal_tests": 2592,
+      "displacement_tests": 233952
+    },
+    "first": {}
+  },
+  "old_projection_flags": {
+    "per_block": 16,
+    "common": 0,
+    "identity": 0
+  },
+  "one_side_cases": 910,
+  "one_side_sizes": {
+    "110": 808,
+    "112": 102
+  },
+  "one_side_spills": [
+    {
+      "m": 6,
+      "r": 2,
+      "E": 0,
+      "A": 2,
+      "K": 2,
+      "b": 6,
+      "cases": 102
+    }
+  ],
+  "all_ordered_pairs": {
+    "gates": 110,
+    "cases": 2504,
+    "positive_joint_rank": 648,
+    "maximum_joint_rank": 3,
+    "rank_shortening": 216,
+    "payment_shortening": 216,
+    "strict_rejections": 216,
+    "rank_shortening_without_single_replay_gain": 216,
+    "shorter": 216,
+    "rebuilt_sizes": {
+      "108": 216,
+      "110": 1856,
+      "112": 432
+    },
+    "sha256": "8fa4f8b23e7d157228af01ffdec40aaf444c88b1e081af4629c69d4618211045"
+  },
+  "block_0_example": {
+    "left_stripes": [
+      0,
+      1,
+      7
+    ],
+    "right_stripes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "left_only": {
+      "D": 0,
+      "V": 2,
+      "S": 6,
+      "R": 2,
+      "A": 2,
+      "spill": true,
+      "rebuilt": 112
+    },
+    "right_only": {
+      "D": 0,
+      "V": 2,
+      "S": 6,
+      "R": 2,
+      "A": 2,
+      "spill": true,
+      "rebuilt": 112
+    },
+    "joint": {
+      "D": 4,
+      "V": 2,
+      "S": 6,
+      "R": 3,
+      "A": 2,
+      "spill": true,
+      "rebuilt": 108
+    }
+  }
+}

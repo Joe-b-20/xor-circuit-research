@@ -5,8 +5,8 @@
 
 Small, shallow circuits for parts of ciphers: XOR circuits for linear maps and Boolean circuits
 with AND gates for the AES S-box and its inverse (also with a direction bit), the two searches
-that found them (XORFlux and BoolFlux), how those searches came to be, and two lower-bound proofs
-for AES MixColumns.
+that found them (XORFlux and BoolFlux), how those searches came to be, and three lower-bound proofs
+for AES MixColumns, one of them checked in Lean 4.
 
 **205 XOR circuits for 61 linear maps, 77 Boolean circuits for the AES S-box, 48 for its inverse
 and 31 for the S-box with a direction bit.** A circuit
@@ -100,18 +100,24 @@ too. Credit and terms are in [NOTICE](NOTICE).
 | [circuits/](circuits/README.md) | the smallest circuit our searches found at each depth, per linear map, and our AES S-box and inverse S-box circuits (also with a direction bit), in NIST's file format, each with its logs, next to NIST's circuits; one independent checker for all of them |
 | [search/](search/README.md) | the two searches: [XORFlux](search/linear/README.md) for XOR circuits of linear maps and [BoolFlux](search/nonlinear/README.md) for Boolean circuits with AND gates, each with how it works, how to use it and how it came to be |
 | [hardware/](hardware/README.md) | standard-cell benchmarks of our AES circuits against NIST's: area, delay and power after synthesis, placement and routing (Yosys, ABC, OpenROAD; Nangate45 and SKY130), with every netlist checked equivalent; and [a study](hardware/research/README.md) of what the gate counts miss physically, on 1,457 circuits mostly from all our search runs, with recommendations for searching for better hardware directly |
-| [lower-bound-proofs/](lower-bound-proofs/README.md) | two proofs: AES MixColumns needs at least 75 XOR gates, and at least 93 at depth 3; and the certified open cases of the 75 proof at G = 75 (no new bound) |
+| [lower-bound-proofs/](lower-bound-proofs/README.md) | three proofs: AES MixColumns needs at least 76 XOR gates (a Lean 4 development, kernel-checked), at least 75 (a written proof with exact certificates), and at least 93 at depth 3; and the certified open cases of the 75 proof at G = 75 (no new bound) |
 
 **Proof status:** the lower-bound proofs were developed with language-model assistance and
-have not been peer reviewed; their checkers replay the finite computations, not the
-mathematical arguments, so a passing check is not a certification of the proofs. The folder
+have not been peer reviewed. For the 75 and depth-3 proofs the checkers replay the finite
+computations, not the mathematical arguments, so a passing check is not a certification of the
+proofs. The 76 proof is different: every step is checked by the Lean 4 kernel (trusted base: Lean's
+standard axioms plus compiler trust for `native_decide`), with no human review of its notes. The folder
 [mixcolumns-lb75-open-cases](lower-bound-proofs/mixcolumns-lb75-open-cases/) records certified partial
 progress inside the 75 proof at G = 75 (open claims 1,508 -> 686 with the November rows, 280 with the
 October rows added); it raises no bound.
 
-**Current research status (11 November 2026):** the proved bounds are unchanged: AES MixColumns needs
-at least 75 XOR gates (75 ≤ L ≤ 88) and at least 93 at depth 3 (93 ≤ D₃ ≤ 97). The work toward 76 is
-incomplete. At G = 75, 7,136 of the 7,416 oriented claims are excluded by exact certificates and 280
+**Update (1 January 2027):** the unrestricted bound is now 76 ≤ L ≤ 88, by the Lean 4 proof in
+[mixcolumns-lb76-lean](lower-bound-proofs/mixcolumns-lb76-lean/) (`MC.interval76`), a separate argument
+from the 75 note. Sizes 77 through 87 remain open; nothing says 88 is optimal.
+
+**Research status as of 11 November 2026:** the proved bounds were: AES MixColumns needs
+at least 75 XOR gates (75 ≤ L ≤ 88) and at least 93 at depth 3 (93 ≤ D₃ ≤ 97). The work toward 76
+inside the 75 framework was incomplete. At G = 75, 7,136 of the 7,416 oriented claims are excluded by exact certificates and 280
 are open. The exclusions also assume that the 75 proof's framework applies at G = 75, which has not
 been reviewed independently, and they rest on new rows whose proofs have had language-model review
 only. [ACCOUNTING-G75.md](lower-bound-proofs/mixcolumns-lb75-open-cases/ACCOUNTING-G75.md) lists these

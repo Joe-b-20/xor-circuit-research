@@ -1,0 +1,4358 @@
+✔ [1/959] Built Model (535ms)
+ℹ [2/960] Built RankLoss (637ms)
+info: RankLoss.lean:88:0: 'MC.RankLoss.projected_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RankLoss.lean:89:0: 'MC.RankLoss.triangle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3/960] Built BeltCore (431ms)
+✔ [4/960] Built Dependency (461ms)
+ℹ [5/960] Built Drift (1.0s)
+info: Drift.lean:69:0: 'MC.Drift.exact_step' depends on axioms: [propext, Quot.sound]
+info: Drift.lean:70:0: 'MC.Drift.two_steps' depends on axioms: [propext, Quot.sound]
+✔ [6/960] Built BeltCore:c.o (109ms)
+✔ [7/960] Built BeltCore:dynlib (50ms)
+ℹ [8/971] Built ShortPresentation (882ms)
+info: ShortPresentation.lean:294:0: 'MC.Short.presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9/973] Built HeadCore (460ms)
+✔ [10/973] Built HeadCore:c.o (107ms)
+✔ [11/973] Built HeadCore:dynlib (61ms)
+✔ [12/982] Built PlaneData (2.9s)
+✔ [13/982] Built BeltClose (1.0s)
+✔ [14/982] Built BeltClose:c.o (279ms)
+✔ [15/982] Built BeltClose:dynlib (32ms)
+✔ [16/982] Built BeltSearch (389ms)
+✔ [17/982] Built BeltSearch:c.o (134ms)
+✔ [18/982] Built HeadClose (1.8s)
+✔ [19/982] Built BeltSearch:shared (25ms)
+✔ [20/982] Built HeadClose:c.o (299ms)
+✔ [21/982] Built HeadClose:dynlib (36ms)
+✔ [22/982] Built HeadSearch (475ms)
+✔ [23/982] Built HeadSearch:c.o (122ms)
+✔ [24/982] Built HeadSearch:shared (53ms)
+ℹ [25/982] Built FiveSlots (5.4s)
+info: FiveSlots.lean:112:0: 'MC.Slots.forced_star' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [26/982] Built ForwardSlots (721ms)
+info: ForwardSlots.lean:87:0: 'MC.Slots.forward_count' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: ForwardSlots.lean:88:0: 'MC.Slots.forward_exclusion' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [27/982] Built BeltProof (2.7s)
+info: BeltProof.lean:210:0: 'MC.Belt.lowerOfScan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [28/982] Built BeltWrap (6.8s)
+✔ [29/982] Built BeltWrap:c.o (134ms)
+ℹ [30/982] Built Star (1.1s)
+info: Star.lean:87:0: 'MC.Slots.transpose_count' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [31/982] Built BeltWrap:dynlib (27ms)
+ℹ [32/982] Built HeadProof (2.4s)
+info: HeadProof.lean:215:0: 'MC.Head.lowerOfScan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [33/983] Built WrapCore (391ms)
+✔ [34/983] Built WrapCore:c.o (50ms)
+✔ [35/983] Built WrapCore:dynlib (35ms)
+ℹ [36/985] Built SlotBudget (1.0s)
+info: SlotBudget.lean:51:0: 'MC.Slots.forward_six' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: SlotBudget.lean:52:0: 'MC.Slots.transpose_six' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: SlotBudget.lean:53:0: 'MC.Slots.slot_accounting' depends on axioms: [propext, Quot.sound]
+info: SlotBudget.lean:54:0: 'MC.Slots.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [37/995] Built SideCore (313ms)
+✔ [38/997] Built SideCore:c.o (94ms)
+✔ [39/997] Built SideCore:dynlib (26ms)
+ℹ [40/1064] Built Witness (8.6s)
+info: Witness.lean:43:0: 'MC.upper88' depends on axioms: [propext, Quot.sound]
+✔ [41/1073] Built TailCore (300ms)
+✔ [42/1073] Built TailCore:c.o (60ms)
+✔ [43/1082] Built WrapClose (1.9s)
+✔ [44/1082] Built TailCore:dynlib (24ms)
+✔ [45/1090] Built WrapClose:c.o (234ms)
+✔ [46/1090] Built WrapClose:dynlib (48ms)
+✔ [47/1090] Built Triples (8.0s)
+✔ [48/1090] Built WrapSearch (585ms)
+✔ [49/1090] Built SixData (467ms)
+✔ [50/1090] Built TailClose (1.8s)
+✔ [51/1090] Built WrapSearch:c.o (174ms)
+✔ [52/1090] Built TailClose:c.o (282ms)
+ℹ [53/1090] Built CircuitSlots (1.7s)
+info: CircuitSlots.lean:108:0: 'MC.Short.circuit_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircuitSlots.lean:109:0: 'MC.Short.forward_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircuitSlots.lean:110:0: 'MC.Short.circuit_six' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [54/1090] Built WrapSearch:shared (40ms)
+✔ [55/1090] Built TailClose:dynlib (37ms)
+✔ [56/1090] Built SideClose (3.5s)
+ℹ [57/1090] Built Paint (1.1s)
+info: Paint.lean:159:0: 'MC.Paint.coloring' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [58/1090] Built TailSearch (508ms)
+✔ [59/1090] Built SideClose:c.o (341ms)
+✔ [60/1090] Built SideClose:dynlib (66ms)
+✔ [61/1090] Built TailSearch:c.o (165ms)
+✔ [62/1090] Built TailSearch:shared (49ms)
+✔ [63/1090] Built SideSearch (505ms)
+✔ [64/1090] Built Sharing (4.1s)
+✔ [65/1094] Built SideSearch:c.o (188ms)
+✔ [66/1094] Built SideSearch:shared (37ms)
+ℹ [67/1106] Built WrapProof (3.5s)
+info: WrapProof.lean:210:0: 'MC.Cut.Strip.Fold.Triad.Wrap.lowerOfScan' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [68/1106] Built Count (1.9s)
+info: Count.lean:138:0: 'MC.Sharing.perturb' depends on axioms: [propext, Quot.sound]
+info: Count.lean:139:0: 'MC.Sharing.multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Count.lean:140:0: 'MC.Sharing.nonadjacent' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Count.lean:141:0: 'MC.Sharing.three_per_full' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Count.lean:142:0: 'MC.Sharing.candidate' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [69/1109] Built TailProof (3.1s)
+info: TailProof.lean:219:0: 'MC.Tail.lowerOfScan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [70/1113] Built SideProof (2.9s)
+info: SideProof.lean:210:0: 'MC.Side.lowerOfScan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [71/1113] Built WrapCheck (1.5s)
+info: WrapCheck.lean:7:0: 'MC.Cut.Strip.Fold.Triad.Wrap.lower' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [72/1113] Built Marker (646ms)
+info: Marker.lean:110:0: 'MC.Sharing.exclusive_marker' depends on axioms: [propext, Quot.sound]
+ℹ [73/1113] Built Ternary (1.5s)
+info: Ternary.lean:169:0: 'MC.FourTerm.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [74/1113] Built PieceMerge (1.1s)
+ℹ [75/1118] Built TailCheck (1.2s)
+info: TailCheck.lean:7:0: 'MC.Tail.lower' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [76/1118] Built WrapWinner (549ms)
+ℹ [77/1118] Built SideCheck (1.8s)
+info: SideCheck.lean:7:0: 'MC.Side.lower' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [78/1118] Built Paths (1.9s)
+info: Paths.lean:176:0: 'MC.Sharing.outside_three' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [79/1140] Built PiecePartition (1000ms)
+info: PiecePartition.lean:106:0: 'MC.Pieces.decompose' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [80/1140] Built BoundaryFacts (4.9s)
+✔ [81/1156] Built Relations (587ms)
+✔ [82/1156] Built GiftCore (2.9s)
+ℹ [83/1156] Built Capacity (859ms)
+info: Capacity.lean:122:0: 'MC.FourTerm.budget' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [84/1161] Built CountingBits (602ms)
+ℹ [85/1176] Built BeltExact (22s)
+info: BeltExact.lean:116:0: 'MC.Belt.optimum18' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [87/1508] Built Bipolar (929ms)
+ℹ [88/1508] Built Innovations (11s)
+info: Innovations.lean:273:0: 'MC.Innovations.twelve' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Innovations.lean:274:0: 'MC.Innovations.paid_location' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Innovations.lean:275:0: 'MC.Innovations.unrestricted' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [89/1508] Built HeadVerified (24s)
+info: HeadVerified.lean:11:0: 'MC.Head.lower' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [90/1508] Built Exchange (852ms)
+ℹ [91/1508] Built SixWitness (21s)
+info: SixWitness.lean:47:0: 'MC.Slots.six_exists' depends on axioms: [propext, Quot.sound]
+✔ [92/1508] Built Moves (1.5s)
+✔ [93/1508] Built MarkRank (4.5s)
+✔ [94/1508] Built SlotFlow (430ms)
+✔ [95/1508] Built Collect (1.3s)
+✔ [96/1508] Built Origins (1.1s)
+✔ [97/1508] Built TraceMoves (1.1s)
+✔ [98/1508] Built TraceCollect (1.2s)
+✔ [99/1508] Built Prices (3.8s)
+✔ [100/1508] Built Density (11s)
+ℹ [101/1508] Built Walk (3.8s)
+info: Walk.lean:166:0: 'MC.Reverse.walk' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [102/1508] Built Finish (3.1s)
+info: Finish.lean:156:0: 'MC.Reverse.finish' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [103/1508] Built Transpose (2.6s)
+info: Transpose.lean:154:0: 'MC.Reverse.transpose' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [104/1508] Built DistinctEdges (3.2s)
+✔ [105/1508] Built Minimum (751ms)
+✔ [106/1508] Built PieceBoundary (863ms)
+ℹ [107/1508] Built PieceSlack (2.3s)
+info: PieceSlack.lean:98:0: 'MC.Pieces.stability' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceSlack.lean:99:0: 'MC.Pieces.fourBlocks' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [108/1508] Built Profiles (2.3s)
+info: Profiles.lean:66:0: 'MC.Reverse.paired' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Profiles.lean:67:0: 'MC.Reverse.profile' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Profiles.lean:68:0: 'MC.Reverse.screen87' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [109/1508] Built PieceSix (4.1s)
+info: PieceSix.lean:106:0: 'MC.Pieces.complete' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceSix.lean:107:0: 'MC.Pieces.catalog' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [110/1508] Built Weights (19s)
+✔ [111/1508] Built SlotDistance (728ms)
+✔ [112/1508] Built Greedy (392ms)
+✔ [113/1508] Built TinyTest (1.4s)
+✔ [114/1508] Built ReadSlots (586ms)
+ℹ [115/1508] Built Slices (15s)
+info: Slices.lean:77:0: 'MC.Slices.atLeast26' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [116/1508] Built Peel (2.0s)
+✔ [117/1508] Built PlaneCheck (77s)
+ℹ [118/1508] Built PlaneLogic (713ms)
+info: PlaneLogic.lean:117:0: 'MC.Plane.certify' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [119/1508] Built PlaneRows (480ms)
+ℹ [120/1508] Built PlaneBound (622ms)
+info: PlaneBound.lean:96:0: 'MC.Plane.twenty_four' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [121/1508] Built SliceLift (8.2s)
+✔ [122/1508] Built Parts (3.6s)
+✔ [123/1508] Built Normalize (1.6s)
+ℹ [124/1508] Built MarkTable (69s)
+info: MarkTable.lean:55:0: 'MC.Mark.locate' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [125/1508] Built SmallSlots (1.4s)
+info: SmallSlots.lean:65:0: 'MC.Mark.sizeBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: SmallSlots.lean:66:0: 'MC.Mark.spending' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [126/1508] Built Separate (48s)
+ℹ [127/1508] Built PairTable (22s)
+info: PairTable.lean:38:0: 'MC.PairRank.table' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [128/1508] Built Shrink (685ms)
+✔ [129/1508] Built CostPairs (3.5s)
+✔ [130/1508] Built Joins (949ms)
+✔ [131/1508] Built PairNet (1.0s)
+ℹ [132/1508] Built FourBound (1.8s)
+info: FourBound.lean:111:0: 'MC.PairRank.five' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: FourBound.lean:112:0: 'MC.PairRank.spent' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [133/1508] Built Flat (24s)
+info: Flat.lean:84:0: 'MC.Slices.flat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [134/1508] Built StarBound (1.7s)
+info: StarBound.lean:130:0: 'MC.Distance.seven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [135/1508] Built SixRequired (1.6s)
+info: SixRequired.lean:61:0: 'MC.Distance.six' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: SixRequired.lean:62:0: 'MC.Distance.spent' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [136/1508] Built ExactSlots (1.9s)
+info: ExactSlots.lean:159:0: 'MC.ExactSlots.transposeExact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ExactSlots.lean:160:0: 'MC.ExactSlots.forwardInterval' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [137/1508] Built Lower74 (4.2s)
+info: Lower74.lean:118:0: 'MC.Reverse.strongCost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Lower74.lean:119:0: 'MC.Reverse.noChain' depends on axioms: [propext, Quot.sound]
+info: Lower74.lean:120:0: 'MC.Reverse.bound74' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Lower74.lean:121:0: 'MC.unrestricted74' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Lower74.lean:122:0: 'MC.interval74' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [138/1508] Built Pressure (2.0s)
+info: Pressure.lean:131:0: 'MC.Reverse.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Pressure.lean:132:0: 'MC.Reverse.pressure87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Pressure.lean:133:0: 'MC.Reverse.joint87' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [139/1508] Built BoundaryUse (1.9s)
+info: BoundaryUse.lean:87:0: 'MC.Reverse.costIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: BoundaryUse.lean:88:0: 'MC.Reverse.somePair' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [140/1508] Built Double (779ms)
+info: Double.lean:142:0: 'MC.Reverse.double' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [141/1508] Built SlotLimit (1.8s)
+info: SlotLimit.lean:52:0: 'MC.Reverse.noGainFromSlots' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SlotLimit.lean:53:0: 'MC.Reverse.at74' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [142/1508] Built Stable (2.2s)
+info: Stable.lean:141:0: 'MC.Reverse.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [143/1508] Built FanWalk (3.3s)
+✔ [144/1508] Built Contact (4.2s)
+✔ [145/1508] Built LabelSets (770ms)
+ℹ [146/1508] Built PiecePacking (1.1s)
+info: PiecePacking.lean:78:0: 'MC.Pieces.packingBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [147/1508] Built Incidences (1.5s)
+info: Incidences.lean:191:0: 'MC.Reverse.incidence' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [148/1508] Built PieceFlags (2.0s)
+info: PieceFlags.lean:129:0: 'MC.Pieces.weightCode' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [149/1508] Built SevenPacking (1.6s)
+info: SevenPacking.lean:145:0: 'MC.Reverse.packingSeven' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [150/1508] Built PieceLow (1.6s)
+info: PieceLow.lean:104:0: 'MC.Pieces.rawHit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [151/1508] Built PieceSearch (538ms)
+ℹ [152/1508] Built PieceSound (891ms)
+info: PieceSound.lean:78:0: 'MC.Pieces.finds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [153/1508] Built PieceFamily (1.2s)
+info: PieceFamily.lean:73:0: 'MC.Pieces.Free.check' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [154/1508] Built Shapes (5.4s)
+info: Shapes.lean:171:0: 'MC.Reverse.budget87' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Shapes.lean:172:0: 'MC.Reverse.census' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: Shapes.lean:173:0: 'MC.Reverse.reduction74' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [155/1508] Built BoundaryLoad (799ms)
+info: BoundaryLoad.lean:112:0: 'MC.Reverse.pressureReading' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [156/1508] Built Moments (1.3s)
+ℹ [157/1508] Built Matching (1.3s)
+info: Matching.lean:90:0: 'MC.Matching.pairing' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [158/1508] Built Tracked (1.5s)
+info: Tracked.lean:207:0: 'MC.Reverse.repeatBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [159/1508] Built OriginRoute (628ms)
+ℹ [160/1508] Built RankReduction (1.9s)
+info: RankReduction.lean:85:0: 'MC.Reverse.conditional75' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [161/1508] Built SingleUse (1.3s)
+info: SingleUse.lean:95:0: 'MC.Matching.oneSide' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [162/1508] Built PieceCheck (28s)
+info: PieceCheck.lean:12:0: 'MC.Pieces.impossible' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [163/1508] Built PieceEight (1.8s)
+info: PieceEight.lean:67:0: 'MC.Pieces.eight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceEight.lean:68:0: 'MC.Pieces.seven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceEight.lean:69:0: 'MC.Pieces.attains' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [164/1508] Built PieceCost (1.0s)
+info: PieceCost.lean:93:0: 'MC.Pieces.slackBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceCost.lean:94:0: 'MC.Pieces.outside' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceCost.lean:95:0: 'MC.Pieces.minimalCost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [165/1508] Built PieceBudget (1.6s)
+info: PieceBudget.lean:68:0: 'MC.Pieces.reserved' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceBudget.lean:69:0: 'MC.Pieces.allEight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [166/1508] Built SixForms (68s)
+✔ [167/1508] Built Neighbors (1.3s)
+✔ [168/1508] Built Distribution (619ms)
+✔ [169/1508] Built GiftBound (210s)
+ℹ [170/1508] Built Quartets (32s)
+info: Quartets.lean:110:0: 'MC.Reverse.menuGood' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [171/1508] Built Projected (34s)
+✔ [172/1508] Built ColorLinks (794ms)
+✔ [173/1508] Built FanCore (1.0s)
+ℹ [174/1508] Built ColorCount (1.8s)
+info: ColorCount.lean:125:0: 'MC.Reverse.ordinaryProved' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ColorCount.lean:126:0: 'MC.Reverse.jointlyProved' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [175/1508] Built Lower75 (1.6s)
+info: Lower75.lean:19:0: 'MC.unrestricted75' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Lower75.lean:20:0: 'MC.interval75' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [176/1508] Built Picks (4.3s)
+✔ [177/1508] Built Detection (828ms)
+ℹ [178/1508] Built Saturation (1.5s)
+info: Saturation.lean:162:0: 'MC.Reverse.saturationCut' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [179/1508] Built Stamp (895ms)
+✔ [180/1508] Built RepeatColors (9.0s)
+✔ [181/1508] Built Focused (983ms)
+✔ [182/1508] Built ReadingStamp (5.7s)
+ℹ [183/1508] Built ReuseBound (1.0s)
+info: ReuseBound.lean:85:0: 'MC.Reverse.reuseBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [184/1508] Built Accounts (1.2s)
+ℹ [185/1508] Built FullBudget (1.1s)
+info: FullBudget.lean:51:0: 'MC.Reverse.fullCharge' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [186/1508] Built TriangleRead (1.3s)
+✔ [187/1508] Built Thin (691ms)
+✔ [188/1508] Built PairCharges (936ms)
+ℹ [189/1508] Built WireCharges (1.3s)
+info: WireCharges.lean:117:0: 'MC.Lift.missingRank' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [190/1508] Built Rates (5.9s)
+ℹ [191/1508] Built Envelope (2.6s)
+info: Envelope.lean:42:0: 'MC.Reverse.G75.within' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [192/1508] Built Frontier75 (4.9s)
+info: Frontier75.lean:106:0: 'MC.Reverse.G75.totals' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: Frontier75.lean:107:0: 'MC.Reverse.G75.reduction' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [193/1508] Built Pressure75 (4.5s)
+info: Pressure75.lean:81:0: 'MC.Reverse.G75.distribution' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: Pressure75.lean:82:0: 'MC.Reverse.G75.lowOverflow' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [194/1508] Built ChargeCatalogue (31s)
+ℹ [195/1508] Built MatchCount (1.0s)
+info: MatchCount.lean:80:0: 'MC.Matching.exactSlack' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [196/1508] Built ChargeBound (691ms)
+ℹ [197/1508] Built Reduction75 (3.6s)
+info: Reduction75.lean:65:0: 'MC.Reverse.G75.size' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: Reduction75.lean:66:0: 'MC.Reverse.G75.frontier' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [198/1508] Built StampTable (36s)
+info: StampTable.lean:15:0: 'MC.PrivateHelper.good' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [199/1508] Built Owner (1.2s)
+info: Owner.lean:102:0: 'MC.PrivateHelper.ownerExists' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [200/1508] Built ExclusiveCharge (2.3s)
+info: ExclusiveCharge.lean:102:0: 'MC.PrivateHelper.available' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ExclusiveCharge.lean:103:0: 'MC.PrivateHelper.cost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [201/1508] Built LaneGeometry (6.3s)
+✔ [202/1508] Built Atlas (543ms)
+✔ [203/1508] Built Clashes (432ms)
+ℹ [204/1508] Built AtlasProof (1.6s)
+info: AtlasProof.lean:153:0: 'MC.Lane.atlasComplete' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [205/1508] Built NeedsProof (1.1s)
+✔ [206/1508] Built NoConflict (602ms)
+ℹ [207/1508] Built LanePair (6.6s)
+info: LanePair.lean:101:0: 'MC.Lane.pairRule' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [208/1508] Built ChargeCost (28s)
+✔ [209/1508] Built Land (56s)
+ℹ [210/1508] Built FiveTable (115s)
+info: FiveTable.lean:6:0: 'MC.Five.computed' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [211/1508] Built FiveClique (1.6s)
+info: FiveClique.lean:108:0: 'MC.Five.five_block' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [212/1508] Built Deficit (1.4s)
+info: Deficit.lean:91:0: 'MC.Five.deficits' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [213/1508] Built PairDeficit (1.4s)
+info: PairDeficit.lean:111:0: 'MC.Five.packing' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [214/1508] Built OwnerRates (4.8s)
+info: OwnerRates.lean:105:0: 'MC.PrivateHelper.within' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [215/1508] Built FiveRates (8.0s)
+info: FiveRates.lean:106:0: 'MC.Five.within' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [216/1508] Built FiveFrontier (4.8s)
+info: FiveFrontier.lean:46:0: 'MC.Five.count' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: FiveFrontier.lean:47:0: 'MC.Five.frontier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [217/1508] Built OneExcess (5.3s)
+info: OneExcess.lean:78:0: 'MC.PrivateHelper.count' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: OneExcess.lean:79:0: 'MC.PrivateHelper.frontier' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [218/1508] Built Complement (1.7s)
+info: Complement.lean:74:0: 'MC.Matching.frontier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [219/1508] Built Matched75 (2.9s)
+info: Matched75.lean:118:0: 'MC.Matching.exactOne' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Matched75.lean:119:0: 'MC.Matching.pressureEquality' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Matched75.lean:120:0: 'MC.Matching.frontier75' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [220/1508] Built MatchedBounds (3.6s)
+info: MatchedBounds.lean:88:0: 'MC.Matching.exactPay' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: MatchedBounds.lean:89:0: 'MC.Matching.below88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [221/1508] Built Split75 (4.9s)
+info: Split75.lean:33:0: 'MC.Matching.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Split75.lean:34:0: 'MC.Matching.sizes' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+✔ [222/1508] Built NextCheck (173s)
+ℹ [223/1508] Built LaneSites (1.2s)
+info: LaneSites.lean:104:0: 'MC.Lane.apart' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [224/1508] Built LaneBudget (1.2s)
+info: LaneBudget.lean:99:0: 'MC.Lane.budget' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [225/1508] Built LanePrices (1.6s)
+info: LanePrices.lean:66:0: 'MC.Lane.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [226/1508] Built LaneRates (3.7s)
+info: LaneRates.lean:111:0: 'MC.Lane.within' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [227/1508] Built LaneFrontier (3.0s)
+info: LaneFrontier.lean:38:0: 'MC.Lane.count' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: LaneFrontier.lean:39:0: 'MC.Lane.frontier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [228/1508] Built LaneLinks (51s)
+ℹ [229/1508] Built Independent (1.1s)
+info: Independent.lean:80:0: 'MC.Lane.missingPairs' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [230/1508] Built LinkCost (1.6s)
+ℹ [231/1508] Built SixMissing (1.5s)
+info: SixMissing.lean:107:0: 'MC.Lane.packingSix' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [232/1508] Built LinkFrontier (5.5s)
+info: LinkFrontier.lean:65:0: 'MC.Lane.linked75' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: LinkFrontier.lean:66:0: 'MC.Lane.below88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: LinkFrontier.lean:67:0: 'MC.Lane.sizes' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+ℹ [233/1508] Built SixCharge (3.0s)
+info: SixCharge.lean:94:0: 'MC.Lane.sharpen' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [234/1508] Built Dichotomy75 (5.5s)
+info: Dichotomy75.lean:101:0: 'MC.Lane.counts' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+info: Dichotomy75.lean:102:0: 'MC.Lane.cases75' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Dichotomy75.lean:103:0: 'MC.Lane.unrestricted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [235/1508] Built LocalDegree (828ms)
+ℹ [236/1508] Built DegreeCost (1.1s)
+info: DegreeCost.lean:84:0: 'MC.Lane.smallLoss' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [237/1508] Built FiveCases (4.3s)
+info: FiveCases.lean:107:0: 'MC.Lane.strict' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: FiveCases.lean:108:0: 'MC.Lane.reduction' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: FiveCases.lean:109:0: 'MC.Lane.criterion76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [238/1508] Built TightForward (1.4s)
+info: TightForward.lean:43:0: 'MC.Lane.histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TightForward.lean:44:0: 'MC.Lane.tight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [239/1508] Built ColorSpan (788ms)
+✔ [240/1508] Built ColorFunding (555ms)
+✔ [241/1508] Built ColorTriangle (1.1s)
+✔ [242/1508] Built HoleCount (555ms)
+✔ [243/1508] Built Credits (1.6s)
+✔ [244/1508] Built Vertex (834ms)
+✔ [245/1508] Built DarkBlocks (1.8s)
+ℹ [246/1508] Built LastBranch (4.1s)
+info: LastBranch.lean:81:0: 'MC.Dense.last' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [247/1508] Built BillCatalogue (19s)
+✔ [248/1508] Built LastColors (1.4s)
+✔ [249/1508] Built TransposeColors (21s)
+ℹ [250/1508] Built NoBranch (2.4s)
+info: NoBranch.lean:93:0: 'MC.Dense.no75' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [251/1508] Built Closure (2.3s)
+info: Closure.lean:92:0: 'MC.Dense.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Closure.lean:93:0: 'MC.Dense.transposeBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [252/1508] Built Lower76 (2.6s)
+info: Lower76.lean:18:0: 'MC.unrestricted76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Lower76.lean:19:0: 'MC.interval76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [253/1508] Built ClosureBounds (1.5s)
+info: ClosureBounds.lean:90:0: 'MC.Dense.below88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [254/1508] Built NextLedgers (4.4s)
+ℹ [255/1508] Built Pressure76 (3.5s)
+info: Pressure76.lean:81:0: 'MC.Next.pressure' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Pressure76.lean:82:0: 'MC.Next.counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [256/1508] Built Ten (1.3s)
+info: Ten.lean:114:0: 'MC.Ten.rank' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [257/1508] Built TenCut (1.0s)
+info: TenCut.lean:102:0: 'MC.Ten.contactCut' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [258/1508] Built TenInterior (1.8s)
+info: TenInterior.lean:100:0: 'MC.Ten.combined' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [259/1508] Built PathHoles (1.9s)
+info: PathHoles.lean:135:0: 'MC.Lane.pathBudget' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [260/1508] Built TenRates (4.8s)
+info: TenRates.lean:86:0: 'MC.Ten.summed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [261/1508] Built TenLimit (3.9s)
+info: TenLimit.lean:87:0: 'MC.Ten.ceiling' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [262/1508] Built PressureFour (6.5s)
+info: PressureFour.lean:64:0: 'MC.Ten.pressureFour' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PressureFour.lean:65:0: 'MC.Ten.visits76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [263/1508] Built OutsideCost (2.9s)
+info: OutsideCost.lean:107:0: 'MC.Dense.splitFloor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [264/1508] Built ZeroLoss (2.8s)
+info: ZeroLoss.lean:64:0: 'MC.Next.noDark' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [265/1508] Built CoreWeight (55s)
+info: CoreWeight.lean:16:0: 'MC.SixBall.disjoint' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [266/1508] Built CoreSphere (1.9s)
+info: CoreSphere.lean:43:0: 'MC.SixBall.intersection' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [267/1508] Built SeparatedBills (50s)
+ℹ [268/1508] Built LaneUnion (1.5s)
+info: LaneUnion.lean:105:0: 'MC.Lane.unionBudget' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: LaneUnion.lean:106:0: 'MC.Lane.incompatible' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [269/1508] Built SevenBarrier (1.8s)
+info: SevenBarrier.lean:71:0: 'MC.Next.sevenBarrier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [270/1508] Built Rim (2.5s)
+info: Rim.lean:82:0: 'MC.Rim.range' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [271/1508] Built RimCost (3.8s)
+info: RimCost.lean:121:0: 'MC.Rim.raw' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [272/1508] Built RimGeometry (1.1s)
+info: RimGeometry.lean:94:0: 'MC.Rim.fourGap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [273/1508] Built RimFloor (3.5s)
+info: RimFloor.lean:55:0: 'MC.Rim.smallBlock' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [274/1508] Built RimRates (2.8s)
+info: RimRates.lean:80:0: 'MC.Rim.impossible' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [275/1508] Built RimPacking (1.5s)
+info: RimPacking.lean:66:0: 'MC.Rim.countQuads' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [276/1508] Built RimEight (2.8s)
+info: RimEight.lean:103:0: 'MC.Rim.eightEnd' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [277/1508] Built RimFour (1.8s)
+info: RimFour.lean:169:0: 'MC.Rim.closeEight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [278/1508] Built NineCore (2.6s)
+info: NineCore.lean:153:0: 'MC.Rim.rigid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [279/1508] Built NineGraph (1.0s)
+info: NineGraph.lean:109:0: 'MC.Rim.graph' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: NineGraph.lean:110:0: 'MC.Rim.maxBlock' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [280/1508] Built NineSplit (1.8s)
+info: NineSplit.lean:113:0: 'MC.Rim.dark9' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [281/1508] Built NineRates (2.9s)
+info: NineRates.lean:153:0: 'MC.Rim.tight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [282/1508] Built NineCover (1.2s)
+info: NineCover.lean:134:0: 'MC.Rim.cover9' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [283/1508] Built NinePairs (2.0s)
+info: NinePairs.lean:82:0: 'MC.Rim.noPair' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [284/1508] Built NineEnd (1.5s)
+info: NineEnd.lean:85:0: 'MC.Rim.ceiling' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [285/1508] Built Frontier76 (2.5s)
+info: Frontier76.lean:52:0: 'MC.Rim.pressureThree' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Frontier76.lean:53:0: 'MC.Rim.frontier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [286/1508] Built Boundary76 (2.9s)
+info: Boundary76.lean:83:0: 'MC.Rim.summary76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Boundary76.lean:84:0: 'MC.Rim.criterion77' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [287/1508] Built PeakCut (1.5s)
+info: PeakCut.lean:165:0: 'MC.Peak.strongCut' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [288/1508] Built PeakRates (9.2s)
+info: PeakRates.lean:123:0: 'MC.Peak.summed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [289/1508] Built CoreCatalog (127s)
+info: CoreCatalog.lean:31:0: 'MC.SixBall.check' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [290/1508] Built PeakLimits (3.7s)
+info: PeakLimits.lean:138:0: 'MC.Peak.limit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [291/1508] Built CoreIn (1.3s)
+ℹ [292/1508] Built PeakGaps (2.1s)
+info: PeakGaps.lean:165:0: 'MC.Peak.triangle' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [293/1508] Built PeakBlocks (609ms)
+info: PeakBlocks.lean:51:0: 'MC.Peak.apartBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [294/1508] Built PeakCharges (1.7s)
+info: PeakCharges.lean:122:0: 'MC.Peak.collect' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [295/1508] Built PeakEnd (2.3s)
+info: PeakEnd.lean:145:0: 'MC.Peak.ceiling' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [296/1508] Built Six76 (3.3s)
+info: Six76.lean:105:0: 'MC.Peak.frontier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Six76.lean:106:0: 'MC.Peak.criterion77' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [297/1508] Built GapRank (3.3s)
+info: GapRank.lean:89:0: 'MC.Peak.gapRank' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: GapRank.lean:90:0: 'MC.Peak.below88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: GapRank.lean:91:0: 'MC.Peak.criterion88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [298/1508] Built Requests (1.6s)
+info: Requests.lean:134:0: 'MC.Bridge.funding' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [299/1508] Built BridgeRank (1.6s)
+info: BridgeRank.lean:133:0: 'MC.Bridge.shadowBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: BridgeRank.lean:134:0: 'MC.Bridge.tripleNeeded' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [300/1508] Built BridgePatch (915ms)
+ℹ [301/1508] Built BridgeBoxes (1.2s)
+info: BridgeBoxes.lean:110:0: 'MC.Bridge.fewLabels' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [302/1508] Built BridgeDouble (1.5s)
+info: BridgeDouble.lean:127:0: 'MC.Bridge.twoLabels' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [303/1508] Built BridgeBudget (2.5s)
+info: BridgeBudget.lean:106:0: 'MC.Bridge.paidOrLinked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [304/1508] Built BridgeDistance (1.4s)
+info: BridgeDistance.lean:100:0: 'MC.Bridge.neighborhoodBill' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [305/1508] Built CorePlane (25s)
+info: CorePlane.lean:19:0: 'MC.SixBall.planeOK' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [306/1508] Built BridgePacking (2.7s)
+info: BridgePacking.lean:119:0: 'MC.Bridge.separateRows' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [307/1508] Built CoreRadius (1.6s)
+info: CoreRadius.lean:68:0: 'MC.SixBall.plane' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [308/1508] Built BridgeThree (2.0s)
+info: BridgeThree.lean:74:0: 'MC.Bridge.threeEven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [309/1508] Built BridgeDegree (1.1s)
+info: BridgeDegree.lean:95:0: 'MC.Bridge.degreeFloor' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [310/1508] Built BridgeSpread (1.6s)
+info: BridgeSpread.lean:97:0: 'MC.Bridge.oneLong' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [311/1508] Built BridgeFork (1.9s)
+info: BridgeFork.lean:87:0: 'MC.Bridge.twoLong' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [312/1508] Built BridgeOne (3.1s)
+info: BridgeOne.lean:82:0: 'MC.Bridge.twoNeeded' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [313/1508] Built BridgePath (1.4s)
+info: BridgePath.lean:107:0: 'MC.Bridge.pathCost' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [314/1508] Built BridgeMixed (1.8s)
+ℹ [315/1508] Built BridgeChoice (2.4s)
+info: BridgeChoice.lean:79:0: 'MC.Bridge.choice' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [316/1508] Built BridgeLast (1.9s)
+info: BridgeLast.lean:79:0: 'MC.Bridge.denseSix' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [317/1508] Built BridgeEliminate (1.8s)
+info: BridgeEliminate.lean:82:0: 'MC.Bridge.lowerThree' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [318/1508] Built BridgeCeiling (4.3s)
+info: BridgeCeiling.lean:118:0: 'MC.Bridge.onlyOne' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [319/1508] Built Bridge76 (3.0s)
+info: Bridge76.lean:93:0: 'MC.Bridge.transpose97' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Bridge76.lean:94:0: 'MC.Bridge.criterion77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Bridge76.lean:95:0: 'MC.Bridge.criterion88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [320/1508] Built CoreNumbers (2.5s)
+info: CoreNumbers.lean:75:0: 'MC.Island.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [321/1508] Built CoreFan (1.5s)
+info: CoreFan.lean:95:0: 'MC.Island.fan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [322/1508] Built CoreTable (64s)
+ℹ [323/1508] Built CoreActive (1.4s)
+info: CoreActive.lean:89:0: 'MC.Island.activeZero' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [324/1508] Built CoreEven (1.0s)
+info: CoreEven.lean:120:0: 'MC.Island.evenQuiet' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [325/1508] Built CoreSpokes (1.9s)
+info: CoreSpokes.lean:115:0: 'MC.Island.hhThree' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [326/1508] Built CoreRays (1.8s)
+info: CoreRays.lean:140:0: 'MC.Island.rayExtras' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [327/1508] Built CoreBudget (5.9s)
+info: CoreBudget.lean:105:0: 'MC.Island.bounds' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [328/1508] Built CoreTwo (2.6s)
+info: CoreTwo.lean:125:0: 'MC.Island.bothSpokes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [329/1508] Built CoreShort (3.3s)
+info: CoreShort.lean:107:0: 'MC.Island.oneFar' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [330/1508] Built CoreFarCharge (4.3s)
+info: CoreFarCharge.lean:85:0: 'MC.Island.payments' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [331/1508] Built CoreOuter (9.9s)
+info: CoreOuter.lean:77:0: 'MC.Island.costs' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [332/1508] Built CorePatches (1.7s)
+info: CorePatches.lean:112:0: 'MC.Island.anchorFar' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [333/1508] Built CoreWidth (1.7s)
+info: CoreWidth.lean:90:0: 'MC.Island.shadowSync' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [334/1508] Built CoreLocal (2.7s)
+info: CoreLocal.lean:105:0: 'MC.Island.localOdds' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [335/1508] Built CoreRemote (3.4s)
+info: CoreRemote.lean:84:0: 'MC.Island.farEvens' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: CoreRemote.lean:85:0: 'MC.Island.farOdds' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [336/1508] Built CoreContradiction (2.0s)
+info: CoreContradiction.lean:137:0: 'MC.Island.noTop' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [337/1508] Built Core97 (7.0s)
+info: Core97.lean:93:0: 'MC.Island.transpose96' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Core97.lean:94:0: 'MC.Island.frontier76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Core97.lean:95:0: 'MC.Island.criterion77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Core97.lean:96:0: 'MC.Island.criterion88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [338/1508] Built FanStable (2.8s)
+ℹ [339/1508] Built CoreGlobal (4.5s)
+info: CoreGlobal.lean:86:0: 'MC.Island.outsideSix' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: CoreGlobal.lean:87:0: 'MC.Island.twoValues' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: CoreGlobal.lean:88:0: 'MC.Island.oneValue' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [340/1508] Built FanCharge (1.9s)
+✔ [341/1508] Built DualImpulse (1.0s)
+ℹ [342/1508] Built DualRead (1.6s)
+info: DualRead.lean:90:0: 'MC.Dual.realize' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [343/1508] Built DualArms (1.2s)
+info: DualArms.lean:140:0: 'MC.Dual.singled' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [344/1508] Built DualMass (1.6s)
+info: DualMass.lean:113:0: 'MC.Dual.paired' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualMass.lean:114:0: 'MC.Dual.Duality.bill' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [345/1508] Built FanFrontier (5.2s)
+info: FanFrontier.lean:79:0: 'MC.Reverse.Four.frontier76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FanFrontier.lean:80:0: 'MC.Reverse.Four.criterion77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FanFrontier.lean:81:0: 'MC.Reverse.Four.criterion88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [346/1508] Built DualTests (44s)
+ℹ [347/1508] Built PieceRead (45s)
+info: PieceRead.lean:67:0: 'MC.Pieces.simultaneously' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [348/1508] Built DualCode (46s)
+info: DualCode.lean:87:0: 'MC.Dual.evenMass' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [349/1508] Built DualOverlap (3.8s)
+info: DualOverlap.lean:75:0: 'MC.Dual.overlap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualOverlap.lean:76:0: 'MC.Dual.overlapLabel' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [350/1508] Built DualVolume (2.3s)
+ℹ [351/1508] Built DualFloor (2.5s)
+info: DualFloor.lean:85:0: 'MC.Dual.floor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [352/1508] Built DualPrivate (2.0s)
+info: DualPrivate.lean:72:0: 'MC.Dual.exclusiveMass' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: DualPrivate.lean:73:0: 'MC.Dual.batch' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [353/1508] Built DualSlice (2.3s)
+ℹ [354/1508] Built DualDistance (3.8s)
+info: DualDistance.lean:68:0: 'MC.Dual.distance' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualDistance.lean:69:0: 'MC.Dual.expansion' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [355/1508] Built DualProfile (2.1s)
+info: DualProfile.lean:60:0: 'MC.Dual.profiles' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [356/1508] Built PieceSignal (6.7s)
+info: PieceSignal.lean:66:0: 'MC.Pieces.exposedPiece' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PieceSignal.lean:67:0: 'MC.Pieces.recover' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [357/1508] Built DualRatio (4.9s)
+info: DualRatio.lean:82:0: 'MC.Dual.ratio' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualRatio.lean:83:0: 'MC.Dual.sharp' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [358/1508] Built PieceJoint (2.7s)
+info: PieceJoint.lean:77:0: 'MC.Pieces.jointRead' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [359/1508] Built PieceResponse (3.1s)
+info: PieceResponse.lean:70:0: 'MC.Pieces.response' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [360/1508] Built DualTight (5.6s)
+info: DualTight.lean:96:0: 'MC.Dual.tight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualTight.lean:97:0: 'MC.Dual.fourShape' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [361/1508] Built PieceParity (1.6s)
+info: PieceParity.lean:58:0: 'MC.Pieces.fullPartition' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [362/1508] Built PieceLeaves (1.4s)
+info: PieceLeaves.lean:60:0: 'MC.Pieces.leafCount' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceLeaves.lean:61:0: 'MC.Pieces.localBalance' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [363/1508] Built TagPoint (2.5s)
+ℹ [364/1508] Built PieceColors (1.4s)
+info: PieceColors.lean:83:0: 'MC.Pieces.onValue' depends on axioms: [propext, Quot.sound]
+✔ [365/1508] Built TagTotal (759ms)
+ℹ [366/1508] Built DualSupport (68s)
+info: DualSupport.lean:134:0: 'MC.Dual.unique' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualSupport.lean:135:0: 'MC.Dual.three' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [367/1508] Built TagPress (922ms)
+info: TagPress.lean:78:0: 'MC.Reverse.Label.pressure' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [368/1508] Built PieceRefine (1.9s)
+info: PieceRefine.lean:98:0: 'MC.Pieces.refineTest' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [369/1508] Built DualDegree (1.3s)
+info: DualDegree.lean:45:0: 'MC.Dual.degree' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [370/1508] Built TagTax (1.4s)
+info: TagTax.lean:95:0: 'MC.Reverse.Label.taxPressure' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [371/1508] Built PieceDirect (1.2s)
+info: PieceDirect.lean:78:0: 'MC.Pieces.identityZero' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceDirect.lean:79:0: 'MC.Pieces.direct' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [372/1508] Built PieceJoins (2.1s)
+info: PieceJoins.lean:82:0: 'MC.Pieces.splitOdd' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceJoins.lean:83:0: 'MC.Pieces.bothDirections' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PieceJoins.lean:84:0: 'MC.Pieces.unrestrictedJoin' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [373/1508] Built Tag76 (3.5s)
+info: Tag76.lean:69:0: 'MC.Reverse.Label.limits76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Tag76.lean:70:0: 'MC.Reverse.Label.balanced76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [374/1508] Built PieceMax (1.1s)
+info: PieceMax.lean:76:0: 'MC.Pieces.finest' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [375/1508] Built PieceSpare (874ms)
+info: PieceSpare.lean:87:0: 'MC.Pieces.localAccount' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [376/1508] Built PieceInterface (2.0s)
+info: PieceInterface.lean:80:0: 'MC.Pieces.forward' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceInterface.lean:81:0: 'MC.Pieces.interfaceOf' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PieceInterface.lean:82:0: 'MC.Pieces.priceCriterion' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [377/1508] Built TagSlots (4.4s)
+info: TagSlots.lean:158:0: 'MC.Reverse.Label.exactSlots' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TagSlots.lean:159:0: 'MC.Reverse.Label.tripleWitness' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [378/1508] Built PieceCanonical (2.6s)
+info: PieceCanonical.lean:138:0: 'MC.Pieces.indivisible' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PieceCanonical.lean:139:0: 'MC.Pieces.sameClass' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceCanonical.lean:140:0: 'MC.Pieces.sameOdd' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [379/1508] Built Global (4.8s)
+info: Global.lean:261:0: 'MC.Reverse.Label.pairedPressure' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Global.lean:262:0: 'MC.Reverse.Label.paired76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [380/1508] Built EndpointSupport (2.8s)
+info: EndpointSupport.lean:154:0: 'MC.Reverse.Label.covered76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [381/1508] Built HeavyRigidity (2.9s)
+info: HeavyRigidity.lean:76:0: 'MC.Reverse.Label.bothSaturated' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [382/1508] Built DualTable (20s)
+info: DualTable.lean:58:0: 'MC.Dual.census' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [383/1508] Built DualLink (25s)
+info: DualLink.lean:103:0: 'MC.Dual.forced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [384/1508] Built DualSites (1.2s)
+info: DualSites.lean:74:0: 'MC.Dual.perPosition' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [385/1508] Built DualIsolation (111s)
+info: DualIsolation.lean:72:0: 'MC.Dual.isolated' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [386/1508] Built DualTotal (1.5s)
+info: DualTotal.lean:60:0: 'MC.Dual.joint' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [387/1508] Built DualFrontier (4.0s)
+info: DualFrontier.lean:77:0: 'MC.Dual.constraints' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualFrontier.lean:78:0: 'MC.Dual.frontier76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualFrontier.lean:79:0: 'MC.Dual.criterion77' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: DualFrontier.lean:80:0: 'MC.Dual.criterion88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [388/1508] Built PieceFrontier (5.0s)
+info: PieceFrontier.lean:75:0: 'MC.Pieces.common' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceFrontier.lean:76:0: 'MC.Pieces.frontier76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PieceFrontier.lean:77:0: 'MC.Pieces.criterion77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PieceFrontier.lean:78:0: 'MC.Pieces.criterion88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [389/1508] Built ArmDemand (1.2s)
+info: ArmDemand.lean:100:0: 'MC.Demand.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [390/1508] Built ArmCapacity (1.3s)
+info: ArmCapacity.lean:86:0: 'MC.Demand.jointCapacity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [391/1508] Built ArmGeometry (1.2s)
+ℹ [392/1508] Built ArmSite (6.3s)
+info: ArmSite.lean:53:0: 'MC.Demand.geometry' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: ArmSite.lean:54:0: 'MC.Demand.matchedBudget' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [393/1508] Built ArmTest (22s)
+info: ArmTest.lean:42:0: 'MC.Demand.sound' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: ArmTest.lean:43:0: 'MC.Demand.seals' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [394/1508] Built ArmCross (51s)
+info: ArmCross.lean:90:0: 'MC.Demand.middle' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: ArmCross.lean:91:0: 'MC.Demand.outside' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [395/1508] Built ArmChain (1.3s)
+info: ArmChain.lean:88:0: 'MC.Demand.total' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [396/1508] Built ArmBudget (7.7s)
+info: ArmBudget.lean:62:0: 'MC.Demand.at76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [397/1508] Built ArmFourTest (39s)
+info: ArmFourTest.lean:40:0: 'MC.Demand.checkFour' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [398/1508] Built ArmFourLaw (40s)
+info: ArmFourLaw.lean:111:0: 'MC.Demand.armCap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [399/1508] Built ArmFour (15s)
+info: ArmFour.lean:47:0: 'MC.Demand.fourSites' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [400/1508] Built ArmLimit (2.5s)
+info: ArmLimit.lean:51:0: 'MC.Demand.lowTotal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: ArmLimit.lean:52:0: 'MC.Demand.limit76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [401/1508] Built ArmFrontier (3.0s)
+info: ArmFrontier.lean:80:0: 'MC.Demand.frontier76' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: ArmFrontier.lean:81:0: 'MC.Demand.criterion77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ArmFrontier.lean:82:0: 'MC.Demand.criterion88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [402/1508] Built ArmLabels (30s)
+info: ArmLabels.lean:64:0: 'MC.Demand.allowed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [403/1508] Built ArmSplit (1.1s)
+info: ArmSplit.lean:109:0: 'MC.Demand.distanceEight' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [404/1508] Built ArmOverlap (1.7s)
+info: ArmOverlap.lean:100:0: 'MC.Demand.combined' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: ArmOverlap.lean:101:0: 'MC.Demand.exactCost' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [405/1508] Built ArmFamily (1.8s)
+info: ArmFamily.lean:80:0: 'MC.Family.criterion88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [406/1508] Built UnionMass (1.2s)
+info: UnionMass.lean:70:0: 'MC.Footprint.unionBounds' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [407/1508] Built UnionAccount (1.2s)
+info: UnionAccount.lean:102:0: 'MC.Footprint.Code.price' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [408/1508] Built UnionChoice (1.1s)
+info: UnionChoice.lean:55:0: 'MC.Footprint.account' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [409/1508] Built UnionTight (1.1s)
+info: UnionTight.lean:74:0: 'MC.Footprint.Code.equality' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [410/1508] Built UnionSites (1.6s)
+info: UnionSites.lean:63:0: 'MC.Footprint.stripePrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: UnionSites.lean:64:0: 'MC.Footprint.stripeExact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [411/1508] Built UnionTotal (1.6s)
+info: UnionTotal.lean:77:0: 'MC.Footprint.demand' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: UnionTotal.lean:78:0: 'MC.Footprint.required' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [412/1508] Built UnionLocal (2.7s)
+ℹ [413/1508] Built PortFlow (1.2s)
+info: PortFlow.lean:100:0: 'MC.Ports.balanced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [414/1508] Built PortCost (1.1s)
+info: PortCost.lean:77:0: 'MC.Ports.single' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [415/1508] Built PortFirst (1.0s)
+info: PortFirst.lean:79:0: 'MC.Ports.branches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [416/1508] Built PortLedger (1.5s)
+info: PortLedger.lean:71:0: 'MC.Ports.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [417/1508] Built PortClosed (1.1s)
+info: PortClosed.lean:100:0: 'MC.Ports.closed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [418/1508] Built UnionBits (30s)
+info: UnionBits.lean:20:0: 'MC.Footprint.covered' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [419/1508] Built UnionTwin (1.8s)
+info: UnionTwin.lean:64:0: 'MC.Footprint.force' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [420/1508] Built PortSite (1.8s)
+info: PortSite.lean:78:0: 'MC.Ports.twins' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PortSite.lean:79:0: 'MC.Ports.outside' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [421/1508] Built PortRank (1.3s)
+info: PortRank.lean:97:0: 'MC.Ports.rankPair' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [422/1508] Built PortPair (1.2s)
+info: PortPair.lean:84:0: 'MC.Ports.four' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [423/1508] Built PortSum (1.7s)
+info: PortSum.lean:91:0: 'MC.Ports.global' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PortSum.lean:92:0: 'MC.Ports.cost88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [424/1508] Built PortLive (1.1s)
+info: PortLive.lean:67:0: 'MC.Ports.net' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [425/1508] Built PortExtra (1.1s)
+info: PortExtra.lean:83:0: 'MC.Ports.necessary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [426/1508] Built PortWide (1.3s)
+info: PortWide.lean:96:0: 'MC.Ports.wideRank' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [427/1508] Built PortCapacity (1.7s)
+info: PortCapacity.lean:88:0: 'MC.Ports.noLoss' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: PortCapacity.lean:89:0: 'MC.Ports.hub' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [428/1508] Built PortFrontier (3.6s)
+info: PortFrontier.lean:99:0: 'MC.Ports.sharingCriterion' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PortFrontier.lean:100:0: 'MC.Ports.criterion88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [429/1508] Built PortExample (4.1s)
+info: PortExample.lean:78:0: 'MC.Ports.Example.sharp' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [430/1508] Built PortControl (2.4s)
+info: PortControl.lean:38:0: 'MC.Ports.wideCandidate' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PortControl.lean:39:0: 'MC.Ports.witnessWidths' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [431/1508] Built CutReverse (803ms)
+info: CutReverse.lean:117:0: 'MC.Cut.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [432/1508] Built CutRates (19s)
+✔ [433/1508] Built CutScan (599ms)
+✔ [434/1508] Built RookBound (812ms)
+ℹ [435/1508] Built CutSound (3.1s)
+info: CutSound.lean:110:0: 'MC.Cut.sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [436/1508] Built CutCheck (11s)
+✔ [437/1508] Built CutSlice (3.6s)
+✔ [438/1508] Built CutBook (1.4s)
+ℹ [439/1508] Built CutColumn (1.9s)
+info: CutColumn.lean:82:0: 'MC.Cut.column' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [440/1508] Built CutTotal (1.6s)
+info: CutTotal.lean:55:0: 'MC.Cut.pure89' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [441/1508] Built CutErase (1.8s)
+info: CutErase.lean:72:0: 'MC.Cut.unchanged' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [442/1508] Built CutRerun (2.0s)
+✔ [443/1508] Built StripProject (4.3s)
+ℹ [444/1508] Built CutPenalty (1.3s)
+info: CutPenalty.lean:89:0: 'MC.Cut.pay89' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [445/1508] Built CutStage (1.5s)
+info: CutStage.lean:103:0: 'MC.Cut.mixed89' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [446/1508] Built StripDirect (1.3s)
+info: StripDirect.lean:98:0: 'MC.Cut.Strip.buildForward' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [447/1508] Built StripForward (760ms)
+✔ [448/1508] Built StripPrices (49s)
+ℹ [449/1508] Built StripColumn (1.5s)
+info: StripColumn.lean:68:0: 'MC.Cut.Strip.column' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [450/1508] Built StripSplit (1.6s)
+info: StripSplit.lean:99:0: 'MC.Cut.Strip.sum83' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [451/1508] Built StripBox (785ms)
+✔ [452/1508] Built JointError (2.6s)
+ℹ [453/1508] Built StripMeasure (1.4s)
+info: StripMeasure.lean:78:0: 'MC.Cut.Strip.mixed83' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [454/1508] Built CutScale (104s)
+ℹ [455/1508] Built CutSquare (1.6s)
+info: CutSquare.lean:78:0: 'MC.Cut.square' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: CutSquare.lean:79:0: 'MC.Cut.stronger' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [456/1508] Built CutCharge (1.1s)
+ℹ [457/1508] Built CutNinety (4.2s)
+info: CutNinety.lean:91:0: 'MC.Cut.pure90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: CutNinety.lean:92:0: 'MC.Cut.mixed90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [458/1508] Built CutWitness (3.0s)
+info: CutWitness.lean:137:0: 'MC.Cut.optimalSeparated' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: CutWitness.lean:138:0: 'MC.Cut.control' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [459/1508] Built CutLocal (3.5s)
+info: CutLocal.lean:85:0: 'MC.Cut.pairRule' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [460/1508] Built StripRoute (1.4s)
+✔ [461/1508] Built StripCount (1.1s)
+✔ [462/1508] Built StripTrace (845ms)
+ℹ [463/1508] Built CutFrontier (3.9s)
+info: CutFrontier.lean:98:0: 'MC.Cut.below88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [464/1508] Built StripBridge (1.7s)
+info: StripBridge.lean:66:0: 'MC.Cut.Strip.clean83' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [465/1508] Built StripMinimum (2.8s)
+info: StripMinimum.lean:65:0: 'MC.Cut.Strip.everyMinimum' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripMinimum.lean:66:0: 'MC.Cut.Strip.atMost82' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [466/1508] Built StripFrontier (7.8s)
+info: StripFrontier.lean:53:0: 'MC.Cut.Strip.traceBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripFrontier.lean:54:0: 'MC.Cut.Strip.everyMinimumTraced' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripFrontier.lean:55:0: 'MC.Cut.Strip.seven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: StripFrontier.lean:56:0: 'MC.Cut.Strip.witnessProfile' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [467/1508] Built StripBalance (5.8s)
+info: StripBalance.lean:50:0: 'MC.Cut.Strip.exactCost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripBalance.lean:51:0: 'MC.Cut.Strip.traceExact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripBalance.lean:52:0: 'MC.Cut.Strip.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripBalance.lean:53:0: 'MC.Cut.Strip.sharp' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [468/1508] Built StripAll (2.0s)
+info: StripAll.lean:99:0: 'MC.Cut.Strip.clean' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: StripAll.lean:100:0: 'MC.Cut.Strip.unrestricted' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripAll.lean:101:0: 'MC.Cut.Strip.criterion' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [469/1508] Built StripBonus (1.4s)
+info: StripBonus.lean:151:0: 'MC.Cut.Strip.relaxedOptimum' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [470/1508] Built StripBack (74s)
+✔ [471/1508] Built StripTransfer (3.8s)
+✔ [472/1508] Built StripPack (954ms)
+✔ [473/1508] Built StripSquare (547ms)
+ℹ [474/1508] Built StripOne (971ms)
+info: StripOne.lean:83:0: 'MC.Cut.Strip.Back.price87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [475/1508] Built StripJoint (1.6s)
+info: StripJoint.lean:112:0: 'MC.Cut.Strip.Back.joint' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [476/1508] Built StripAsym (1.4s)
+info: StripAsym.lean:276:0: 'MC.Cut.Strip.Back.singleOptimum' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [477/1508] Built StripResult (7.3s)
+info: StripResult.lean:58:0: 'MC.Cut.Strip.allCircuits' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripResult.lean:59:0: 'MC.Cut.Strip.challenge' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StripResult.lean:60:0: 'MC.Cut.Strip.control' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [478/1508] Built JointRows (725ms)
+✔ [479/1508] Built RankMatrix (496ms)
+✔ [480/1508] Built JointPrice (896ms)
+✔ [481/1508] Built RankBoard (1.2s)
+✔ [482/1508] Built RankTerms (1.5s)
+✔ [483/1508] Built RankHigh (1.6s)
+ℹ [484/1508] Built JointPivot (2.2s)
+info: JointPivot.lean:105:0: 'MC.Cut.Strip.Joint.eliminate' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [485/1508] Built JointBasis (928ms)
+info: JointBasis.lean:87:0: 'MC.Cut.Strip.Joint.basis' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [486/1508] Built RankOdd (4.9s)
+✔ [487/1508] Built JointSlots (2.2s)
+ℹ [488/1508] Built JointEleven (2.2s)
+info: JointEleven.lean:130:0: 'MC.Cut.Strip.Joint.counted' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [489/1508] Built JointRoute (2.0s)
+ℹ [490/1508] Built JointBudget (2.0s)
+info: JointBudget.lean:122:0: 'MC.Cut.Strip.Joint.jointCost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [491/1508] Built JointMark (1.1s)
+✔ [492/1508] Built JointImage (1.4s)
+✔ [493/1508] Built RankEven (16s)
+ℹ [494/1508] Built JointFourth (1.7s)
+info: JointFourth.lean:127:0: 'MC.Cut.Strip.Joint.eleven3' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [495/1508] Built JointSharing (1.1s)
+✔ [496/1508] Built RankFirst (19s)
+✔ [497/1508] Built JointSplit (2.3s)
+✔ [498/1508] Built RankSteps (25s)
+ℹ [499/1508] Built JointResult (7.4s)
+info: JointResult.lean:106:0: 'MC.Cut.Strip.Joint.clean85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointResult.lean:107:0: 'MC.Cut.Strip.Joint.allPrograms' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointResult.lean:108:0: 'MC.Cut.Strip.Joint.witnessCheck' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [500/1508] Built TwelveModel (697ms)
+✔ [501/1508] Built RightChain (821ms)
+✔ [502/1508] Built ZoneCore (973ms)
+✔ [503/1508] Built ZoneFirst (1.4s)
+✔ [504/1508] Built ZoneImage (1.9s)
+✔ [505/1508] Built TwelveOrder (2.4s)
+✔ [506/1508] Built TwelveRotate (889ms)
+✔ [507/1508] Built ZoneFourth (1.3s)
+✔ [508/1508] Built TwelveEncode (1.0s)
+✔ [509/1508] Built ZoneCombined (1.3s)
+ℹ [510/1508] Built ZoneBound (2.8s)
+info: ZoneBound.lean:54:0: 'MC.Cut.Strip.Zones.closed85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [511/1508] Built RightBasis (5.7s)
+✔ [512/1508] Built ZoneHull (1.6s)
+ℹ [513/1508] Built ZoneBuild (2.7s)
+info: ZoneBuild.lean:97:0: 'MC.Cut.Strip.Zones.reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ZoneBuild.lean:98:0: 'MC.Cut.Strip.Zones.reprice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [514/1508] Built RightPrice (5.4s)
+ℹ [515/1508] Built TwelveCase1 (24s)
+info: TwelveCase1.lean:11:0: 'MC.Cut.Strip.Twelve.impossible1' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [516/1508] Built TwelveCase2 (28s)
+info: TwelveCase2.lean:11:0: 'MC.Cut.Strip.Twelve.impossible2' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [517/1508] Built TwelveCase0 (28s)
+info: TwelveCase0.lean:11:0: 'MC.Cut.Strip.Twelve.impossible0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [518/1508] Built TwelveCase4 (21s)
+info: TwelveCase4.lean:11:0: 'MC.Cut.Strip.Twelve.impossible4' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [519/1508] Built TwelveCase5 (21s)
+info: TwelveCase5.lean:11:0: 'MC.Cut.Strip.Twelve.impossible5' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [520/1508] Built TwelveCase3 (24s)
+info: TwelveCase3.lean:11:0: 'MC.Cut.Strip.Twelve.impossible3' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [521/1508] Built TwelveCase7 (26s)
+info: TwelveCase7.lean:11:0: 'MC.Cut.Strip.Twelve.impossible7' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [522/1508] Built TwelveCase6 (21s)
+info: TwelveCase6.lean:11:0: 'MC.Cut.Strip.Twelve.impossible6' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [523/1508] Built TwelveResult (1.4s)
+info: TwelveResult.lean:50:0: 'MC.Cut.Strip.Twelve.twelve' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [524/1508] Built RightCount (4.3s)
+✔ [525/1508] Built RightSlice (800ms)
+✔ [526/1508] Built RightArea (693ms)
+✔ [527/1508] Built RightCost (1.0s)
+✔ [528/1508] Built ZoneTwelve (650ms)
+✔ [529/1508] Built JointTwelve (651ms)
+ℹ [530/1508] Built Joint86 (2.4s)
+info: Joint86.lean:84:0: 'MC.Cut.Strip.Joint.clean86' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Joint86.lean:85:0: 'MC.Cut.Strip.Joint.crossings' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [531/1508] Built Zone86 (2.7s)
+info: Zone86.lean:99:0: 'MC.Cut.Strip.Zones.closed86' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [532/1508] Built ZoneFeed (800ms)
+✔ [533/1508] Built ZoneSeven (764ms)
+✔ [534/1508] Built ZoneTwo (1.1s)
+✔ [535/1508] Built ZoneThird (1.2s)
+✔ [536/1508] Built ZoneToll (2.1s)
+✔ [537/1508] Built ZoneChain (794ms)
+ℹ [538/1508] Built Zone87 (3.7s)
+info: Zone87.lean:94:0: 'MC.Cut.Strip.Zones.closed87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [539/1508] Built ZoneLedger (15s)
+info: ZoneLedger.lean:92:0: 'MC.Cut.Strip.Zones.unrestrictedLedger' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ZoneLedger.lean:93:0: 'MC.Cut.Strip.Zones.witnessLedger' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [540/1508] Built RouteCore (1.2s)
+✔ [541/1508] Built RouteFirst (855ms)
+✔ [542/1508] Built RouteImage (1.4s)
+✔ [543/1508] Built RouteCombined (813ms)
+✔ [544/1508] Built RouteThird (1.3s)
+✔ [545/1508] Built RouteBasis (1.1s)
+✔ [546/1508] Built RouteToll (2.6s)
+✔ [547/1508] Built RouteChain (721ms)
+ℹ [548/1508] Built Route87 (4.4s)
+info: Route87.lean:101:0: 'MC.Cut.Strip.Routes.route87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [549/1508] Built RoutePlace (947ms)
+✔ [550/1508] Built RouteCount (1.0s)
+ℹ [551/1508] Built RouteResult (3.2s)
+info: RouteResult.lean:97:0: 'MC.Cut.Strip.Routes.allPrograms' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: RouteResult.lean:98:0: 'MC.Cut.Strip.Routes.clean87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: RouteResult.lean:99:0: 'MC.Cut.Strip.Routes.stays87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [552/1508] Built RouteGrowth (18s)
+info: RouteGrowth.lean:41:0: 'MC.Cut.Strip.Zones.increases' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: RouteGrowth.lean:42:0: 'MC.Cut.Strip.Zones.notNonincreasing' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [553/1508] Built RouteGoal (3.8s)
+info: RouteGoal.lean:53:0: 'MC.Cut.Strip.Routes.tight' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: RouteGoal.lean:54:0: 'MC.Cut.Strip.Routes.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: RouteGoal.lean:55:0: 'MC.Cut.Strip.Routes.criterion88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [554/1508] Built SupplyModel (673ms)
+✔ [555/1508] Built SupplyOrder (1.0s)
+✔ [556/1508] Built SupplyRead (2.8s)
+ℹ [557/1508] Built SupplyCheck (41s)
+info: SupplyCheck.lean:14:0: 'MC.Cut.Strip.Supply.impossible' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [558/1508] Built SupplyBound (3.4s)
+✔ [559/1508] Built SupplySource (5.8s)
+✔ [560/1508] Built SupplySixteen (2.0s)
+✔ [561/1508] Built SupplyRank (2.0s)
+ℹ [562/1508] Built SupplyOdd (1.9s)
+info: SupplyOdd.lean:119:0: 'MC.Cut.Strip.Supply.barrier' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [563/1508] Built SupplyFour (13s)
+✔ [564/1508] Built SupplyExtract (1.6s)
+✔ [565/1508] Built SupplyCost (1.3s)
+ℹ [566/1508] Built SupplyRoute (2.0s)
+info: SupplyRoute.lean:150:0: 'MC.Cut.Strip.Routes.sharpMiddle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [567/1508] Built SupplyUnits (1.7s)
+ℹ [568/1508] Built SupplyOne (1.0s)
+info: SupplyOne.lean:78:0: 'MC.Cut.Strip.Supply.oneSide' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [569/1508] Built SupplyErase (2.6s)
+✔ [570/1508] Built SupplyFeed (643ms)
+ℹ [571/1508] Built SupplyGlobal (4.2s)
+info: SupplyGlobal.lean:118:0: 'MC.Cut.Strip.Routes.funded88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyGlobal.lean:119:0: 'MC.Cut.Strip.Routes.tightFailure' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [572/1508] Built SupplyWitness (8.4s)
+info: SupplyWitness.lean:37:0: 'MC.Cut.Strip.Supply.exact16' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyWitness.lean:112:0: 'MC.Cut.Strip.Routes.exact88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [573/1508] Built SupplyCases (3.9s)
+info: SupplyCases.lean:109:0: 'MC.Cut.Strip.Routes.classify87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [574/1508] Built SupplyResult (4.6s)
+info: SupplyResult.lean:122:0: 'MC.Cut.Strip.Routes.both' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult.lean:123:0: 'MC.Cut.Strip.Routes.frontier88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult.lean:124:0: 'MC.Cut.Strip.Routes.remaining' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [575/1508] Built SupplyThirteen (1.6s)
+info: SupplyThirteen.lean:89:0: 'MC.Cut.Strip.Supply.thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [576/1508] Built SupplyClean (4.6s)
+info: SupplyClean.lean:108:0: 'MC.Cut.Strip.Supply.pure13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [577/1508] Built SupplyEight (5.3s)
+ℹ [578/1508] Built SupplyWide (32s)
+info: SupplyWide.lean:14:0: 'MC.Cut.Strip.Supply.noEleven' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [579/1508] Built SupplyLimit (1.4s)
+info: SupplyLimit.lean:57:0: 'MC.Cut.Strip.Supply.noFour' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [580/1508] Built SupplyMerge (2.6s)
+ℹ [581/1508] Built SupplyFive (1.6s)
+info: SupplyFive.lean:92:0: 'MC.Cut.Strip.Supply.exclude' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [582/1508] Built SupplyTight (2.8s)
+info: SupplyTight.lean:111:0: 'MC.Cut.Strip.Routes.wideHigh' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyTight.lean:112:0: 'MC.Cut.Strip.Routes.oneOrTwo' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [583/1508] Built SupplyFloor (2.0s)
+info: SupplyFloor.lean:102:0: 'MC.Cut.Strip.Routes.floor87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyFloor.lean:103:0: 'MC.Cut.Strip.Routes.narrow88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [584/1508] Built SupplyTrack (971ms)
+ℹ [585/1508] Built SupplyUsed (1.8s)
+info: SupplyUsed.lean:110:0: 'MC.Cut.Strip.Supply.reduce13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [586/1508] Built SupplyTen (27s)
+info: SupplyTen.lean:19:0: 'MC.Cut.Strip.Supply.noTen' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [587/1508] Built SupplyTwist (5.8s)
+ℹ [588/1508] Built SupplyBypass (3.5s)
+info: SupplyBypass.lean:75:0: 'MC.Cut.Strip.Supply.foreignSignal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [589/1508] Built SupplyAll (2.2s)
+info: SupplyAll.lean:82:0: 'MC.Cut.Strip.Supply.allFour' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [590/1508] Built SupplyPrice (1.7s)
+ℹ [591/1508] Built Supply88 (4.1s)
+info: Supply88.lean:36:0: 'MC.Cut.Strip.Supply.forcePay' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Supply88.lean:90:0: 'MC.Cut.Strip.Routes.route88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Supply88.lean:91:0: 'MC.Cut.Strip.Routes.exactRoute88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [592/1508] Built SupplyResult88 (9.7s)
+info: SupplyResult88.lean:89:0: 'MC.Cut.Strip.Routes.direct88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult88.lean:90:0: 'MC.Cut.Strip.Routes.sharp88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult88.lean:91:0: 'MC.Cut.Strip.Routes.noLoss88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult88.lean:92:0: 'MC.Cut.Strip.Routes.path88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult88.lean:93:0: 'MC.Cut.Strip.Routes.closed88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult88.lean:94:0: 'MC.Cut.Strip.Routes.rebuilt88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult88.lean:95:0: 'MC.Cut.Strip.Routes.obstruction88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyResult88.lean:96:0: 'MC.Cut.Strip.Routes.gap88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [593/1508] Built SupplyClosure (3.9s)
+info: SupplyClosure.lean:128:0: 'MC.Cut.Strip.Closure.alternative' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyClosure.lean:129:0: 'MC.Cut.Strip.Closure.maskBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyClosure.lean:130:0: 'MC.Cut.Strip.Closure.everyRepair' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyClosure.lean:131:0: 'MC.Cut.Strip.Closure.signalCriterion' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [594/1508] Built SupplyObstruction (4.3s)
+info: SupplyObstruction.lean:123:0: 'MC.Cut.Strip.Closure.unavoidable' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SupplyObstruction.lean:124:0: 'MC.Cut.Strip.Closure.rewired' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: SupplyObstruction.lean:125:0: 'MC.Cut.Strip.Closure.exact120' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [595/1508] Built BundleCore (1.9s)
+✔ [596/1508] Built BundleLeft (1.3s)
+✔ [597/1508] Built BundleThird (1.5s)
+✔ [598/1508] Built BundleChain (2.6s)
+✔ [599/1508] Built BundlePaid (2.5s)
+ℹ [600/1508] Built Bundle88 (2.8s)
+info: Bundle88.lean:86:0: 'MC.Cut.Strip.Bundle.cost88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [601/1508] Built LensCore (1.1s)
+ℹ [602/1508] Built LensLedger (1.9s)
+info: LensLedger.lean:127:0: 'MC.Cut.Strip.Lens.projected88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [603/1508] Built LensParent (1.4s)
+ℹ [604/1508] Built LensEdge (3.0s)
+info: LensEdge.lean:137:0: 'MC.Cut.Strip.Lens.strict' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensEdge.lean:138:0: 'MC.Cut.Strip.Lens.isolated88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [605/1508] Built LensForeign (1.2s)
+✔ [606/1508] Built LensOrigin (962ms)
+✔ [607/1508] Built LensShift (1.3s)
+✔ [608/1508] Built LensRescue (938ms)
+ℹ [609/1508] Built LensNinety (4.0s)
+info: LensNinety.lean:90:0: 'MC.Cut.Strip.Lens.ninety' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensNinety.lean:91:0: 'MC.Cut.Strip.Lens.packageBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensNinety.lean:92:0: 'MC.Cut.Strip.Lens.twoMore88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [610/1508] Built LensBlocks (782ms)
+✔ [611/1508] Built LensCheck (750ms)
+ℹ [612/1508] Built LensLocal (2.7s)
+info: LensLocal.lean:106:0: 'MC.Cut.Strip.Lens.spread' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensLocal.lean:107:0: 'MC.Cut.Strip.Lens.discounted88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [613/1508] Built LensFocus (1.8s)
+info: LensFocus.lean:109:0: 'MC.Cut.Strip.Lens.concentrated' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [614/1508] Built LensPressure (2.9s)
+info: LensPressure.lean:136:0: 'MC.Cut.Strip.Lens.overloaded' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensPressure.lean:137:0: 'MC.Cut.Strip.Lens.allBlocks88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [615/1508] Built LensExamples (10s)
+info: LensExamples.lean:81:0: 'MC.Cut.Strip.Lens.sharp90' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensExamples.lean:82:0: 'MC.Cut.Strip.Lens.optimalPlan' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensExamples.lean:83:0: 'MC.Cut.Strip.Lens.sharpProjection' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensExamples.lean:84:0: 'MC.Cut.Strip.Lens.growthResult' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [616/1508] Built LensResult (6.6s)
+info: LensResult.lean:68:0: 'MC.Cut.Strip.Lens.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensResult.lean:69:0: 'MC.Cut.Strip.Lens.goal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensResult.lean:70:0: 'MC.Cut.Strip.Lens.four' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LensResult.lean:71:0: 'MC.Cut.Strip.Lens.twoPerBlock' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [617/1508] Built FlowPaint (3.6s)
+info: FlowPaint.lean:160:0: 'MC.Cut.Strip.Flow.chargedCost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FlowPaint.lean:161:0: 'MC.Cut.Strip.Flow.price' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [618/1508] Built FlowRegion (864ms)
+✔ [619/1508] Built FlowChain (854ms)
+✔ [620/1508] Built FlowStep (700ms)
+✔ [621/1508] Built FlowMove (828ms)
+ℹ [622/1508] Built FlowThree (1.6s)
+info: FlowThree.lean:52:0: 'MC.Cut.Strip.Flow.three' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [623/1508] Built FlowPorts (984ms)
+✔ [624/1508] Built FlowMask (617ms)
+ℹ [625/1508] Built FlowRank (1.9s)
+info: FlowRank.lean:93:0: 'MC.Cut.Strip.Flow.narrow90' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [626/1508] Built FlowJoin (2.2s)
+info: FlowJoin.lean:147:0: 'MC.Cut.Strip.Flow.additive' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FlowJoin.lean:148:0: 'MC.Cut.Strip.Flow.third' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [627/1508] Built FlowShift (848ms)
+✔ [628/1508] Built FlowCheck (821ms)
+ℹ [629/1508] Built FlowBound (3.8s)
+info: FlowBound.lean:87:0: 'MC.Cut.Strip.Flow.extra' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FlowBound.lean:88:0: 'MC.Cut.Strip.Flow.bottleneck' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FlowBound.lean:89:0: 'MC.Cut.Strip.Flow.threePerBlock' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [630/1508] Built FlowPool (1.0s)
+ℹ [631/1508] Built FlowPromote (1.9s)
+info: FlowPromote.lean:98:0: 'MC.Cut.Strip.Flow.bonus' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [632/1508] Built FlowAcross (2.3s)
+info: FlowAcross.lean:103:0: 'MC.Cut.Strip.Flow.different' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [633/1508] Built FlowRigid (1.2s)
+ℹ [634/1508] Built FlowShape (2.8s)
+info: FlowShape.lean:101:0: 'MC.Cut.Strip.Flow.Exact.two' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [635/1508] Built FlowForest (3.2s)
+info: FlowForest.lean:131:0: 'MC.Cut.Strip.Flow.forest' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [636/1508] Built FlowExamples (23s)
+info: FlowExamples.lean:85:0: 'MC.Cut.Strip.Flow.seven' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [637/1508] Built FlowResult (5.4s)
+info: FlowResult.lean:98:0: 'MC.Cut.Strip.Flow.netThree' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FlowResult.lean:99:0: 'MC.Cut.Strip.Flow.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FlowResult.lean:100:0: 'MC.Cut.Strip.Flow.goal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [638/1508] Built FlowSharp (1.5s)
+info: FlowSharp.lean:21:0: 'MC.Cut.Strip.Flow.sharpThree' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [639/1508] Built TrailCore (643ms)
+✔ [640/1508] Built TrailEdge (707ms)
+✔ [641/1508] Built TrailCount (626ms)
+✔ [642/1508] Built TrailPlan (801ms)
+✔ [643/1508] Built TrailBorrow (1.1s)
+✔ [644/1508] Built TrailAccess (742ms)
+✔ [645/1508] Built TrailReplay (885ms)
+✔ [646/1508] Built TrailPrice (866ms)
+✔ [647/1508] Built TrailFork (629ms)
+ℹ [648/1508] Built TrailSharp (1.7s)
+info: TrailSharp.lean:34:0: 'MC.Cut.Strip.Trail.sharpFork' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [649/1508] Built TrailPath (1.8s)
+info: TrailPath.lean:82:0: 'MC.Cut.Strip.Trail.lines' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [650/1508] Built TrailLedger (2.4s)
+✔ [651/1508] Built TrailLocal (749ms)
+ℹ [652/1508] Built TrailPressure (3.0s)
+info: TrailPressure.lean:83:0: 'MC.Cut.Strip.Trail.pressure' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TrailPressure.lean:84:0: 'MC.Cut.Strip.Trail.deficit' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [653/1508] Built TrailNext (1.3s)
+✔ [654/1508] Built TrailTickets (896ms)
+✔ [655/1508] Built TrailMatch (702ms)
+ℹ [656/1508] Built TrailConservation (1.2s)
+info: TrailConservation.lean:67:0: 'MC.Cut.Strip.Trail.conservation' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [657/1508] Built TrailCancel (823ms)
+✔ [658/1508] Built TrailExit (819ms)
+✔ [659/1508] Built TrailShape (1.0s)
+✔ [660/1508] Built TrailSpine (734ms)
+✔ [661/1508] Built TrailPrune (947ms)
+✔ [662/1508] Built TrailNeed (999ms)
+✔ [663/1508] Built TrailFree (884ms)
+✔ [664/1508] Built TrailObserve (1.4s)
+✔ [665/1508] Built TrailSaturate (974ms)
+ℹ [666/1508] Built TrailRequired (2.4s)
+info: TrailRequired.lean:100:0: 'MC.Cut.Strip.Trail.observer' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [667/1508] Built TrailOwners (1.8s)
+info: TrailOwners.lean:80:0: 'MC.Cut.Strip.Trail.owners' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [668/1508] Built TrailResult (5.5s)
+info: TrailResult.lean:83:0: 'MC.Cut.Strip.Trail.paths' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TrailResult.lean:84:0: 'MC.Cut.Strip.Trail.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TrailResult.lean:85:0: 'MC.Cut.Strip.Trail.goal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [669/1508] Built TrailRows (4.4s)
+ℹ [670/1508] Built TrailMasks (2.2s)
+info: TrailMasks.lean:79:0: 'MC.Cut.Strip.Trail.realUses' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [671/1508] Built TrailBoundary (5.4s)
+info: TrailBoundary.lean:56:0: 'MC.Cut.Strip.Trail.constrain' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TrailBoundary.lean:57:0: 'MC.Cut.Strip.Trail.reduction' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TrailBoundary.lean:58:0: 'MC.Cut.Strip.Trail.optimalIff' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [672/1508] Built EchoCore (1.1s)
+✔ [673/1508] Built EchoProgram (879ms)
+✔ [674/1508] Built EchoPlan (786ms)
+✔ [675/1508] Built EchoBill (906ms)
+✔ [676/1508] Built EchoVisible (718ms)
+✔ [677/1508] Built EchoBand (735ms)
+✔ [678/1508] Built EchoLinear (776ms)
+✔ [679/1508] Built EchoCode (739ms)
+✔ [680/1508] Built EchoFour (1.0s)
+✔ [681/1508] Built EchoPulse (844ms)
+✔ [682/1508] Built EchoSolo (593ms)
+✔ [683/1508] Built EchoSaturated (656ms)
+✔ [684/1508] Built EchoPhysical (682ms)
+✔ [685/1508] Built EchoCut (775ms)
+✔ [686/1508] Built EchoFanout (800ms)
+✔ [687/1508] Built EchoLive (582ms)
+✔ [688/1508] Built EchoPair (673ms)
+✔ [689/1508] Built EchoExtend (516ms)
+✔ [690/1508] Built EchoWindows (844ms)
+✔ [691/1508] Built EchoCapacity (657ms)
+✔ [692/1508] Built EchoEdge (706ms)
+ℹ [693/1508] Built EchoResult (5.6s)
+info: EchoResult.lean:85:0: 'MC.Cut.Strip.Echo.starLaw' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: EchoResult.lean:86:0: 'MC.Cut.Strip.Echo.physicalEdit' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: EchoResult.lean:87:0: 'MC.Cut.Strip.Echo.independent' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: EchoResult.lean:88:0: 'MC.Cut.Strip.Echo.reduction' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: EchoResult.lean:89:0: 'MC.Cut.Strip.Echo.optimalIff' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [694/1508] Built PortalsCore (733ms)
+✔ [695/1508] Built PortalsPick (709ms)
+✔ [696/1508] Built PortalsMap (893ms)
+✔ [697/1508] Built PortalsBeyond (704ms)
+✔ [698/1508] Built PortalsPrice (767ms)
+✔ [699/1508] Built PortalsParity (720ms)
+✔ [700/1508] Built PortalsSources (908ms)
+✔ [701/1508] Built PortalsBit (566ms)
+✔ [702/1508] Built PortalsFork (674ms)
+✔ [703/1508] Built PortalsSuffix (824ms)
+✔ [704/1508] Built PortalsUniform (919ms)
+✔ [705/1508] Built PortalsPair (1.0s)
+✔ [706/1508] Built PortalsStage (1.1s)
+✔ [707/1508] Built PortalsVisible (2.4s)
+✔ [708/1508] Built PortalsSpace (1.1s)
+✔ [709/1508] Built PortalsFour (1.5s)
+✔ [710/1508] Built PortalsFault (1.6s)
+✔ [711/1508] Built PortalsClass (1.3s)
+✔ [712/1508] Built PortalsSplit (1.1s)
+✔ [713/1508] Built PortalsDual (1.0s)
+✔ [714/1508] Built PortalsReach (696ms)
+✔ [715/1508] Built PortalsTrace (600ms)
+✔ [716/1508] Built PortalsCoverage (868ms)
+✔ [717/1508] Built PortalsBank (728ms)
+✔ [718/1508] Built PortalsRun (754ms)
+✔ [719/1508] Built PortalsRepair (875ms)
+✔ [720/1508] Built PortalsLoan (1.2s)
+✔ [721/1508] Built PortalsPlan (866ms)
+✔ [722/1508] Built PortalsPhysical (834ms)
+✔ [723/1508] Built PortalsLimit (1.8s)
+✔ [724/1508] Built PortalsFloor (874ms)
+ℹ [725/1508] Built PortalsResult (7.2s)
+info: PortalsResult.lean:97:0: 'MC.Cut.Strip.Portals.floor78' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PortalsResult.lean:98:0: 'MC.Cut.Strip.Portals.Profile.physical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PortalsResult.lean:99:0: 'MC.Cut.Strip.Portals.escape' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PortalsResult.lean:100:0: 'MC.Cut.Strip.Portals.reduction' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PortalsResult.lean:101:0: 'MC.Cut.Strip.Portals.optimalIff' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [726/1508] Built PortalsSharp (4.4s)
+info: PortalsSharp.lean:63:0: 'MC.Cut.Strip.Portals.sharpPair' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [727/1508] Built PortalsBalance (1.0s)
+✔ [728/1508] Built PortalsBoundary (2.8s)
+✔ [729/1508] Built HarborBuild (937ms)
+✔ [730/1508] Built HarborLocal (1.2s)
+✔ [731/1508] Built HarborErase (878ms)
+✔ [732/1508] Built HarborAllocation (1.6s)
+✔ [733/1508] Built HarborPatch (760ms)
+✔ [734/1508] Built HarborLeaks (886ms)
+✔ [735/1508] Built HarborOrigin (743ms)
+✔ [736/1508] Built RankSites (1.1s)
+✔ [737/1508] Built HarborTwo (1.2s)
+✔ [738/1508] Built RankDebit (999ms)
+✔ [739/1508] Built HarborRegions (1.0s)
+✔ [740/1508] Built RankTotal (1.0s)
+✔ [741/1508] Built HarborAnchors (1.2s)
+✔ [742/1508] Built HarborPair (1.4s)
+✔ [743/1508] Built HarborFront (1.2s)
+✔ [744/1508] Built RippleCore (781ms)
+✔ [745/1508] Built RipplePast (740ms)
+✔ [746/1508] Built RippleSlide (683ms)
+✔ [747/1508] Built RippleFork (1.4s)
+✔ [748/1508] Built RippleTransfer (1.5s)
+✔ [749/1508] Built RipplePrice (907ms)
+✔ [750/1508] Built RippleMixed (910ms)
+✔ [751/1508] Built RippleLoan (1.1s)
+✔ [752/1508] Built RippleEnvelope (1.3s)
+✔ [753/1508] Built RippleRepair (808ms)
+✔ [754/1508] Built RippleZero (1.1s)
+✔ [755/1508] Built RippleLine (835ms)
+✔ [756/1508] Built RippleExtra (1.0s)
+✔ [757/1508] Built RipplePrices (758ms)
+✔ [758/1508] Built RippleDamage (969ms)
+✔ [759/1508] Built RippleTriple (1.3s)
+✔ [760/1508] Built RippleTriangle (3.5s)
+✔ [761/1508] Built RippleSharp (5.7s)
+✔ [762/1508] Built RippleDirect (997ms)
+✔ [763/1508] Built RippleReserve (901ms)
+✔ [764/1508] Built RippleReentry (986ms)
+✔ [765/1508] Built RippleCopies (1.5s)
+✔ [766/1508] Built RippleDoublePrice (763ms)
+✔ [767/1508] Built RippleAllPairs (2.3s)
+✔ [768/1508] Built RippleStripe (1.1s)
+✔ [769/1508] Built RippleBank (3.2s)
+✔ [770/1508] Built RippleEquality (1.8s)
+✔ [771/1508] Built RippleFour (1.1s)
+✔ [772/1508] Built RippleResult (887ms)
+✔ [773/1508] Built ReplayCheck (732ms)
+✔ [774/1508] Built ReplayStage (932ms)
+✔ [775/1508] Built ReplayEnds (852ms)
+✔ [776/1508] Built ReplayCut (1.0s)
+✔ [777/1508] Built ReplayTips (883ms)
+✔ [778/1508] Built ReplayFour (3.2s)
+✔ [779/1508] Built ReplayBound (763ms)
+✔ [780/1508] Built ReplayJoint (852ms)
+✔ [781/1508] Built ReplayWindows (837ms)
+✔ [782/1508] Built ReplayPrices (736ms)
+✔ [783/1508] Built ReplayPair (700ms)
+✔ [784/1508] Built ReplayShift (856ms)
+✔ [785/1508] Built ReplayGeneral (800ms)
+✔ [786/1508] Built ReplayDemand (570ms)
+✔ [787/1508] Built ReplayOffset (844ms)
+✔ [788/1508] Built ReplayInternal (1.2s)
+✔ [789/1508] Built ReplayParity (1.5s)
+✔ [790/1508] Built ReplayResult (795ms)
+✔ [791/1508] Built FoldTable (2.2s)
+✔ [792/1508] Built FoldSupply (1.2s)
+✔ [793/1508] Built FoldLine (2.2s)
+✔ [794/1508] Built FoldStep (888ms)
+✔ [795/1508] Built FoldPrice (2.2s)
+✔ [796/1508] Built FoldSavings (1.9s)
+✔ [797/1508] Built FoldMixed (1.3s)
+✔ [798/1508] Built FoldGlobal (3.4s)
+✔ [799/1508] Built FoldNetwork (1.1s)
+✔ [800/1508] Built FoldSplit (1.8s)
+✔ [801/1508] Built FoldPaths (1.0s)
+✔ [802/1508] Built FoldBands (1.1s)
+✔ [803/1508] Built FoldCount (1.6s)
+✔ [804/1508] Built FoldBuild (1.4s)
+✔ [805/1508] Built FoldZone (2.5s)
+✔ [806/1508] Built FoldTriangle (1.6s)
+✔ [807/1508] Built FoldZonePrice (1.7s)
+✔ [808/1508] Built FoldZoneList (1.3s)
+✔ [809/1508] Built FoldCases (2.3s)
+✔ [810/1508] Built FoldFloor (1.1s)
+✔ [811/1508] Built FoldDouble (1.5s)
+✔ [812/1508] Built FoldLinear (1.3s)
+✔ [813/1508] Built FoldBook (2.1s)
+✔ [814/1508] Built FoldUndo (1.3s)
+✔ [815/1508] Built FoldPlane (884ms)
+✔ [816/1508] Built FoldArms (1.3s)
+✔ [817/1508] Built FoldSeven (784ms)
+✔ [818/1508] Built FoldRepeat (1.2s)
+✔ [819/1508] Built FoldNoThree (1.3s)
+✔ [820/1508] Built FoldLift (1.1s)
+✔ [821/1508] Built FoldDuplicate (937ms)
+✔ [822/1508] Built FoldNoPairs (1.1s)
+✔ [823/1508] Built FoldSquash (4.1s)
+✔ [824/1508] Built FoldEnd (1.2s)
+✔ [825/1508] Built FoldResult (1.3s)
+✔ [826/1508] Built RelayDistrict (1.2s)
+✔ [827/1508] Built RelayLive (1.3s)
+✔ [828/1508] Built RelayStep (1.5s)
+✔ [829/1508] Built RelayRun (1.1s)
+✔ [830/1508] Built RelayBorder (584ms)
+✔ [831/1508] Built RelayGeometry (1.9s)
+✔ [832/1508] Built RelayDirect (815ms)
+✔ [833/1508] Built RelayHybrid (1.7s)
+✔ [834/1508] Built RelayBuy (1.0s)
+✔ [835/1508] Built RelayFloor (687ms)
+✔ [836/1508] Built RelayReserve (1.7s)
+✔ [837/1508] Built RelayStrip (809ms)
+✔ [838/1508] Built RelayLow (857ms)
+✔ [839/1508] Built RelayLedger (1.7s)
+✔ [840/1508] Built RelayAlone (1.5s)
+✔ [841/1508] Built RelayMargin (3.0s)
+✔ [842/1508] Built RelayOutside (1.1s)
+✔ [843/1508] Built RelayAll (3.4s)
+✔ [844/1508] Built RelayRate (692ms)
+✔ [845/1508] Built RelayBroad (862ms)
+✔ [846/1508] Built RelayBranches (3.0s)
+✔ [847/1508] Built Relay93 (927ms)
+✔ [848/1508] Built RelayLocal (1.4s)
+✔ [849/1508] Built RelayShape (940ms)
+✔ [850/1508] Built RelayMenu (1.5s)
+✔ [851/1508] Built RelayCredit (2.1s)
+✔ [852/1508] Built RelayFive (1.5s)
+✔ [853/1508] Built RelayStrict (689ms)
+✔ [854/1508] Built RelayBoth (847ms)
+✔ [855/1508] Built RelayTwin (1.2s)
+✔ [856/1508] Built RelayPlane (1.4s)
+✔ [857/1508] Built RelaySame (7.3s)
+✔ [858/1508] Built RelayCommon (1.7s)
+✔ [859/1508] Built RelayEdge (812ms)
+✔ [860/1508] Built RelayResult (624ms)
+✔ [861/1508] Built ArchCost (1.2s)
+✔ [862/1508] Built ArchPressure (2.6s)
+✔ [863/1508] Built ArchPrices (1.0s)
+✔ [864/1508] Built ArchMenu (659ms)
+✔ [865/1508] Built ArchCredit (2.1s)
+✔ [866/1508] Built ArchStages (1.3s)
+✔ [867/1508] Built ArchPlane (1.2s)
+✔ [868/1508] Built ArchArms (927ms)
+✔ [869/1508] Built ArchRank (597ms)
+✔ [870/1508] Built ArchForeign (617ms)
+✔ [871/1508] Built ArchPivots (11s)
+✔ [872/1508] Built ArchSame (1.7s)
+✔ [873/1508] Built ArchUniform (969ms)
+✔ [874/1508] Built ArchProjection (579ms)
+✔ [875/1508] Built ArchMixed (1.0s)
+✔ [876/1508] Built ArchHybrid (1.2s)
+✔ [877/1508] Built ArchFloor (807ms)
+✔ [878/1508] Built ArchExtra (1.2s)
+✔ [879/1508] Built ArchLimits (947ms)
+✔ [880/1508] Built ArchDamage (991ms)
+✔ [881/1508] Built ArchSeen (905ms)
+✔ [882/1508] Built ArchSingle (908ms)
+✔ [883/1508] Built ArchSole (1.2s)
+✔ [884/1508] Built ArchIsolate (1.2s)
+✔ [885/1508] Built ArchShield (967ms)
+✔ [886/1508] Built ArchProtect (1.8s)
+✔ [887/1508] Built ArchLine (891ms)
+✔ [888/1508] Built ArchRanks (669ms)
+✔ [889/1508] Built ArchEdge (853ms)
+✔ [890/1508] Built ArchResult (983ms)
+✔ [891/1508] Built SpanGeometry (815ms)
+✔ [892/1508] Built SpanDamage (1.1s)
+✔ [893/1508] Built SpanReplay (961ms)
+✔ [894/1508] Built SpanCatalog (3.4s)
+✔ [895/1508] Built SpanCenter (1.0s)
+✔ [896/1508] Built SpanAmount (1.2s)
+✔ [897/1508] Built SpanCost (985ms)
+✔ [898/1508] Built SpanPool (1.0s)
+✔ [899/1508] Built SpanForce (2.2s)
+✔ [900/1508] Built SpanPorts (966ms)
+✔ [901/1508] Built SpanJoin (1.1s)
+✔ [902/1508] Built SpanZones (1.1s)
+✔ [903/1508] Built SpanTriangle (1.2s)
+✔ [904/1508] Built SpanScarce (3.1s)
+✔ [905/1508] Built SpanEdge (1.5s)
+✔ [906/1508] Built SpanFloor (1.1s)
+✔ [907/1508] Built RankEntry (1.2s)
+✔ [908/1508] Built SpanCross (1.5s)
+✔ [909/1508] Built PairEdit (1.5s)
+✔ [910/1508] Built SpanTwin (1.1s)
+✔ [911/1508] Built PairTiles (1.9s)
+✔ [912/1508] Built PairInputs (1.9s)
+✔ [913/1508] Built PairSpace (1.9s)
+✔ [914/1508] Built PairLift (1.7s)
+✔ [915/1508] Built PairRate (2.0s)
+✔ [916/1508] Built PairAlloc (3.2s)
+✔ [917/1508] Built PairSaved (1.8s)
+✔ [918/1508] Built PairDelta (1.8s)
+✔ [919/1508] Built PairCost (1.6s)
+✔ [920/1508] Built PairTax (1.3s)
+✔ [921/1508] Built PairResult (1.3s)
+✔ [922/1508] Built JointRate (29s)
+✔ [923/1508] Built JointFees (1.2s)
+✔ [924/1508] Built JointCost (1.4s)
+✔ [925/1508] Built JointResult78 (1.0s)
+✔ [926/1508] Built RankFrontier (1.2s)
+✔ [927/1508] Built RankThree (3.5s)
+✔ [928/1508] Built RankBoundary (722ms)
+✔ [929/1508] Built SpanMenu (58s)
+✔ [930/1508] Built SpanMaps (1.5s)
+✔ [931/1508] Built SpanDispatch (1.5s)
+✔ [932/1508] Built SpanCases (2.0s)
+✔ [933/1508] Built SpanToll (3.1s)
+✔ [934/1508] Built SpanHeavy (984ms)
+✔ [935/1508] Built SpanClose (1.0s)
+✔ [936/1508] Built SpanRank (1.4s)
+✔ [937/1508] Built SpanPhysical (1.7s)
+✔ [938/1508] Built SpanResult (1.3s)
+✔ [939/1508] Built TriRepair (2.2s)
+ℹ [940/1508] Built Combine (3.4s)
+info: Combine.lean:27:0: 'MC.Cut.Strip.RankEdit.Pair.frontier' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [941/1508] Built TriLinear (1.4s)
+✔ [942/1508] Built BeyondThin (3.5s)
+✔ [943/1508] Built TriSavings (1.5s)
+✔ [944/1508] Built TriPlane (9.3s)
+✔ [945/1508] Built TriShape (1.5s)
+✔ [946/1508] Built TriSeven (3.7s)
+✔ [947/1508] Built TriHybrid (1.3s)
+✔ [948/1508] Built TriCube (14s)
+✔ [949/1508] Built TriResult (875ms)
+✔ [950/1508] Built TriGeometry (2.4s)
+✔ [951/1508] Built TriTraffic (1.6s)
+✔ [952/1508] Built TriSupply (9.8s)
+✔ [953/1508] Built TriDemand (1.7s)
+✔ [954/1508] Built TriPressure (1.6s)
+✔ [955/1508] Built TriFinal (951ms)
+✔ [956/1508] Built TriConnect (882ms)
+✔ [957/1508] Built DropRun (1.4s)
+✔ [958/1508] Built DropMixed (2.0s)
+✔ [959/1508] Built DropRepair (2.1s)
+✔ [960/1508] Built SevenCore (3.1s)
+✔ [961/1508] Built DropStep (1.9s)
+ℹ [962/1508] Built Complete93 (3.4s)
+info: Complete93.lean:19:0: 'MC.Cut.Strip.Fold.Triad.unrestricted93' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [963/1508] Built DropRepair7 (3.1s)
+✔ [964/1508] Built DropRules (1.9s)
+✔ [965/1508] Built SevenViews (2.5s)
+✔ [966/1508] Built DropExtra (1.4s)
+✔ [967/1508] Built DropMixed7 (1.1s)
+✔ [968/1508] Built SevenPair (1.3s)
+✔ [969/1508] Built DropDeliver (989ms)
+✔ [970/1508] Built SevenCut (1.5s)
+✔ [971/1508] Built DropOrdinary (1.1s)
+✔ [972/1508] Built DropPrev (887ms)
+✔ [973/1508] Built SevenDemand (1.2s)
+✔ [974/1508] Built SevenResult (701ms)
+✔ [975/1508] Built SevenOdd (1.2s)
+✔ [976/1508] Built SevenExtra (1.4s)
+✔ [977/1508] Built DropFive (40s)
+✔ [978/1508] Built DropBonus (837ms)
+✔ [979/1508] Built DropSeven (1.5s)
+✔ [980/1508] Built Charge94 (548ms)
+✔ [981/1508] Built DropSides (1.2s)
+✔ [982/1508] Built TripleSaves (2.4s)
+✔ [983/1508] Built DropBatch (4.5s)
+✔ [984/1508] Built TripleBands (2.9s)
+✔ [985/1508] Built DropThree (1.4s)
+✔ [986/1508] Built DropLocal (1.4s)
+✔ [987/1508] Built TriplePair (1.5s)
+✔ [988/1508] Built DropCrowd (867ms)
+✔ [989/1508] Built TripleTwo (2.6s)
+✔ [990/1508] Built DropFrame (1.2s)
+✔ [991/1508] Built DropBoundary (760ms)
+✔ [992/1508] Built DropSpan (1.9s)
+✔ [993/1508] Built DropReuse (1.4s)
+ℹ [994/1508] Built Complete94 (19s)
+info: Complete94.lean:237:0: 'MC.Cut.Strip.Fold.Triad.optimalIffNoCandidate' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:238:0: 'MC.Cut.Strip.Fold.Triad.reduce87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:239:0: 'MC.Cut.Strip.Fold.Triad.unrestrictedReuse' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:240:0: 'MC.Cut.Strip.Fold.Triad.sameStage76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:241:0: 'MC.Cut.Strip.Fold.Triad.tight76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:242:0: 'MC.Cut.Strip.Fold.Triad.lone94' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:243:0: 'MC.Cut.Strip.Fold.Triad.branch94' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:244:0: 'MC.Cut.Strip.Fold.Triad.unrestrictedSpan' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:245:0: 'MC.Cut.Strip.Fold.Triad.unrestricted94' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:246:0: 'MC.Cut.Strip.Fold.Triad.unrestrictedAt76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete94.lean:247:0: 'MC.Cut.Strip.Fold.Triad.unrestrictedSharing' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [995/1508] Built StripeFirst (1.7s)
+✔ [996/1508] Built HeadProject (1.0s)
+✔ [997/1508] Built Physical (2.1s)
+✔ [998/1508] Built StripeJoin (2.2s)
+✔ [999/1508] Built SpecialRank (2.6s)
+✔ [1000/1508] Built PortalEscape (2.5s)
+✔ [1001/1508] Built DoublePairSources (3.4s)
+✔ [1002/1508] Built IslandCharge (1.5s)
+✔ [1003/1508] Built SideDef (1.1s)
+✔ [1004/1508] Built StageFloor (2.1s)
+✔ [1005/1508] Built Outside (1.7s)
+✔ [1006/1508] Built MultiJoin (2.1s)
+✔ [1007/1508] Built DoublePairEdit (1.6s)
+✔ [1008/1508] Built SideTerminal (1.9s)
+✔ [1009/1508] Built SideUse (1.9s)
+✔ [1010/1508] Built DoublePairGeom (2.6s)
+✔ [1011/1508] Built PortalCube (3.5s)
+✔ [1012/1508] Built StageAdjacent (2.3s)
+✔ [1013/1508] Built DoublePairSavings (1.5s)
+✔ [1014/1508] Built StripeTotal (1.3s)
+✔ [1015/1508] Built DoublePairCost (1.4s)
+✔ [1016/1508] Built PortalPure (2.3s)
+✔ [1017/1508] Built StageSubset (3.6s)
+✔ [1018/1508] Built PortalErase (2.0s)
+✔ [1019/1508] Built PortalCommon (1.2s)
+✔ [1020/1508] Built StageTriple (1.8s)
+✔ [1021/1508] Built PhysicalFamily (1.0s)
+✔ [1022/1508] Built PortalShared (2.9s)
+✔ [1023/1508] Built StageShape (4.7s)
+✔ [1024/1508] Built IslandBounds (1.2s)
+✔ [1025/1508] Built PortalThree (1.5s)
+✔ [1026/1508] Built PortalClose (946ms)
+✔ [1027/1508] Built MultiActive (2.3s)
+✔ [1028/1508] Built DoublePairBoundary (802ms)
+✔ [1029/1508] Built StageEquality (3.8s)
+✔ [1030/1508] Built PortalNarrow (1.7s)
+ℹ [1031/1508] Built MultiBounds (2.1s)
+info: MultiBounds.lean:104:0: 'MC.Cut.Strip.Fold.Triad.Multi.firstCost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: MultiBounds.lean:105:0: 'MC.Cut.Strip.Fold.Triad.Multi.incidenceBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1032/1508] Built StageSingle (2.7s)
+✔ [1033/1508] Built MultiExtra (1.6s)
+✔ [1034/1508] Built StageBoost (1.7s)
+✔ [1035/1508] Built MultiExcess (1.8s)
+ℹ [1036/1508] Built OrdinaryCut (3.7s)
+info: OrdinaryCut.lean:98:0: 'MC.Cut.Strip.Fold.Triad.Physical.paired' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: OrdinaryCut.lean:99:0: 'MC.Cut.Strip.Fold.Triad.Physical.forcedSeven' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1037/1508] Built PortalKernel (6.4s)
+ℹ [1038/1508] Built HeadBound (3.8s)
+info: HeadBound.lean:73:0: 'MC.Cut.Strip.Fold.Triad.Physical.mustCross' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: HeadBound.lean:74:0: 'MC.Cut.Strip.Fold.Triad.Physical.tight79' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1039/1508] Built PortalDemand (2.7s)
+✔ [1040/1508] Built StageIntervals (6.4s)
+✔ [1041/1508] Built PortalResidue (1.5s)
+✔ [1042/1508] Built PortalSpan (1.5s)
+✔ [1043/1508] Built SpecialCost (1.8s)
+✔ [1044/1508] Built PortalReject (1.9s)
+✔ [1045/1508] Built StageCross (3.5s)
+ℹ [1046/1508] Built TailBound (5.7s)
+info: TailBound.lean:73:0: 'MC.Cut.Strip.Fold.Triad.Physical.compactTail' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TailBound.lean:74:0: 'MC.Cut.Strip.Fold.Triad.Physical.aroundSix' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TailBound.lean:75:0: 'MC.Cut.Strip.Fold.Triad.Physical.weakSeven' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1047/1508] Built SideOpening (2.5s)
+info: SideOpening.lean:110:0: 'MC.Cut.Strip.Fold.Triad.Triple.onlySpecial' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SideOpening.lean:111:0: 'MC.Cut.Strip.Fold.Triad.Triple.joint' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1048/1508] Built StageLast (974ms)
+✔ [1049/1508] Built PortalFinal (2.1s)
+✔ [1050/1508] Built SideFirst (1.5s)
+✔ [1051/1508] Built SideTune (3.1s)
+✔ [1052/1508] Built PortalRepeated (1.8s)
+✔ [1053/1508] Built SideSplit (3.3s)
+✔ [1054/1508] Built Classes (3.7s)
+✔ [1055/1508] Built StageLedger (4.0s)
+✔ [1056/1508] Built JointHelpers (2.2s)
+✔ [1057/1508] Built StageNext (5.7s)
+✔ [1058/1508] Built PortalBasis (3.0s)
+ℹ [1059/1508] Built Coverage (3.3s)
+info: Coverage.lean:59:0: 'MC.Cut.Strip.Fold.Triad.Physical.charge95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1060/1508] Built ThreeJoint (1.9s)
+info: ThreeJoint.lean:92:0: 'MC.Cut.Strip.Fold.Triad.Triple.special78' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1061/1508] Built StageExact88 (4.5s)
+✔ [1062/1508] Built RichPressure (3.4s)
+✔ [1063/1508] Built StageThirteen (2.1s)
+ℹ [1064/1508] Built Shape95 (2.8s)
+info: Shape95.lean:46:0: 'MC.Cut.Strip.Fold.Triad.Drop.shape95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1065/1508] Built CrossBounds (1.4s)
+✔ [1066/1508] Built StageUnique (4.2s)
+✔ [1067/1508] Built LastPair (2.7s)
+ℹ [1068/1508] Built Proof057 (2.3s)
+info: Proof057.lean:33:0: 'MC.Cut.Strip.Bundle.Stage.floor057' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1069/1508] Built Bill235 (2.9s)
+✔ [1070/1508] Built Rank235 (2.0s)
+ℹ [1071/1508] Built AllPairs (3.4s)
+info: AllPairs.lean:51:0: 'MC.Cut.Strip.Fold.Triad.Physical.allPairs' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1072/1508] Built TailAccount (3.6s)
+✔ [1073/1508] Built TailStructure (4.0s)
+✔ [1074/1508] Built Last237 (4.4s)
+✔ [1075/1508] Built TrioInjection (2.6s)
+✔ [1076/1508] Built Strong235 (755ms)
+✔ [1077/1508] Built TailProject (2.7s)
+✔ [1078/1508] Built MoreDisjoint (4.2s)
+✔ [1079/1508] Built Last357 (829ms)
+✔ [1080/1508] Built TwoMore (953ms)
+✔ [1081/1508] Built Regional (1.2s)
+ℹ [1082/1508] Built Fast036 (13s)
+info: Fast036.lean:105:0: 'MC.Cut.Strip.Bundle.Stage.noPairs036' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1083/1508] Built LastFloor (1.2s)
+ℹ [1084/1508] Built Allocation (3.9s)
+info: Allocation.lean:109:0: 'MC.Cut.Strip.Fold.Triad.equalityCase' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Allocation.lean:110:0: 'MC.Cut.Strip.Fold.Triad.allocatedGap' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1085/1508] Built Cases95 (1.3s)
+ℹ [1086/1508] Built Complete95 (8.8s)
+info: Complete95.lean:82:0: 'MC.Cut.Strip.Fold.Triad.unrestrictedAt76new' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete95.lean:83:0: 'MC.Cut.Strip.Fold.Triad.reduce95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Complete95.lean:84:0: 'MC.Cut.Strip.Fold.Triad.optimalIffNoObstruction95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1087/1508] Built AtRoot (699ms)
+✔ [1088/1508] Built CompileBlock (811ms)
+✔ [1089/1508] Built CombineRuns (1.2s)
+✔ [1090/1508] Built LightFrame (1.3s)
+✔ [1091/1508] Built Cone (1.4s)
+✔ [1092/1508] Built LightTriple (1.8s)
+✔ [1093/1508] Built ConeLaw (767ms)
+✔ [1094/1508] Built LightRank (1.2s)
+ℹ [1095/1508] Built ExchangeLaw (1.7s)
+info: ExchangeLaw.lean:112:0: 'MC.Cut.Strip.Fold.Triad.Core.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1096/1508] Built ConeView (1.9s)
+✔ [1097/1508] Built LightDemand (1.1s)
+ℹ [1098/1508] Built StrictShare (1.6s)
+info: StrictShare.lean:120:0: 'MC.Cut.Strip.Fold.Triad.Core.strictCost' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1099/1508] Built LightShape (1.6s)
+ℹ [1100/1508] Built DistinctPool (1.8s)
+info: DistinctPool.lean:152:0: 'MC.Cut.Strip.Fold.Triad.Core.residualExact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1101/1508] Built CutPrices (1.6s)
+✔ [1102/1508] Built LightCube (4.0s)
+✔ [1103/1508] Built ForceAccount (1.1s)
+✔ [1104/1508] Built CoreDensity (1.6s)
+✔ [1105/1508] Built LightLimit (1.0s)
+✔ [1106/1508] Built Light95 (938ms)
+ℹ [1107/1508] Built DenseCuts (3.8s)
+info: DenseCuts.lean:98:0: 'MC.Cut.Strip.Fold.Triad.Core.lightRule' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: DenseCuts.lean:99:0: 'MC.Cut.Strip.Fold.Triad.Core.twoShared' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: DenseCuts.lean:100:0: 'MC.Cut.Strip.Fold.Triad.Core.contribution' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1108/1508] Built BalanceCuts (1.7s)
+ℹ [1109/1508] Built MixedViews (2.8s)
+info: MixedViews.lean:93:0: 'MC.Cut.Strip.Fold.Triad.Core.linearCut' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: MixedViews.lean:94:0: 'MC.Cut.Strip.Fold.Triad.Core.shorten' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: MixedViews.lean:95:0: 'MC.Cut.Strip.Fold.Triad.Core.copyUnion' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1110/1508] Built PriceFour (1.6s)
+✔ [1111/1508] Built SharedSource (1000ms)
+ℹ [1112/1508] Built PortRigidity (1.9s)
+info: PortRigidity.lean:98:0: 'MC.Cut.Strip.Fold.Triad.Core.rigid' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1113/1508] Built High95 (2.8s)
+info: High95.lean:126:0: 'MC.Cut.Strip.Fold.Triad.Drop.charge95all' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1114/1508] Built SourceSpan (2.7s)
+info: SourceSpan.lean:86:0: 'MC.Cut.Strip.Fold.Triad.Core.sourceSpan' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1115/1508] Built Eight (2.0s)
+info: Eight.lean:100:0: 'MC.Cut.Strip.Fold.Triad.Physical.edge95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1116/1508] Built BridgeLocal (2.2s)
+info: BridgeLocal.lean:87:0: 'MC.Cut.Strip.Fold.Triad.Core.oneInternal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1117/1508] Built ArbitraryMask (2.1s)
+✔ [1118/1508] Built CheckedMasks (754ms)
+ℹ [1119/1508] Built ObstructSpan (4.5s)
+info: ObstructSpan.lean:131:0: 'MC.Cut.Strip.Fold.Triad.Core.displacementSpan' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ObstructSpan.lean:132:0: 'MC.Cut.Strip.Fold.Triad.Core.operandSpan' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ObstructSpan.lean:133:0: 'MC.Cut.Strip.Fold.Triad.Core.obstructSpan' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1120/1508] Built OneCone (2.6s)
+info: OneCone.lean:79:0: 'MC.Cut.Strip.Fold.Triad.Core.twoPhysical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: OneCone.lean:80:0: 'MC.Cut.Strip.Fold.Triad.Core.oneOnBoth' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1121/1508] Built LightSpan95 (15s)
+ℹ [1122/1508] Built Paid027 (4.5s)
+info: Paid027.lean:121:0: 'MC.Cut.Strip.Fold.Triad.Physical.paid027' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1123/1508] Built NewTriples (1.7s)
+✔ [1124/1508] Built MaskRigidity (1.7s)
+ℹ [1125/1508] Built BridgePrice (1.9s)
+info: BridgePrice.lean:87:0: 'MC.Cut.Strip.Fold.Triad.Core.threePhysical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1126/1508] Built ExtraPay (1.5s)
+✔ [1127/1508] Built SingleSupport (1.9s)
+ℹ [1128/1508] Built OneGain (2.7s)
+info: OneGain.lean:68:0: 'MC.Cut.Strip.Fold.Triad.Core.connected87' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1129/1508] Built TrimPath (2.1s)
+ℹ [1130/1508] Built FamilyExchange (2.3s)
+info: FamilyExchange.lean:67:0: 'MC.Cut.Strip.Fold.Triad.Core.familyExchange' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1131/1508] Built TwoChain (2.5s)
+info: TwoChain.lean:84:0: 'MC.Cut.Strip.Fold.Triad.Core.chainTwo' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TwoChain.lean:85:0: 'MC.Cut.Strip.Fold.Triad.Core.topOfCut' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1132/1508] Built MaskTriples (3.0s)
+✔ [1133/1508] Built TrimTime (1.8s)
+ℹ [1134/1508] Built TripleShape (4.3s)
+info: TripleShape.lean:143:0: 'MC.Cut.Strip.Fold.Triad.Core.threeShape' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1135/1508] Built JointView (2.4s)
+info: JointView.lean:117:0: 'MC.Cut.Strip.Fold.Triad.Core.rebuildOK' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1136/1508] Built StageDebt (8.6s)
+info: StageDebt.lean:114:0: 'MC.Cut.Strip.Bundle.Stage.regionalDebt' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1137/1508] Built ReduceTriangle (2.1s)
+info: ReduceTriangle.lean:82:0: 'MC.Cut.Strip.Fold.Triad.Core.reduced' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1138/1508] Built ChainLocal (4.3s)
+info: ChainLocal.lean:89:0: 'MC.Cut.Strip.Fold.Triad.Core.chainTopLocal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ChainLocal.lean:90:0: 'MC.Cut.Strip.Fold.Triad.Core.toggleBlocker' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ChainLocal.lean:91:0: 'MC.Cut.Strip.Fold.Triad.Core.chainLocal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1139/1508] Built EraseCut (2.6s)
+info: EraseCut.lean:142:0: 'MC.Cut.Strip.Fold.Triad.Core.noEraseCut' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1140/1508] Built FourAt95 (5.6s)
+info: FourAt95.lean:38:0: 'MC.Cut.Strip.Fold.Triad.Physical.fourAt95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: FourAt95.lean:39:0: 'MC.Cut.Strip.Fold.Triad.Physical.oneMoreCharge' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1141/1508] Built StagePair (2.7s)
+info: StagePair.lean:113:0: 'MC.Cut.Strip.Fold.Triad.Core.stagePair' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1142/1508] Built SpillPair (3.9s)
+ℹ [1143/1508] Built Displace (3.9s)
+info: Displace.lean:121:0: 'MC.Cut.Strip.Fold.Triad.Core.displace' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1144/1508] Built TrimAlternate (2.7s)
+info: TrimAlternate.lean:60:0: 'MC.Cut.Strip.Fold.Triad.Core.Trim.noFold' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TrimAlternate.lean:61:0: 'MC.Cut.Strip.Fold.Triad.Core.Trim.noAncestors' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1145/1508] Built SpareRank (2.2s)
+info: SpareRank.lean:92:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.pairSpare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpareRank.lean:93:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.tripleSpare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpareRank.lean:94:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.twoSpare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1146/1508] Built ChainAll (3.2s)
+info: ChainAll.lean:51:0: 'MC.Cut.Strip.Fold.Triad.Core.chainAllLocal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1147/1508] Built SixRank (3.2s)
+ℹ [1148/1508] Built CompleteSharing (12s)
+info: CompleteSharing.lean:110:0: 'MC.Cut.Strip.Fold.Triad.Core.paidGroup' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: CompleteSharing.lean:111:0: 'MC.Cut.Strip.Fold.Triad.Core.pairedSharing' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: CompleteSharing.lean:112:0: 'MC.Cut.Strip.Fold.Triad.Core.optimalIffNoSharing' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1149/1508] Built StraightGate (6.2s)
+info: StraightGate.lean:114:0: 'MC.Cut.Strip.Fold.Triad.Drop.straightFrame' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1150/1508] Built PureLimit (3.8s)
+info: PureLimit.lean:93:0: 'MC.Cut.Strip.Fold.Triad.Core.stageAtFour' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1151/1508] Built SpillRank (3.8s)
+info: SpillRank.lean:57:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankDebt' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SpillRank.lean:58:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.stripeCut' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1152/1508] Built LocalPair (3.1s)
+info: LocalPair.lean:81:0: 'MC.Cut.Strip.Fold.Triad.Core.twoLocal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: LocalPair.lean:82:0: 'MC.Cut.Strip.Fold.Triad.Core.twoWindows' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1153/1508] Built SixClaim (2.5s)
+ℹ [1154/1508] Built ExtTriple (4.3s)
+info: ExtTriple.lean:140:0: 'MC.Cut.Strip.Fold.Triad.Core.extClosed' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1155/1508] Built FifthLine (3.7s)
+✔ [1156/1508] Built SpillEdges (1.8s)
+ℹ [1157/1508] Built CarrierRank (2.3s)
+info: CarrierRank.lean:76:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankAndPairs' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1158/1508] Built SixBudget (1.4s)
+ℹ [1159/1508] Built ExpensiveTail (3.6s)
+info: ExpensiveTail.lean:142:0: 'MC.Cut.Strip.Fold.Triad.Drop.projectedPrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1160/1508] Built SixBalance (1.7s)
+ℹ [1161/1508] Built PivotChain (3.1s)
+info: PivotChain.lean:110:0: 'MC.Cut.Strip.Fold.Triad.Core.forceChain' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1162/1508] Built SpillBudget (2.9s)
+info: SpillBudget.lean:115:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.spillBudget' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SpillBudget.lean:116:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rigidPair' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1163/1508] Built ActualTails (3.4s)
+info: ActualTails.lean:56:0: 'MC.Cut.Strip.Fold.Triad.Drop.actualTail' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ActualTails.lean:57:0: 'MC.Cut.Strip.Fold.Triad.Drop.physicalTail' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1164/1508] Built SixFormation (3.9s)
+✔ [1165/1508] Built PayPivot (2.2s)
+✔ [1166/1508] Built SmallMix (2.1s)
+✔ [1167/1508] Built Simultaneous (2.8s)
+✔ [1168/1508] Built Saturate (2.3s)
+ℹ [1169/1508] Built SpillPorts (4.9s)
+info: SpillPorts.lean:84:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.topLocal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SpillPorts.lean:122:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.portsLocal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SpillPorts.lean:123:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.internalLocal' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1170/1508] Built ChainPorts (3.2s)
+info: ChainPorts.lean:79:0: 'MC.Cut.Strip.Fold.Triad.Core.singletonChain' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1171/1508] Built NoSaturation (3.5s)
+info: NoSaturation.lean:131:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.noSaturation' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: NoSaturation.lean:132:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.alteredTwo' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1172/1508] Built ThreeMixed (3.4s)
+info: ThreeMixed.lean:73:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.threeForStripe' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1173/1508] Built RankPrice (5.5s)
+info: RankPrice.lean:110:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.physicalPrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: RankPrice.lean:111:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankPrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: RankPrice.lean:112:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankFloor' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1174/1508] Built ThreeAt95 (7.9s)
+info: ThreeAt95.lean:33:0: 'MC.Cut.Strip.Fold.Triad.Physical.threeAt95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ThreeAt95.lean:34:0: 'MC.Cut.Strip.Fold.Triad.Physical.higherIfSix' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1175/1508] Built LastReader (4.6s)
+info: LastReader.lean:141:0: 'MC.Cut.Strip.Fold.Triad.Core.chainReader' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1176/1508] Built SpillThree (5.0s)
+info: SpillThree.lean:104:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.trianglePorts' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1177/1508] Built EntryEquality (3.7s)
+info: EntryEquality.lean:79:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.tightRank' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: EntryEquality.lean:80:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankAndLive' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: EntryEquality.lean:81:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.exactEntries' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1178/1508] Built LastPressure (3.5s)
+✔ [1179/1508] Built SpillClosed (2.4s)
+ℹ [1180/1508] Built DecodeCost (4.3s)
+info: DecodeCost.lean:107:0: 'MC.Cut.Strip.Fold.Triad.Core.decodedTriple' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1181/1508] Built SpillRepeat (3.9s)
+info: SpillRepeat.lean:66:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.threeMustRepeat' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SpillRepeat.lean:67:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.distinctNeedFour' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SpillRepeat.lean:68:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.stripeRepeat' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1182/1508] Built LastBound (4.9s)
+info: LastBound.lean:57:0: 'MC.Cut.Strip.Fold.Triad.Physical.lastBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1183/1508] Built FifthForms (2.5s)
+✔ [1184/1508] Built SeventhRank (3.1s)
+✔ [1185/1508] Built FifthBudget (3.6s)
+✔ [1186/1508] Built EvenTwo (4.0s)
+✔ [1187/1508] Built LeftUnder (4.4s)
+✔ [1188/1508] Built FifthHoles (2.2s)
+ℹ [1189/1508] Built SpillUnique (5.4s)
+info: SpillUnique.lean:119:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.uniqueClosed' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1190/1508] Built SeventhCode (2.6s)
+✔ [1191/1508] Built FifthLedger (3.4s)
+✔ [1192/1508] Built GateFront (4.7s)
+✔ [1193/1508] Built SeventhStage (3.7s)
+✔ [1194/1508] Built LeftGap (5.2s)
+✔ [1195/1508] Built SeventhCount (3.0s)
+✔ [1196/1508] Built TwoKinds (5.3s)
+✔ [1197/1508] Built FifthParents (5.1s)
+✔ [1198/1508] Built SeventhHigh (2.6s)
+✔ [1199/1508] Built SimpleCross (3.3s)
+ℹ [1200/1508] Built PaymentPivot (9.3s)
+info: PaymentPivot.lean:87:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.privatePivot' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: PaymentPivot.lean:88:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.pivotRank' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1201/1508] Built FreeReach (2.8s)
+ℹ [1202/1508] Built No037 (4.2s)
+info: No037.lean:46:0: 'MC.Cut.Strip.Fold.Triad.Seventh.no037' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1203/1508] Built OneRelation (2.7s)
+info: OneRelation.lean:36:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.oneRelation' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1204/1508] Built SpillUniform (6.8s)
+info: SpillUniform.lean:113:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.uniformThree' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SpillUniform.lean:114:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.uniformStripe' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1205/1508] Built No035 (6.2s)
+info: No035.lean:45:0: 'MC.Cut.Strip.Fold.Triad.Fifth.no035' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1206/1508] Built SingleCost (2.6s)
+ℹ [1207/1508] Built DoubleLow (8.4s)
+info: DoubleLow.lean:74:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.overlap95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1208/1508] Built InjectKeys (5.8s)
+✔ [1209/1508] Built SeedTransfer (6.0s)
+✔ [1210/1508] Built NibFit (4.0s)
+✔ [1211/1508] Built TwoBlock (9.0s)
+ℹ [1212/1508] Built LoneLabel (6.0s)
+info: LoneLabel.lean:88:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.loneUnique' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1213/1508] Built JointCone (3.9s)
+✔ [1214/1508] Built SecondForms (3.2s)
+ℹ [1215/1508] Built SpillLine (7.4s)
+info: SpillLine.lean:123:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.lineTheorem' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1216/1508] Built LostFirst (6.1s)
+✔ [1217/1508] Built ExitSeed (3.9s)
+✔ [1218/1508] Built NibHigh (2.0s)
+✔ [1219/1508] Built SecondHoles (2.2s)
+✔ [1220/1508] Built PortDepend (2.6s)
+ℹ [1221/1508] Built PairPricing (4.6s)
+info: PairPricing.lean:101:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.alteredQuadratic' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1222/1508] Built PureFit (4.1s)
+✔ [1223/1508] Built NibThree (2.5s)
+ℹ [1224/1508] Built TwoSpace (8.0s)
+info: TwoSpace.lean:96:0: 'MC.Side.twoSpace' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [1225/1508] Built MutualStripe (8.2s)
+info: MutualStripe.lean:66:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.mutual95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1226/1508] Built FirstMixed (5.0s)
+ℹ [1227/1508] Built Only023 (15s)
+info: Only023.lean:35:0: 'MC.Cut.Strip.Fold.Triad.Physical.only023' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Only023.lean:36:0: 'MC.Cut.Strip.Fold.Triad.Physical.otherAt76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1228/1508] Built LowNeeded (3.0s)
+✔ [1229/1508] Built PureRank (1.6s)
+✔ [1230/1508] Built UniqueHigh (5.0s)
+ℹ [1231/1508] Built NullityPrice (3.1s)
+info: NullityPrice.lean:69:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.nullityPrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1232/1508] Built SecondSpare (5.1s)
+✔ [1233/1508] Built JointDebt (5.9s)
+✔ [1234/1508] Built InjectCount (2.0s)
+✔ [1235/1508] Built NoDirect (3.8s)
+✔ [1236/1508] Built MixAxis (4.7s)
+✔ [1237/1508] Built TwoPrivate (2.8s)
+ℹ [1238/1508] Built UniqueImpossible (9.1s)
+info: UniqueImpossible.lean:113:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.notUnique' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: UniqueImpossible.lean:114:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.pairPorts' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: UniqueImpossible.lean:115:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.triplePorts' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1239/1508] Built EarlyLink (3.0s)
+✔ [1240/1508] Built TwoRoots (2.8s)
+✔ [1241/1508] Built NoPure (2.8s)
+✔ [1242/1508] Built FullTable (4.6s)
+✔ [1243/1508] Built DoubleRank (1.7s)
+ℹ [1244/1508] Built PayTriangle (4.6s)
+info: PayTriangle.lean:92:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.paymentTriangle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1245/1508] Built RootCharges (2.3s)
+✔ [1246/1508] Built LocalBank (3.9s)
+✔ [1247/1508] Built CompleteCuts (2.9s)
+✔ [1248/1508] Built LoneClique (2.1s)
+ℹ [1249/1508] Built RankOneMiss (3.4s)
+info: RankOneMiss.lean:62:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankOneMiss' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1250/1508] Built RootInterior (5.3s)
+info: RootInterior.lean:89:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.noClique' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1251/1508] Built OpposingBands (15s)
+info: OpposingBands.lean:67:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.forced95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: OpposingBands.lean:68:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.lockedPair95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1252/1508] Built MergeViews (2.8s)
+ℹ [1253/1508] Built SaturatedClique (3.2s)
+info: SaturatedClique.lean:75:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.saturatedClique' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1254/1508] Built LocalShift (4.3s)
+info: LocalShift.lean:80:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.noLocalShift' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1255/1508] Built OneTarget (42s)
+✔ [1256/1508] Built PairedRebuild (2.7s)
+✔ [1257/1508] Built TwinEnds (3.0s)
+✔ [1258/1508] Built SecondExit (3.2s)
+ℹ [1259/1508] Built TwoPayments (3.9s)
+info: TwoPayments.lean:66:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.twoPayments' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TwoPayments.lean:67:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.oneErasure' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1260/1508] Built MixedStar (4.0s)
+✔ [1261/1508] Built JointImages (2.5s)
+✔ [1262/1508] Built SecondNine (3.3s)
+✔ [1263/1508] Built TwinShear (3.6s)
+ℹ [1264/1508] Built StrictNullity (4.4s)
+info: StrictNullity.lean:62:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.strictNullityPrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: StrictNullity.lean:63:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.threeIfTwo' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1265/1508] Built ShiftStar (4.0s)
+info: ShiftStar.lean:87:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.Star.missesRoot' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ShiftStar.lean:88:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.noSingleStar' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1266/1508] Built SecondPure (3.5s)
+ℹ [1267/1508] Built RankOneLinks (3.1s)
+info: RankOneLinks.lean:89:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankOneLinks' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1268/1508] Built TwinLow (4.4s)
+✔ [1269/1508] Built BuyInputs (3.3s)
+✔ [1270/1508] Built MarkedEquations (6.2s)
+✔ [1271/1508] Built JointTen (1.9s)
+✔ [1272/1508] Built GiftApply (6.9s)
+✔ [1273/1508] Built RelationPrice (2.6s)
+✔ [1274/1508] Built TwinReplay (2.0s)
+ℹ [1275/1508] Built HiddenStar (4.3s)
+info: HiddenStar.lean:119:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.Star.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1276/1508] Built AllTen (2.4s)
+ℹ [1277/1508] Built RankOnePrice (3.1s)
+info: RankOnePrice.lean:86:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankOnePrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1278/1508] Built TwinExit (3.8s)
+info: TwinExit.lean:65:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.exitUnique' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1279/1508] Built TwinCover (2.4s)
+✔ [1280/1508] Built ParallelPrice (2.6s)
+✔ [1281/1508] Built SharpTen (4.0s)
+✔ [1282/1508] Built InnerStar (4.1s)
+✔ [1283/1508] Built OneExit (2.7s)
+ℹ [1284/1508] Built RankOneTight (5.0s)
+info: RankOneTight.lean:50:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.rankOneTight' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1285/1508] Built ValueFamily (1.8s)
+✔ [1286/1508] Built DirectRoles (7.4s)
+✔ [1287/1508] Built GiftBudget (8.1s)
+✔ [1288/1508] Built InnerClose (3.1s)
+✔ [1289/1508] Built FamilyImages (1.9s)
+ℹ [1290/1508] Built ImagePrice (2.3s)
+info: ImagePrice.lean:97:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.imagePrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1291/1508] Built GiftNine (1.9s)
+ℹ [1292/1508] Built TwinTen (7.3s)
+info: TwinTen.lean:78:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Twinned.ten' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: TwinTen.lean:79:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Twinned.fork95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1293/1508] Built ReaderPrice (2.7s)
+info: ReaderPrice.lean:65:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.readerPrice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1294/1508] Built OptionalGift (2.4s)
+ℹ [1295/1508] Built NestedFour (5.2s)
+info: NestedFour.lean:89:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.nestedFour' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: NestedFour.lean:90:0: 'MC.Cut.Strip.Fold.Triad.Core.Spill.Star.seven' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1296/1508] Built AnyRouting (2.0s)
+✔ [1297/1508] Built JointCertificate (1.3s)
+✔ [1298/1508] Built QuietFour (1.7s)
+✔ [1299/1508] Built StrikeMatch (1.0s)
+✔ [1300/1508] Built FiveShapes (2.4s)
+✔ [1301/1508] Built RankRise (1.2s)
+✔ [1302/1508] Built StrikeSpan (1.8s)
+✔ [1303/1508] Built OnlyTwo96 (1.4s)
+✔ [1304/1508] Built ExactShape (1.5s)
+✔ [1305/1508] Built StrikeBasis (1.7s)
+✔ [1306/1508] Built StrikePure (1.5s)
+✔ [1307/1508] Built ExitPressure (3.8s)
+✔ [1308/1508] Built StrikePrice (1.2s)
+✔ [1309/1508] Built StrikeTotal (1.7s)
+✔ [1310/1508] Built ProjectionCertificate (1.0s)
+ℹ [1311/1508] Built Unsaturated (4.0s)
+info: Unsaturated.lean:175:0: 'MC.Cut.Strip.Fold.Triad.Fifth.tail035' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Unsaturated.lean:176:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.price036' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Unsaturated.lean:177:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.price037' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1312/1508] Built Shear (5.7s)
+✔ [1313/1508] Built PromotedTail (2.1s)
+✔ [1314/1508] Built GateRoot (1.6s)
+✔ [1315/1508] Built GateExit (1.5s)
+✔ [1316/1508] Built GatePath (2.2s)
+✔ [1317/1508] Built GateTable (2.2s)
+✔ [1318/1508] Built EarlyBase (1.9s)
+✔ [1319/1508] Built GateUnique (4.3s)
+✔ [1320/1508] Built PathSplit (3.3s)
+ℹ [1321/1508] Built ThirdTail (5.9s)
+info: ThirdTail.lean:119:0: 'MC.Cut.Strip.Fold.Triad.Six.tail036' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1322/1508] Built PathMove (1.6s)
+✔ [1323/1508] Built ShearMix (9.7s)
+✔ [1324/1508] Built PathForest (1.7s)
+✔ [1325/1508] Built QuietRank (3.0s)
+✔ [1326/1508] Built ExitBoundary (11s)
+✔ [1327/1508] Built PathFive (2.0s)
+✔ [1328/1508] Built TightColumns (3.8s)
+ℹ [1329/1508] Built FifthCap (4.1s)
+info: FifthCap.lean:173:0: 'MC.Cut.Strip.Fold.Triad.Fifth.tail035plus' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1330/1508] Built GateBasis (3.0s)
+info: GateBasis.lean:126:0: 'MC.Cut.Strip.Fold.Triad.Exterior.nodup15' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1331/1508] Built SixSigns (4.6s)
+ℹ [1332/1508] Built ExcludeTails (1.8s)
+info: ExcludeTails.lean:27:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.excludeThreeTails' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1333/1508] Built GoodLabels (2.9s)
+info: GoodLabels.lean:111:0: 'MC.Cut.Strip.Fold.Triad.Exterior.goodLabels' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1334/1508] Built TrackSigns (2.5s)
+✔ [1335/1508] Built ShearBoth (9.5s)
+✔ [1336/1508] Built PathConflict (1.2s)
+✔ [1337/1508] Built HighBundle (916ms)
+✔ [1338/1508] Built StageSigns (2.2s)
+✔ [1339/1508] Built PathTime (1.6s)
+✔ [1340/1508] Built ShearFour (3.0s)
+✔ [1341/1508] Built SixAny (2.1s)
+✔ [1342/1508] Built ForestBudget (959ms)
+✔ [1343/1508] Built GatePrices (2.4s)
+✔ [1344/1508] Built SpareFlow (3.6s)
+✔ [1345/1508] Built Emit (1.9s)
+✔ [1346/1508] Built OutsideSeven (2.1s)
+✔ [1347/1508] Built MapTime (2.4s)
+✔ [1348/1508] Built FlowSigns (3.1s)
+✔ [1349/1508] Built TightSpare (3.2s)
+✔ [1350/1508] Built FeedbackSigns (2.0s)
+✔ [1351/1508] Built TimedPrice (1.6s)
+✔ [1352/1508] Built RouteFork (1.3s)
+✔ [1353/1508] Built ForestCertificate (3.1s)
+✔ [1354/1508] Built PaletteBase (1.1s)
+ℹ [1355/1508] Built ReadExact (3.2s)
+info: ReadExact.lean:88:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.exactReads' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ReadExact.lean:89:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.exactReadsBudget' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1356/1508] Built BaseThree (4.3s)
+✔ [1357/1508] Built VisibleAux (4.4s)
+ℹ [1358/1508] Built StraightRank (5.2s)
+info: StraightRank.lean:133:0: 'MC.Cut.Strip.Fold.Triad.Straight.Flat.rankFour' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1359/1508] Built MergeState (2.4s)
+ℹ [1360/1508] Built AuxQuiet (5.8s)
+info: AuxQuiet.lean:129:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.quietExitsAux' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1361/1508] Built EightPairs (6.1s)
+✔ [1362/1508] Built StraightSeven (1.0s)
+ℹ [1363/1508] Built ReadCoverage (3.3s)
+info: ReadCoverage.lean:68:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.forcedInputBit' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1364/1508] Built MergeRoots (1.9s)
+✔ [1365/1508] Built OverCost (2.3s)
+✔ [1366/1508] Built NoPlainThree (4.9s)
+ℹ [1367/1508] Built AuxFour (4.2s)
+info: AuxFour.lean:65:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.fourAux' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: AuxFour.lean:66:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.smallAux' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1368/1508] Built PairCount (3.6s)
+✔ [1369/1508] Built MergeTrace (3.2s)
+✔ [1370/1508] Built CollapseBase (1.8s)
+ℹ [1371/1508] Built StraightChoice (3.0s)
+info: StraightChoice.lean:82:0: 'MC.Cut.Strip.Fold.Triad.Straight.Flat.alternatives' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1372/1508] Built ReadCost (4.3s)
+info: ReadCost.lean:105:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.exactReadsMem' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ReadCost.lean:106:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.readMissBudget' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1373/1508] Built CollapseCost (2.4s)
+✔ [1374/1508] Built ThreeCuts (4.1s)
+ℹ [1375/1508] Built ReadBirth (2.4s)
+info: ReadBirth.lean:111:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.priorPure' depends on axioms: [propext,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ReadBirth.lean:112:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.rawPrior' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1376/1508] Built PaletteSearch (13s)
+✔ [1377/1508] Built Through (4.7s)
+ℹ [1378/1508] Built StraightSites (4.0s)
+info: StraightSites.lean:100:0: 'MC.Cut.Strip.Fold.Triad.Straight.Flat.cases76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1379/1508] Built CollapseBound (3.2s)
+✔ [1380/1508] Built PaletteBound (2.3s)
+ℹ [1381/1508] Built ReadPush (3.3s)
+info: ReadPush.lean:179:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.expandedReads' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1382/1508] Built OutsideFour (1.6s)
+✔ [1383/1508] Built ResetBase (1.4s)
+✔ [1384/1508] Built PaletteWeight (1.6s)
+✔ [1385/1508] Built FiveMixed (3.0s)
+ℹ [1386/1508] Built Direct124 (3.0s)
+info: Direct124.lean:100:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.rawPrior124' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Direct124.lean:101:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.forced124' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1387/1508] Built ResetBudget (2.3s)
+ℹ [1388/1508] Built TwoTraces (6.0s)
+info: TwoTraces.lean:134:0: 'MC.Cut.Strip.Fold.Triad.Core.Three.route96' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1389/1508] Built MergeRead (2.2s)
+ℹ [1390/1508] Built ReadSixteen (3.1s)
+info: ReadSixteen.lean:114:0: 'MC.Cut.Strip.Fold.Triad.TwoHoles.oneExtraRead' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1391/1508] Built StraightTriple (5.1s)
+info: StraightTriple.lean:81:0: 'MC.Cut.Strip.Fold.Triad.Straight.threeOnOne' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1392/1508] Built TwelveND (1.8s)
+✔ [1393/1508] Built MergeCollapse (1.2s)
+✔ [1394/1508] Built ResetParity (1.8s)
+✔ [1395/1508] Built MergeCharge (2.1s)
+✔ [1396/1508] Built Exact367 (3.4s)
+✔ [1397/1508] Built MergeReset (1.4s)
+ℹ [1398/1508] Built StraightCover (5.3s)
+info: StraightCover.lean:81:0: 'MC.Cut.Strip.Fold.Triad.Straight.Flat.ordinary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1399/1508] Built ResetSix (2.8s)
+✔ [1400/1508] Built MergePrice (1.9s)
+✔ [1401/1508] Built ResetAll (2.4s)
+ℹ [1402/1508] Built ThreeCertificate (4.0s)
+info: ThreeCertificate.lean:74:0: 'MC.Cut.Strip.Fold.Triad.Core.Three.split96' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1403/1508] Built AllParity (1.3s)
+ℹ [1404/1508] Built StraightBoundary (3.0s)
+info: StraightBoundary.lean:71:0: 'MC.Cut.Strip.Fold.Triad.Straight.route96' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1405/1508] Built SquareReader (1.3s)
+ℹ [1406/1508] Built SquareDebit (2.8s)
+info: SquareDebit.lean:78:0: 'MC.Cut.Strip.Fold.Triad.Straight.squareDebit' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1407/1508] Built SquareSeven (1.7s)
+info: SquareSeven.lean:81:0: 'MC.Cut.Strip.Fold.Triad.Straight.squareSeven' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1408/1508] Built SquarePrice (3.5s)
+info: SquarePrice.lean:98:0: 'MC.Cut.Strip.Fold.Triad.Straight.noTwoPairs' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1409/1508] Built SquareBoundary (6.4s)
+info: SquareBoundary.lean:64:0: 'MC.Cut.Strip.Fold.Triad.Straight.Flat.atLeastThree' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: SquareBoundary.lean:65:0: 'MC.Cut.Strip.Fold.Triad.Straight.pairCollision' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1410/1508] Built ReadPalette (31s)
+info: ReadPalette.lean:131:0: 'MC.Cut.Strip.Fold.Triad.Exterior.Palette.Spare.extend' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1411/1508] Built ReadDP (27s)
+ℹ [1412/1508] Built ReadDisplacement (1.1s)
+info: ReadDisplacement.lean:68:0: 'MC.Cut.Strip.Fold.Triad.Exterior.Palette.Spare.oneDisplacement' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1413/1508] Built MergeRoles (1.3s)
+✔ [1414/1508] Built MergeTight (1.6s)
+✔ [1415/1508] Built MergeAll (1.5s)
+✔ [1416/1508] Built JointOps (1.3s)
+✔ [1417/1508] Built SpanSeven (1.6s)
+ℹ [1418/1508] Built VisibleJoint (3.1s)
+info: VisibleJoint.lean:62:0: 'MC.Cut.Strip.Fold.Triad.Exterior.jointValid' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: VisibleJoint.lean:63:0: 'MC.Cut.Strip.Fold.Triad.Exterior.jointOver' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: VisibleJoint.lean:64:0: 'MC.Cut.Strip.Fold.Triad.Exterior.jointUnrestricted' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1419/1508] Built JointEnd (1.7s)
+info: JointEnd.lean:43:0: 'MC.Cut.Strip.Fold.Triad.Exterior.endForest' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1420/1508] Built SpanFour (1.7s)
+ℹ [1421/1508] Built JointRead (3.0s)
+info: JointRead.lean:92:0: 'MC.Cut.Strip.Fold.Triad.Exterior.startAlign' depends on axioms: [propext,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointRead.lean:93:0: 'MC.Cut.Strip.Fold.Triad.Exterior.pullAlign' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointRead.lean:94:0: 'MC.Cut.Strip.Fold.Triad.Exterior.liftAlign' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointRead.lean:95:0: 'MC.Cut.Strip.Fold.Triad.Exterior.enterAlign' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1422/1508] Built JointEquality (3.7s)
+info: JointEquality.lean:112:0: 'MC.Cut.Strip.Fold.Triad.Exterior.jointEffective' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointEquality.lean:113:0: 'MC.Cut.Strip.Fold.Triad.Exterior.jointEquality' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointEquality.lean:114:0: 'MC.Cut.Strip.Fold.Triad.Exterior.visibleEquality' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1423/1508] Built JointSpan (1.1s)
+✔ [1424/1508] Built JointLive (1.1s)
+✔ [1425/1508] Built JointBounds (1.3s)
+ℹ [1426/1508] Built JointCount (1.8s)
+info: JointCount.lean:43:0: 'MC.Cut.Strip.Fold.Triad.Exterior.rowBound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointCount.lean:44:0: 'MC.Cut.Strip.Fold.Triad.Exterior.rowHot' depends on axioms: [propext,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: JointCount.lean:45:0: 'MC.Cut.Strip.Fold.Triad.Exterior.feeHit' depends on axioms: [propext, Quot.sound]
+info: JointCount.lean:46:0: 'MC.Cut.Strip.Fold.Triad.Exterior.twoExits' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1427/1508] Built JointSpanSeven (936ms)
+✔ [1428/1508] Built JointWork (1.4s)
+✔ [1429/1508] Built JointLedger (2.0s)
+✔ [1430/1508] Built JointBoth (1.1s)
+✔ [1431/1508] Built JointForce (2.3s)
+✔ [1432/1508] Built CrossingCertificate (1.1s)
+✔ [1433/1508] Built MixedCap (1.9s)
+ℹ [1434/1508] Built LowRank (2.8s)
+info: LowRank.lean:86:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.lowRank' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1435/1508] Built EvenCharge (3.1s)
+info: EvenCharge.lean:86:0: 'MC.Cut.Strip.Fold.Triad.Exterior.evenCharge' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1436/1508] Built LowScore (3.2s)
+✔ [1437/1508] Built HighPair (3.3s)
+ℹ [1438/1508] Built HighTrace (3.4s)
+info: HighTrace.lean:71:0: 'MC.Cut.Strip.Fold.Triad.Exterior.highTrace' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1439/1508] Built TwoK (1.5s)
+info: TwoK.lean:40:0: 'MC.Cut.Strip.Fold.Triad.Exterior.twoK' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1440/1508] Built ThreePaths (1.7s)
+✔ [1441/1508] Built RestoreKey (2.1s)
+✔ [1442/1508] Built KeyFan (2.4s)
+✔ [1443/1508] Built CutAt (3.7s)
+✔ [1444/1508] Built OneRepeat (2.0s)
+✔ [1445/1508] Built KeyAncestry (1.7s)
+✔ [1446/1508] Built Incidence (7.7s)
+ℹ [1447/1508] Built LowRestore (2.4s)
+info: LowRestore.lean:41:0: 'MC.Cut.Strip.Fold.Triad.Exterior.lowRestore' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1448/1508] Built KeyChi (3.1s)
+✔ [1449/1508] Built Retain (1.9s)
+ℹ [1450/1508] Built ThreeDisagree (3.7s)
+info: ThreeDisagree.lean:119:0: 'MC.Cut.Strip.Fold.Triad.Exterior.threeDisagree' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1451/1508] Built UniqueInputs (5.6s)
+info: UniqueInputs.lean:93:0: 'MC.Cut.Strip.Fold.Triad.Exterior.noCancelledLabel' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: UniqueInputs.lean:181:0: 'MC.Cut.Strip.Fold.Triad.Exterior.uniqueInputOf' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: UniqueInputs.lean:182:0: 'MC.Cut.Strip.Fold.Triad.Exterior.uniqueInput' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1452/1508] Built ExactRepeat (1.3s)
+✔ [1453/1508] Built PureOdd (3.0s)
+✔ [1454/1508] Built PureSignals (1.8s)
+✔ [1455/1508] Built FirstOne (1.8s)
+ℹ [1456/1508] Built ThreeAux (1.8s)
+info: ThreeAux.lean:57:0: 'MC.Cut.Strip.Fold.Triad.Exterior.threeDisagreeOf' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1457/1508] Built KeyRead (2.8s)
+ℹ [1458/1508] Built InputReads (1.0s)
+info: InputReads.lean:74:0: 'MC.Cut.Strip.Fold.Triad.Exterior.exactReadsMemOf' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1459/1508] Built DirectInputs (1.1s)
+ℹ [1460/1508] Built Visible46 (2.1s)
+info: Visible46.lean:55:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.visible46' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1461/1508] Built OneAuxInputs (1.0s)
+info: OneAuxInputs.lean:121:0: 'MC.Cut.Strip.Fold.Triad.Exterior.sevenUnitInputs' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1462/1508] Built ParityFan (4.3s)
+✔ [1463/1508] Built RowSupport (2.1s)
+✔ [1464/1508] Built MissingTriple (2.5s)
+ℹ [1465/1508] Built NoMix (4.4s)
+info: NoMix.lean:83:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.oddMixed' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1466/1508] Built HeatEight (1.9s)
+✔ [1467/1508] Built PairedConflict (2.0s)
+✔ [1468/1508] Built AdjustFan (3.1s)
+✔ [1469/1508] Built MissingEffective (1.4s)
+ℹ [1470/1508] Built Charge32 (3.8s)
+info: Charge32.lean:86:0: 'MC.Cut.Strip.Fold.Triad.Exterior.overPrice46' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1471/1508] Built InputDichotomy (4.0s)
+info: InputDichotomy.lean:156:0: 'MC.Cut.Strip.Fold.Triad.Exterior.classifyMixedInput' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: InputDichotomy.lean:183:0: 'MC.Cut.Strip.Fold.Triad.Exterior.uniqueOrMixedInput' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1472/1508] Built KeyShift (3.1s)
+✔ [1473/1508] Built UniqueHeat (1.6s)
+ℹ [1474/1508] Built OddMixed (3.0s)
+info: OddMixed.lean:100:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.conflictRank' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: OddMixed.lean:101:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.fourOddMixed' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1475/1508] Built TripleConflict (3.3s)
+✔ [1476/1508] Built TiltEven (2.5s)
+✔ [1477/1508] Built KeySaving (2.7s)
+ℹ [1478/1508] Built OddFocus (3.2s)
+info: OddFocus.lean:107:0: 'MC.Cut.Strip.Fold.Triad.Exterior.oddFocus' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1479/1508] Built TwoConcentration (1.6s)
+✔ [1480/1508] Built RawUnit (4.8s)
+ℹ [1481/1508] Built OddBasis (2.8s)
+info: OddBasis.lean:76:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.conflictBasis' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: OddBasis.lean:77:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.isolatedBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1482/1508] Built Joint49 (2.8s)
+info: Joint49.lean:107:0: 'MC.Cut.Strip.Fold.Triad.Exterior.joint49' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1483/1508] Built TwoPlane (2.3s)
+ℹ [1484/1508] Built UnitTwelve (2.4s)
+info: UnitTwelve.lean:92:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.allMixedTwelve' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1485/1508] Built Even50 (1.5s)
+ℹ [1486/1508] Built OddShape (2.3s)
+info: OddShape.lean:68:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.fourMixedShape' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1487/1508] Built OddOrigins (1.7s)
+✔ [1488/1508] Built OddRoot (3.4s)
+✔ [1489/1508] Built OddPlane (1.9s)
+ℹ [1490/1508] Built Focused35 (2.3s)
+info: Focused35.lean:100:0: 'MC.Cut.Strip.Fold.Triad.Exterior.focused35' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1491/1508] Built FreeContact (5.4s)
+✔ [1492/1508] Built IncidenceScore (2.1s)
+ℹ [1493/1508] Built ManyKeys (1.9s)
+info: ManyKeys.lean:68:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.manyKeys' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1494/1508] Built KeyFloor (3.1s)
+✔ [1495/1508] Built RarePure (1.1s)
+ℹ [1496/1508] Built OneSideOnly (2.2s)
+info: OneSideOnly.lean:157:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.oneSideOnly' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1497/1508] Built CleanCounts (12s)
+info: CleanCounts.lean:198:0: 'MC.Cut.Strip.Fold.Triad.Exterior.clean77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: CleanCounts.lean:317:0: 'MC.Cut.Strip.Fold.Triad.Exterior.paidFour77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: CleanCounts.lean:318:0: 'MC.Cut.Strip.Fold.Triad.Exterior.clean76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1498/1508] Built Barrier11 (2.4s)
+info: Barrier11.lean:134:0: 'MC.Cut.Strip.Fold.Triad.TwoGap.Shear.barrier11' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1499/1508] Built OddClean (4.7s)
+info: OddClean.lean:106:0: 'MC.Cut.Strip.Fold.Triad.Exterior.oddClean76' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1500/1508] Built RoomHigh (1.6s)
+info: RoomHigh.lean:61:0: 'MC.Cut.Strip.Fold.Triad.Exterior.roomHigh' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: RoomHigh.lean:62:0: 'MC.Cut.Strip.Fold.Triad.Exterior.roomIfOdd' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1501/1508] Built ReserveHigh (3.4s)
+info: ReserveHigh.lean:154:0: 'MC.Cut.Strip.Fold.Triad.Exterior.reserveHigh' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ReserveHigh.lean:200:0: 'MC.Cut.Strip.Fold.Triad.Exterior.reserveHighSlack' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ReserveHigh.lean:201:0: 'MC.Cut.Strip.Fold.Triad.Exterior.reserveHighOrDry' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1502/1508] Built Focused77 (3.4s)
+info: Focused77.lean:77:0: 'MC.Cut.Strip.Fold.Triad.Exterior.focused29' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Focused77.lean:78:0: 'MC.Cut.Strip.Fold.Triad.Exterior.focused77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Focused77.lean:79:0: 'MC.Cut.Strip.Fold.Triad.Exterior.clean17' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1503/1508] Built FocusedPrice (2.5s)
+info: FocusedPrice.lean:111:0: 'MC.Cut.Strip.Fold.Triad.Exterior.tightFocused77' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1504/1508] Built DirectBoundary (3.3s)
+info: DirectBoundary.lean:99:0: 'MC.Cut.Strip.Fold.Triad.Exterior.directBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1505/1508] Built FourProfiles (2.0s)
+✔ [1506/1508] Built TenHigh (1.1s)
+✔ [1507/1508] Built ThreeProfiles (1.3s)
+ℹ [1508/1508] Built ShiftCertificate (6.0s)
+info: ShiftCertificate.lean:102:0: 'MC.Cut.Strip.Fold.Triad.Core.unrestrictedProjection' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: ShiftCertificate.lean:103:0: 'MC.Cut.Strip.Fold.Triad.Core.optimalIffNoShift' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+Build completed successfully (1508 jobs).

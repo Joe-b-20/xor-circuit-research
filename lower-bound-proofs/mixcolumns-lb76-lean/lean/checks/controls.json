@@ -1,0 +1,218 @@
+[
+  {
+    "gates": 88,
+    "stage_gates": 26,
+    "routed_cost": 88,
+    "tests": [
+      {
+        "masks": 0,
+        "tested": 1,
+        "strongest_floor": 88,
+        "removed": 0,
+        "extra": 0,
+        "witness_wire_ids": [],
+        "strongest_with_reuse": 88,
+        "reuse_wire_ids": [],
+        "improved": 0,
+        "largest_improvement": 0,
+        "example": null
+      },
+      {
+        "masks": 1,
+        "tested": 51,
+        "strongest_floor": 85,
+        "removed": 2,
+        "extra": 0,
+        "witness_wire_ids": [
+          90
+        ],
+        "strongest_with_reuse": 85,
+        "reuse_wire_ids": [
+          32
+        ],
+        "improved": 0,
+        "largest_improvement": 0,
+        "example": null
+      },
+      {
+        "masks": 2,
+        "tested": 1114,
+        "strongest_floor": 83,
+        "removed": 5,
+        "extra": 0,
+        "witness_wire_ids": [
+          49,
+          90
+        ],
+        "strongest_with_reuse": 83,
+        "reuse_wire_ids": [
+          32,
+          41
+        ],
+        "improved": 2,
+        "largest_improvement": 1,
+        "example": {
+          "selected": [
+            35,
+            50
+          ],
+          "before": 82,
+          "after": 83,
+          "reused": [
+            [
+              111,
+              [
+                2
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "masks": 3,
+        "tested": 13510,
+        "strongest_floor": 81,
+        "removed": 8,
+        "extra": 0,
+        "witness_wire_ids": [
+          37,
+          49,
+          90
+        ],
+        "strongest_with_reuse": 81,
+        "reuse_wire_ids": [
+          37,
+          41,
+          49
+        ],
+        "improved": 73,
+        "largest_improvement": 1,
+        "example": {
+          "selected": [
+            32,
+            35,
+            50
+          ],
+          "before": 79,
+          "after": 80,
+          "reused": [
+            [
+              111,
+              [
+                2
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "gates": 91,
+    "stage_gates": 24,
+    "routed_cost": 96,
+    "tests": [
+      {
+        "masks": 0,
+        "tested": 1,
+        "strongest_floor": 83,
+        "removed": 0,
+        "extra": 5,
+        "witness_wire_ids": [],
+        "strongest_with_reuse": 83,
+        "reuse_wire_ids": [],
+        "improved": 0,
+        "largest_improvement": 0,
+        "example": null
+      },
+      {
+        "masks": 1,
+        "tested": 49,
+        "strongest_floor": 86,
+        "removed": 3,
+        "extra": 0,
+        "witness_wire_ids": [
+          0
+        ],
+        "strongest_with_reuse": 86,
+        "reuse_wire_ids": [
+          0
+        ],
+        "improved": 0,
+        "largest_improvement": 0,
+        "example": null
+      },
+      {
+        "masks": 2,
+        "tested": 1026,
+        "strongest_floor": 83,
+        "removed": 5,
+        "extra": 0,
+        "witness_wire_ids": [
+          0,
+          93
+        ],
+        "strongest_with_reuse": 83,
+        "reuse_wire_ids": [
+          0,
+          1
+        ],
+        "improved": 3,
+        "largest_improvement": 1,
+        "example": {
+          "selected": [
+            8,
+            17
+          ],
+          "before": 79,
+          "after": 80,
+          "reused": [
+            [
+              57,
+              [
+                1
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "masks": 3,
+        "tested": 11898,
+        "strongest_floor": 81,
+        "removed": 8,
+        "extra": 0,
+        "witness_wire_ids": [
+          0,
+          52,
+          93
+        ],
+        "strongest_with_reuse": 81,
+        "reuse_wire_ids": [
+          0,
+          35,
+          44
+        ],
+        "improved": 108,
+        "largest_improvement": 1,
+        "example": {
+          "selected": [
+            0,
+            35,
+            50
+          ],
+          "before": 79,
+          "after": 80,
+          "reused": [
+            [
+              120,
+              [
+                5
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

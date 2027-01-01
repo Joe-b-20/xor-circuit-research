@@ -1,0 +1,145 @@
+{
+  "selection_bit_order": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "controls": [
+    {
+      "gates": 88,
+      "selections": 64,
+      "source_tests": 1496,
+      "selections_by_shared_gate_count": {
+        "0": 64
+      },
+      "span_failures": 0,
+      "span_failure_codes": [],
+      "support_tests": 1496,
+      "support_failures": 0,
+      "support_failure_codes": [],
+      "failing_wire_ids": [],
+      "example": null
+    },
+    {
+      "gates": 91,
+      "selections": 64,
+      "source_tests": 1512,
+      "selections_by_shared_gate_count": {
+        "0": 32,
+        "5": 32
+      },
+      "span_failures": 0,
+      "span_failure_codes": [],
+      "support_tests": 740,
+      "support_failures": 0,
+      "support_failure_codes": [],
+      "failing_wire_ids": [],
+      "example": null
+    },
+    {
+      "gates": 93,
+      "selections": 64,
+      "source_tests": 1536,
+      "selections_by_shared_gate_count": {
+        "0": 32,
+        "5": 32
+      },
+      "span_failures": 16,
+      "span_failure_codes": [
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ],
+      "support_tests": 748,
+      "support_failures": 8,
+      "support_failure_codes": [
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "failing_wire_ids": [
+        0
+      ],
+      "example": {
+        "blocks": [
+          7
+        ],
+        "wire_id": 0,
+        "mask": "0x00000001",
+        "gates_after_deletion": 91
+      }
+    },
+    {
+      "gates": 90,
+      "selections": 64,
+      "source_tests": 1512,
+      "selections_by_shared_gate_count": {
+        "0": 32,
+        "1": 32
+      },
+      "span_failures": 12,
+      "span_failure_codes": [
+        8,
+        9,
+        12,
+        24,
+        25,
+        28,
+        40,
+        41,
+        44,
+        56,
+        57,
+        60
+      ],
+      "support_tests": 1512,
+      "support_failures": 12,
+      "support_failure_codes": [
+        8,
+        9,
+        12,
+        24,
+        25,
+        28,
+        40,
+        41,
+        44,
+        56,
+        57,
+        60
+      ],
+      "failing_wire_ids": [
+        52
+      ],
+      "example": {
+        "blocks": [
+          5
+        ],
+        "wire_id": 52,
+        "mask": "0x06000204",
+        "gates_after_deletion": 88
+      }
+    }
+  ]
+}
